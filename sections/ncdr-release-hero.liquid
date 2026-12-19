@@ -1,0 +1,369 @@
+<style>
+  .ncdr-rh { background: var(--ncdr-green-deep); }
+  .ncdr-rh__region { position: relative; }
+
+  .ncdr-rh__stage {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 5 / 2;
+    width: 100%;
+    max-height: 720px;
+    background: #000;
+  }
+
+  .ncdr-rh__track {
+    display: flex;
+    height: 100%;
+    transition: transform 0.7s cubic-bezier(0.3, 0.75, 0.2, 1);
+  }
+
+  .ncdr-rh__slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    height: 100%;
+    display: block;
+    position: relative;
+  }
+
+  .ncdr-rh__slide img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: var(--rh-fit, cover);
+    object-position: 50% var(--rh-y, 50%) !important;
+  }
+
+  .ncdr-rh__slide:focus-visible {
+    outline: 3px solid var(--ncdr-gold);
+    outline-offset: -6px;
+  }
+
+  .ncdr-rh__placeholder {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-family: var(--ncdr-font-heading);
+    font-size: 24px;
+  }
+
+  .ncdr-rh__arrow,
+  .ncdr-rh__toggle,
+  .ncdr-rh__dot {
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    color: #fff;
+  }
+
+  .ncdr-rh__arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 3px;
+    background: rgba(20, 38, 14, 0.62);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+  }
+  .ncdr-rh__arrow:hover { background: var(--ncdr-green-deep); }
+  .ncdr-rh__arrow--prev { left: 20px; }
+  .ncdr-rh__arrow--next { right: 20px; }
+
+  .ncdr-rh svg {
+    width: 20px;
+    height: 20px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .ncdr-rh__controls {
+    position: absolute;
+    right: 20px;
+    bottom: 16px;
+    display: flex;
+    align-items: center;
+    padding: 0 6px;
+    border-radius: 3px;
+    background: rgba(20, 38, 14, 0.72);
+  }
+
+  .ncdr-rh__dot {
+    width: 26px;
+    height: 32px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .ncdr-rh__dot::before {
+    content: '';
+    width: 16px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.55);
+    transition: background 0.3s;
+  }
+  .ncdr-rh__dot[aria-current='true']::before { background: var(--ncdr-gold); }
+
+  .ncdr-rh__toggle {
+    width: 32px;
+    height: 32px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .ncdr-rh__toggle svg { width: 14px; height: 14px; fill: currentColor; }
+  .ncdr-rh__toggle .ncdr-rh__play { display: none; }
+  .ncdr-rh__toggle.is-paused .ncdr-rh__play { display: block; }
+  .ncdr-rh__toggle.is-paused .ncdr-rh__pause { display: none; }
+
+  .ncdr-rh__arrow:focus-visible,
+  .ncdr-rh__toggle:focus-visible,
+  .ncdr-rh__dot:focus-visible,
+  .ncdr-rh__btn:focus-visible { outline: 3px solid var(--ncdr-gold); outline-offset: 2px; }
+
+  .ncdr-rh__band {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 40px;
+    flex-wrap: wrap;
+    padding: 28px 60px;
+  }
+
+  .ncdr-rh__title {
+    margin: 0;
+    font-family: var(--ncdr-font-heading) !important;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #fff;
+  }
+  .ncdr-rh__title span { color: var(--ncdr-gold); }
+
+  .ncdr-rh__ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  .ncdr-rh__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 28px;
+    border-radius: 3px;
+    border: 1px solid var(--ncdr-gold);
+    font-family: var(--ncdr-font-heading);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+  }
+  .ncdr-rh__btn--primary { background: var(--ncdr-gold); color: var(--ncdr-green-deep); }
+  .ncdr-rh__btn--primary:hover { background: var(--ncdr-gold-light); color: var(--ncdr-green-deep); }
+  .ncdr-rh__btn--secondary { background: transparent; color: #fff; }
+  .ncdr-rh__btn--secondary:hover { background: var(--ncdr-gold); color: var(--ncdr-green-deep); }
+
+  @media (max-width: 749px) {
+    .ncdr-rh__stage { aspect-ratio: 16 / 9; }
+    .ncdr-rh__slide img { object-fit: contain; object-position: 50% 50% !important; }
+    .ncdr-rh__arrow { display: none; }
+    .ncdr-rh__controls { position: static; transform: none; justify-content: center; border-radius: 0; background: transparent; padding-top: 8px; }
+    .ncdr-rh__dot { width: 36px; height: 44px; }
+    .ncdr-rh__toggle { width: 44px; height: 44px; }
+    .ncdr-rh__band { padding: 8px 20px 32px; }
+    .ncdr-rh__title { font-size: 32px; }
+    .ncdr-rh__ctas { width: 100%; }
+    .ncdr-rh__btn { flex: 1 1 100%; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ncdr-rh__track { transition: none; }
+  }
+</style>
+
+{%- assign slides = section.blocks | where: 'type', 'release' -%}
+
+<div class="ncdr-rh" id="ncdr-rh-{{ section.id }}" data-interval="{{ section.settings.autoplay_seconds | times: 1000 }}">
+  <div class="ncdr-rh__region" role="region" aria-roledescription="carousel" aria-label="{{ section.settings.carousel_label | escape }}">
+    <div class="ncdr-rh__stage" data-stage>
+      <div class="ncdr-rh__track" data-track aria-live="off">
+        {%- for block in slides -%}
+          <a
+            class="ncdr-rh__slide"
+            href="{{ block.settings.link | default: routes.all_products_collection_url }}"
+            aria-label="{{ block.settings.name | escape }}"
+            style="background: {{ block.settings.background }}; --rh-fit: {{ block.settings.fit }}; --rh-y: {{ block.settings.focus_y }}%;"
+            {% unless forloop.first %}aria-hidden="true" inert{% endunless %}
+            {{ block.shopify_attributes }}
+          >
+            {%- if block.settings.image != blank -%}
+              {%- liquid
+                assign loading = 'lazy'
+                assign priority = 'auto'
+                if forloop.first
+                  assign loading = 'eager'
+                  assign priority = 'high'
+                endif
+              -%}
+              {{ block.settings.image | image_url: width: 2400 | image_tag: loading: loading, fetchpriority: priority, sizes: '100vw', widths: '600, 900, 1200, 1600, 2000, 2400', alt: block.settings.name }}
+            {%- else -%}
+              <span class="ncdr-rh__placeholder">{{ block.settings.name }}</span>
+            {%- endif -%}
+          </a>
+        {%- endfor -%}
+      </div>
+
+      {%- if slides.size > 1 -%}
+        <button type="button" class="ncdr-rh__arrow ncdr-rh__arrow--prev" data-prev aria-label="{{ 'sections.slideshow.previous_slideshow' | t }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button type="button" class="ncdr-rh__arrow ncdr-rh__arrow--next" data-next aria-label="{{ 'sections.slideshow.next_slideshow' | t }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+        </button>
+      {%- endif -%}
+    </div>
+
+    {%- if slides.size > 1 -%}
+      <div class="ncdr-rh__controls" data-controls>
+        {%- for block in slides -%}
+          <button type="button" class="ncdr-rh__dot" data-dot="{{ forloop.index0 }}" aria-label="{{ block.settings.name | escape }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}"></button>
+        {%- endfor -%}
+        <button type="button" class="ncdr-rh__toggle" data-toggle data-pause-label="{{ 'sections.slideshow.pause_slideshow' | t }}" data-play-label="{{ 'sections.slideshow.play_slideshow' | t }}" aria-label="{{ 'sections.slideshow.pause_slideshow' | t }}">
+          <svg class="ncdr-rh__pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14M17 5v14"/></svg>
+          <svg class="ncdr-rh__play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+        </button>
+      </div>
+    {%- endif -%}
+  </div>
+
+  <div class="ncdr-rh__band">
+    <h1 class="ncdr-rh__title">{{ section.settings.heading }} <span>{{ section.settings.heading_gold }}</span></h1>
+    <div class="ncdr-rh__ctas">
+      {%- if section.settings.cta_label != blank -%}
+        <a class="ncdr-rh__btn ncdr-rh__btn--primary" href="{{ section.settings.cta_link | default: routes.all_products_collection_url }}">{{ section.settings.cta_label }}</a>
+      {%- endif -%}
+      {%- if section.settings.cta2_label != blank -%}
+        <a class="ncdr-rh__btn ncdr-rh__btn--secondary" href="{{ section.settings.cta2_link | default: '/pages/range' }}">{{ section.settings.cta2_label }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById({{ 'ncdr-rh-' | append: section.id | json }});
+  if (!root) return;
+  var stage = root.querySelector('[data-stage]');
+  var track = root.querySelector('[data-track]');
+  var slides = Array.prototype.slice.call(track.children);
+  if (slides.length < 2) return;
+
+  var dots = root.querySelectorAll('[data-dot]');
+  var controls = root.querySelector('[data-controls]');
+  var toggle = root.querySelector('[data-toggle]');
+  var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var delay = parseInt(root.dataset.interval, 10) || 6000;
+  var current = 0;
+  var timer = null;
+  var hold = { hover: false, focus: false, hidden: false, user: motion.matches };
+
+  function show(i) {
+    current = (i + slides.length) % slides.length;
+    track.style.transform = 'translateX(-' + current * 100 + '%)';
+    slides.forEach(function (s, n) {
+      var on = n === current;
+      s.inert = !on;
+      if (on) { s.removeAttribute('aria-hidden'); } else { s.setAttribute('aria-hidden', 'true'); }
+    });
+    dots.forEach(function (d, n) { d.setAttribute('aria-current', n === current ? 'true' : 'false'); });
+  }
+
+  function sync() {
+    clearInterval(timer);
+    var paused = hold.hover || hold.focus || hold.hidden || hold.user;
+    track.setAttribute('aria-live', paused ? 'polite' : 'off');
+    toggle.classList.toggle('is-paused', hold.user);
+    toggle.setAttribute('aria-label', hold.user ? toggle.dataset.playLabel : toggle.dataset.pauseLabel);
+    if (!paused) timer = setInterval(function () {
+      if (!root.isConnected) { clearInterval(timer); return; }
+      show(current + 1);
+    }, delay);
+  }
+
+  function go(i) { show(i); sync(); }
+
+  root.querySelector('[data-prev]').addEventListener('click', function () { go(current - 1); });
+  root.querySelector('[data-next]').addEventListener('click', function () { go(current + 1); });
+  dots.forEach(function (d) { d.addEventListener('click', function () { go(parseInt(d.dataset.dot, 10)); }); });
+  toggle.addEventListener('click', function () { hold.user = !hold.user; sync(); });
+
+  [stage, controls].forEach(function (el) {
+    el.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hold.hover = true; sync(); } });
+    el.addEventListener('pointerleave', function () { hold.hover = false; sync(); });
+    el.addEventListener('focusin', function (e) { if (e.target.matches(':focus-visible')) { hold.focus = true; sync(); } });
+    el.addEventListener('focusout', function () { hold.focus = false; sync(); });
+  });
+  document.addEventListener('visibilitychange', function () { hold.hidden = document.hidden; sync(); });
+  motion.addEventListener('change', function () { hold.user = motion.matches; sync(); });
+
+  var startX = 0;
+  stage.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+  stage.addEventListener('touchend', function (e) {
+    var dx = startX - e.changedTouches[0].clientX;
+    if (Math.abs(dx) > 40) go(current + (dx > 0 ? 1 : -1));
+  }, { passive: true });
+
+  root.addEventListener('shopify:block:select', function (e) {
+    var i = slides.indexOf(e.target);
+    if (i > -1) { hold.user = true; go(i); }
+  });
+
+  sync();
+})();
+</script>
+
+{% schema %}
+{
+  "name": "NCDR Release Hero",
+  "tag": "section",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "header", "content": "Carousel" },
+    { "type": "range", "id": "autoplay_seconds", "label": "Seconds per slide", "min": 3, "max": 12, "step": 1, "unit": "s", "default": 6 },
+    { "type": "text", "id": "carousel_label", "label": "Carousel name for screen readers", "default": "New releases" },
+    { "type": "header", "content": "Band below the carousel" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Where Your" },
+    { "type": "text", "id": "heading_gold", "label": "Heading, gold part", "default": "Game Grows." },
+    { "type": "text", "id": "cta_label", "label": "Shop button label", "default": "Shop the Pro Shop" },
+    { "type": "url", "id": "cta_link", "label": "Shop button link" },
+    { "type": "text", "id": "cta2_label", "label": "Range button label", "default": "Explore the Range" },
+    { "type": "url", "id": "cta2_link", "label": "Range button link" }
+  ],
+  "blocks": [
+    {
+      "type": "release",
+      "name": "New release",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Release name", "default": "New release" },
+        { "type": "image_picker", "id": "image", "label": "Banner image", "info": "Wide banners work best, about 2400 x 960 px." },
+        { "type": "url", "id": "link", "label": "Link" },
+        { "type": "select", "id": "fit", "label": "Desktop fit", "options": [ { "value": "cover", "label": "Fill the width, crop if needed" }, { "value": "contain", "label": "Show the whole banner" } ], "default": "cover" },
+        { "type": "range", "id": "focus_y", "label": "Vertical focus", "min": 0, "max": 100, "step": 5, "unit": "%", "default": 50 },
+        { "type": "color", "id": "background", "label": "Color behind the banner", "default": "#000000" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "NCDR Release Hero", "blocks": [{ "type": "release" }, { "type": "release" }] }]
+}
+{% endschema %}

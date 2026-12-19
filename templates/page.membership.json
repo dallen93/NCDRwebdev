@@ -12,17 +12,17 @@
     "hero": {
       "type": "ncdr-mem-hero",
       "settings": {
-        "eyebrow": "Northcrest Membership",
+        "eyebrow": "Northcrest Basket Pass",
         "heading": "Practice more.",
         "heading_accent": "Pay less for every basket.",
-        "subtext": "Members get a lower price on every range basket, every visit. Just show your digital card at the counter.",
+        "subtext": "For [MONTHLY PRICE] a month, pass holders pay less on every range basket and get 10% off food, gear and simulators.",
         "price_line": "[PLAN NAME] · [MONTHLY PRICE] a month",
         "join_label": "Join now",
         "secondary_label": "See what you save",
         "secondary_anchor": "#mem-pricing",
         "notify_placeholder": "Your email address",
         "notify_button": "Notify me",
-        "notify_success": "Almost there! Check your email and confirm to join the waitlist.",
+        "notify_success": "Almost there! Check your email and confirm to join the list.",
         "image_overlay": 75
       }
     },
@@ -32,25 +32,37 @@
         "benefit-1": {
           "type": "benefit",
           "settings": {
-            "text": "Member price on every range basket: small, medium or large"
+            "text": "Up to $8 off every range basket: small, medium or large"
           }
         },
         "benefit-2": {
           "type": "benefit",
           "settings": {
-            "text": "No limit on member-priced baskets per visit"
+            "text": "10% off food and drinks, pro shop merchandise (clubs included) and simulators*"
           }
         },
         "benefit-3": {
           "type": "benefit",
           "settings": {
-            "text": "Digital membership card for Apple Wallet or Google Wallet"
+            "text": "Pass-holder prices on coupon books"
           }
         },
         "benefit-4": {
           "type": "benefit",
           "settings": {
-            "text": "Show your card at the counter. No coupons to carry."
+            "text": "A free basket in your birthday month"
+          }
+        },
+        "benefit-5": {
+          "type": "benefit",
+          "settings": {
+            "text": "Digital pass for Apple Wallet or Google Wallet"
+          }
+        },
+        "benefit-6": {
+          "type": "benefit",
+          "settings": {
+            "text": "Billed monthly. Cancel anytime."
           }
         }
       },
@@ -58,20 +70,22 @@
         "benefit-1",
         "benefit-2",
         "benefit-3",
-        "benefit-4"
+        "benefit-4",
+        "benefit-5",
+        "benefit-6"
       ],
       "settings": {
-        "eyebrow": "The plan",
-        "heading": "One membership. Pay your way.",
+        "eyebrow": "The pass",
+        "heading": "One pass. Every basket for less.",
         "subtext": "Pay monthly, or pay ahead and save.\nEvery option gets the same member pricing.",
-        "subtext_monthly_only": "One simple monthly price, with member pricing on every basket.",
-        "tagline": "Member pricing on every basket, every visit.",
+        "subtext_monthly_only": "One simple monthly price, with lower prices every time you visit.",
+        "tagline": "Lower prices on every basket, every visit.",
         "best_badge": "Best value",
         "show_per_month": true,
         "benefits_heading": "What's included",
         "join_label": "Join now",
-        "notify_label": "Get notified when it opens",
-        "terms_note": "Full membership terms are shown before checkout. Cancel any time with [NOTICE PERIOD]."
+        "notify_label": "Get notified when it starts",
+        "terms_note": "*Items already on sale are excluded. Baskets are discounted, not free or unlimited. Tax not included."
       }
     },
     "pricing": {
@@ -81,8 +95,8 @@
           "type": "basket",
           "settings": {
             "name": "Small",
-            "detail": "45 balls",
-            "walkin_price": 18,
+            "detail": "50 balls",
+            "walkin_price": 16,
             "member_price": 13
           }
         },
@@ -90,7 +104,7 @@
           "type": "basket",
           "settings": {
             "name": "Medium",
-            "detail": "90 balls",
+            "detail": "100 balls",
             "walkin_price": 26,
             "member_price": 18
           }
@@ -99,8 +113,8 @@
           "type": "basket",
           "settings": {
             "name": "Large",
-            "detail": "140 balls",
-            "walkin_price": 32,
+            "detail": "150 balls",
+            "walkin_price": 30,
             "member_price": 22
           }
         }
@@ -111,13 +125,13 @@
         "basket-large"
       ],
       "settings": {
-        "eyebrow": "Member savings",
+        "eyebrow": "Pass savings",
         "heading": "See what you save",
-        "subtext": "Member pricing applies to every basket, every visit.",
+        "subtext": "Prices and basket sizes starting January 1, 2027.",
         "col_basket": "Basket",
         "col_walkin": "Walk-in",
-        "col_member": "Member",
-        "footnote": "Come once a week and your membership pays for itself."
+        "col_member": "Basket Pass",
+        "footnote": "Pays for itself at 4 medium or large baskets a month."
       }
     },
     "how": {
@@ -128,23 +142,23 @@
           "settings": {
             "icon": "join",
             "title": "Join online",
-            "body": "Choose how you'd like to pay and finish sign-up through our secure checkout."
+            "body": "Sign up and finish through our secure checkout."
           }
         },
         "step-wallet": {
           "type": "step",
           "settings": {
             "icon": "phone",
-            "title": "Add your card to your phone",
-            "body": "Your digital membership card goes into Apple Wallet or Google Wallet."
+            "title": "Add your pass to your phone",
+            "body": "Your digital pass arrives by email and goes into Apple Wallet or Google Wallet."
           }
         },
         "step-counter": {
           "type": "step",
           "settings": {
             "icon": "counter",
-            "title": "Show it and pay the member price",
-            "body": "Show your card at the counter. We confirm it's active, ring up the member price, and your ball ticket prints after payment."
+            "title": "Scan it and pay less",
+            "body": "Scan your pass's QR code at the counter for the pass price on your basket, plus 10% off food, gear and simulators."
           }
         }
       },
@@ -155,7 +169,7 @@
       ],
       "settings": {
         "eyebrow": "How it works",
-        "heading": "Three steps to member pricing",
+        "heading": "Three steps to lower prices",
         "subtext": "No app to download and no plastic card to carry.",
         "step_label": "Step"
       }
@@ -163,43 +177,51 @@
     "faq": {
       "type": "ncdr-mem-faq",
       "blocks": {
+        "faq-unlimited": {
+          "type": "question",
+          "settings": {
+            "question": "Is the Basket Pass unlimited balls?",
+            "answer": "<p>No. You still buy a basket each visit, just for less: $13 small, $18 medium or $22 large. There's no limit on how many baskets you can buy at the pass price.</p>",
+            "placeholder": false
+          }
+        },
+        "faq-worth": {
+          "type": "question",
+          "settings": {
+            "question": "When does it pay for itself?",
+            "answer": "<p>At 4 medium or large baskets a month, or 9 small baskets.</p>",
+            "placeholder": false
+          }
+        },
         "faq-billing": {
           "type": "question",
           "settings": {
             "question": "How does billing work?",
-            "answer": "<p>Your membership is billed by [BILLING PARTNER], Northcrest's membership billing partner, to the card you enter at checkout. It renews automatically on the same day each billing period: every month, every 3 months or every 12 months, depending on the payment option you choose.</p>",
-            "placeholder": true
+            "answer": "<p>Your card is charged $25 plus tax each month through Submatic, our subscription partner. Billing starts January 1, 2027. If you join after that, it starts the day you join.</p>",
+            "placeholder": false
           }
         },
         "faq-cancel": {
           "type": "question",
           "settings": {
             "question": "How do I cancel?",
-            "answer": "<p>You can cancel any time with [NOTICE PERIOD]. [PLACEHOLDER: how members cancel, for example through a [BILLING PARTNER] member link, by email, or at the counter.]</p>",
-            "placeholder": true
+            "answer": "<p>Cancel anytime through the <a href=\"https://submatic.io/member-verify?store=northcrestgolf&mode=login\">subscription portal</a>. Log in with the email you signed up with. Your benefits continue through the end of the month you've paid for, and partial months are not refunded.</p>",
+            "placeholder": false
           }
         },
         "faq-card": {
           "type": "question",
           "settings": {
-            "question": "How does the digital membership card work?",
-            "answer": "<p>After checkout you'll get your membership card to add to Apple Wallet or Google Wallet. Show it at the counter each visit. Our staff confirm your membership is active and ring up the member price, and your ball ticket prints after payment. [PLACEHOLDER: how the card is delivered, for example by email or text from [BILLING PARTNER].]</p>",
-            "placeholder": true
+            "question": "How does the digital pass work?",
+            "answer": "<p>After you join, we email you a digital pass with your own QR code. Add it to Apple Wallet or Google Wallet and scan it at the counter. Your pass is for you only and can't be shared.</p>",
+            "placeholder": false
           }
         },
-        "faq-prepaid": {
+        "faq-birthday": {
           "type": "question",
           "settings": {
-            "question": "What are the prepaid options?",
-            "answer": "<p>Instead of paying monthly, you can pay for several months up front and save. Each prepaid option renews for the same length of time when it ends, unless you cancel with [NOTICE PERIOD]. [PLACEHOLDER: confirm which prepaid options are offered and the refund policy for prepaid memberships.]</p>",
-            "placeholder": true
-          }
-        },
-        "faq-limit": {
-          "type": "question",
-          "settings": {
-            "question": "Is there a limit on member-priced baskets?",
-            "answer": "<p>No. The member price applies to every range basket you buy, as many as you like on each visit.</p>",
+            "question": "How does the birthday basket work?",
+            "answer": "<p>You get one free basket during your birthday month. If you don't use it by the end of that month, it expires, and you'll get a new one the next year.</p>",
             "placeholder": false
           }
         },
@@ -213,31 +235,32 @@
         }
       },
       "block_order": [
+        "faq-unlimited",
+        "faq-worth",
         "faq-billing",
         "faq-cancel",
         "faq-card",
-        "faq-prepaid",
-        "faq-limit",
+        "faq-birthday",
         "faq-coupons"
       ],
       "settings": {
         "eyebrow": "Questions",
-        "heading": "Membership FAQ"
+        "heading": "Basket Pass FAQ"
       }
     },
     "cta": {
       "type": "ncdr-mem-cta",
       "settings": {
-        "heading": "Ready for member pricing?",
+        "heading": "Ready to pay less?",
         "heading_accent": "Your next basket could cost less.",
-        "subtext": "Join online in a few minutes.\nYour digital card is ready for your next visit.",
+        "subtext": "Join online in a few minutes.\nYour digital pass is ready for your next visit.",
         "join_label": "Join now",
-        "soon_heading": "Membership opens soon",
+        "soon_heading": "Basket Pass starts January 1",
         "soon_heading_accent": "Be the first to know.",
-        "soon_subtext": "Leave your email and we'll let you know\nas soon as sign-ups open.",
+        "soon_subtext": "Leave your email and we'll let you know\nwhen it's time to join.",
         "notify_placeholder": "Your email address",
         "notify_button": "Notify me",
-        "notify_success": "Almost there! Check your email and confirm to join the waitlist."
+        "notify_success": "Almost there! Check your email and confirm to join the list."
       }
     },
     "signup": {
@@ -250,17 +273,17 @@
         "payment_heading": "How would you like to pay?",
         "hint_payment": "Choose a payment option to continue.",
         "how_heading": "How it works at Northcrest",
-        "point_1_title": "Add your digital card to your phone",
-        "point_1_body": "After checkout you'll get your membership card for Apple Wallet or Google Wallet.",
-        "point_2_title": "Show it at the counter",
-        "point_2_body": "Our staff check that your membership is active before ringing you up.",
-        "point_3_title": "Pay the member price on every basket",
-        "point_3_body": "Any size, as many as you like. Your ball ticket prints after payment.",
-        "understand_label": "I understand. I'll show my digital card at the counter to get member pricing.",
+        "point_1_title": "Add your digital pass to your phone",
+        "point_1_body": "We email your pass for Apple Wallet or Google Wallet.",
+        "point_2_title": "Scan it at the counter",
+        "point_2_body": "Our staff check that your pass is active before ringing you up.",
+        "point_3_title": "Pay the pass price on every basket",
+        "point_3_body": "Any size, as many as you like. Baskets are discounted, not free or unlimited.",
+        "understand_label": "I understand. I'll scan my digital pass at the counter to get pass prices.",
         "hint_how": "Check the box above to continue.",
         "review_heading": "Review and agree",
-        "terms_heading": "Membership terms",
-        "agree_label": "I agree to the membership terms.",
+        "terms_heading": "Basket Pass terms",
+        "agree_label": "I agree to the Basket Pass terms.",
         "hint_review": "Check the box above to agree to the terms.",
         "checkout_label": "Continue to secure checkout",
         "missing_url_message": "Online sign-up for this option isn't available yet. Please ask us at the counter."

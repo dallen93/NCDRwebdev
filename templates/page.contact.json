@@ -47,15 +47,15 @@
           "type": "hours_group",
           "settings": {
             "label": "Range Hours*",
-            "subtitle": "(March 9 – October 31)",
-            "note": "*Regular hours begin November 1 (Monday – Saturday, 9am – 10pm)"
+            "subtitle": "(November 1 – March 8)",
+            "note": "*Summer hours, March 9 – October 31: Monday – Saturday, 9am – 11pm. Sunday, 9am – 9pm."
           }
         },
         "rh_h1": {
           "type": "hours_row",
           "settings": {
             "days": "Monday – Saturday",
-            "hours": "9am – 11pm"
+            "hours": "9am – 10pm"
           }
         },
         "rh_h2": {

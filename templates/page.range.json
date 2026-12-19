@@ -1,0 +1,394 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "ncdr-range-hero",
+      "blocks": {
+        "jump_hours": {
+          "type": "jump",
+          "settings": {
+            "label": "Hours",
+            "anchor": "hours"
+          }
+        },
+        "jump_pricing": {
+          "type": "jump",
+          "settings": {
+            "label": "Basket Pricing",
+            "anchor": "pricing"
+          }
+        },
+        "jump_sims": {
+          "type": "jump",
+          "settings": {
+            "label": "Simulators",
+            "anchor": "simulators"
+          }
+        },
+        "jump_repair": {
+          "type": "jump",
+          "settings": {
+            "label": "Club Repair",
+            "anchor": "repair"
+          }
+        },
+        "jump_trade": {
+          "type": "jump",
+          "settings": {
+            "label": "Trade-In",
+            "anchor": "trade-in"
+          }
+        }
+      },
+      "block_order": [
+        "jump_hours",
+        "jump_pricing",
+        "jump_sims",
+        "jump_repair",
+        "jump_trade"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Home_Page_Carousel_Driving_Range_Bays_2.jpg",
+        "image_alt": "The Northcrest range building and covered bays seen from the grass",
+        "heading": "The Range",
+        "heading_gold": "Rain or Shine.",
+        "subtext": "Atlanta's place to practice, play, and connect year-round. While you're here, get your clubs repaired or trade in the ones you've outgrown."
+      }
+    },
+    "chapter_repair": {
+      "type": "ncdr-range-chapter",
+      "settings": {
+        "anchor": "repair",
+        "heading": "Club Repair",
+        "subtext": "When your gear doesn't feel right, your game suffers. We specialize in fast, reliable fixes that get you back to full swing."
+      }
+    },
+    "repair": {
+      "type": "ncdr-repair",
+      "blocks": {
+        "svc1": {
+          "type": "service",
+          "settings": {
+            "name": "Regripping",
+            "description": "Fresh grips improve feel, control, and confidence. If your clubs are slick or worn, a new set of grips could make all the difference in your swing comfort and shot accuracy."
+          }
+        },
+        "svc2": {
+          "type": "service",
+          "settings": {
+            "name": "Loft & Lie Adjustment",
+            "description": "Get your clubs dialed in to suit your stance and swing. This precision tweak helps your shots stay on target by customizing the angle of each club to your body and posture."
+          }
+        },
+        "svc3": {
+          "type": "service",
+          "settings": {
+            "name": "Shaft & Clubhead Repair",
+            "description": "From cracked shafts to loose clubheads, we fix alignment and secure components so your clubs perform reliably shot after shot. Re-shaft, glue repair, or full replacement — we've got your back."
+          }
+        },
+        "p1": {
+          "type": "price_item",
+          "settings": {
+            "name": "Grip Installation",
+            "price": "5",
+            "description": "Per club. Grips sold separately. Drop off today, pick up tomorrow."
+          }
+        },
+        "p2": {
+          "type": "price_item",
+          "settings": {
+            "name": "Shorten Club",
+            "price": "5",
+            "description": "Shorten the shaft for a better fit and easier control."
+          }
+        },
+        "p3": {
+          "type": "price_item",
+          "settings": {
+            "name": "Lengthen Club",
+            "price": "10",
+            "description": "Add length to improve distance and match your height or swing style."
+          }
+        },
+        "p4": {
+          "type": "price_item",
+          "settings": {
+            "name": "Loft / Lie Adjust",
+            "price": "5",
+            "description": "Per club. Modify angles to help your shots launch better and fly straighter."
+          }
+        },
+        "p5": {
+          "type": "price_item",
+          "settings": {
+            "name": "Repair Loose Clubhead",
+            "price": "20",
+            "description": "Re-secure wobbly or detached clubheads to restore balance and performance."
+          }
+        },
+        "p6": {
+          "type": "price_item",
+          "settings": {
+            "name": "Remove Shaft",
+            "price": "10",
+            "description": "Safely detach a damaged or outdated shaft in preparation for replacement."
+          }
+        },
+        "p7": {
+          "type": "price_item",
+          "settings": {
+            "name": "Standard Reshaft",
+            "price": "20",
+            "description": "Install a new shaft to restore club stability. Done next day depending on availability."
+          }
+        },
+        "p8": {
+          "type": "price_item",
+          "settings": {
+            "name": "Exchange Shafts",
+            "price": "30",
+            "description": "Swap one shaft for another to customize feel, flex, or performance."
+          }
+        }
+      },
+      "block_order": [
+        "svc1",
+        "svc2",
+        "svc3",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8"
+      ],
+      "settings": {
+        "services_heading": "Our Repair Services",
+        "pricing_heading": "Popular Repairs & Pricing",
+        "pricing_subtext": "Our most common repairs are listed below. Final pricing depends on the equipment selected and type of service performed.",
+        "disclaimer": "All prices in USD. Applicable taxes added at checkout.",
+        "cta_heading": "Drop Off Your Clubs Today",
+        "cta_subtext": "Most repairs are completed next day. Stop by during business hours or give us a call to confirm availability.",
+        "cta_label": "Get in Touch",
+        "cta_link": "shopify://pages/contact"
+      }
+    },
+    "chapter_trade": {
+      "type": "ncdr-range-chapter",
+      "settings": {
+        "anchor": "trade-in",
+        "heading": "Trade-In",
+        "subtext": "Get store credit for your old clubs, applied directly to your Northcrest account for use online or in-store at the range."
+      }
+    },
+    "tradein": {
+      "type": "ncdr-trade-in",
+      "blocks": {
+        "ex1": {
+          "type": "product_example",
+          "settings": {
+            "category": "Driver",
+            "name": "Callaway Quantum Max Driver",
+            "original_price": "649.99",
+            "after_price": "499.99",
+            "trade_label": "after $150 trade-in",
+            "badge": "Save –23%",
+            "description": "AI-optimized face. Max distance off the tee. One of our most-asked-about clubs right now."
+          }
+        },
+        "ex2": {
+          "type": "product_example",
+          "settings": {
+            "category": "Irons",
+            "name": "Mizuno JPX Forged Irons (Graphite)",
+            "original_price": "1,399.99",
+            "after_price": "1,249.99",
+            "trade_label": "after $150 trade-in",
+            "badge": "Save –11%",
+            "description": "Chromoly construction. Tour-proven feel with distance built in. A Mizuno staple for a reason."
+          }
+        },
+        "ex3": {
+          "type": "product_example",
+          "settings": {
+            "category": "Accessories",
+            "name": "Blue Tees Captain Air GPS Rangefinder",
+            "original_price": "249.99",
+            "after_price": "149.99",
+            "trade_label": "after $100 trade-in",
+            "badge": "Save –40%",
+            "description": "Laser + GPS in one device. Slope, wind, and altitude compensation. Know your exact number every time."
+          }
+        },
+        "ex4": {
+          "type": "product_example",
+          "settings": {
+            "category": "Golf Balls",
+            "name": "TaylorMade TP5x Golf Balls (dozen)",
+            "original_price": "57.99",
+            "after_price": "0",
+            "trade_label": "after $57+ trade-in",
+            "badge": "Fully Covered",
+            "description": "5-layer tour ball. Max distance, low spin off the driver, exceptional greenside control."
+          }
+        }
+      },
+      "block_order": [
+        "ex1",
+        "ex2",
+        "ex3",
+        "ex4"
+      ],
+      "settings": {
+        "showcase_heading": "Here's What That Credit Covers",
+        "showcase_subtext": "A typical trade-in runs $50–$200 depending on your clubs. Here's what that looks like applied against popular items on our floor right now — not hypotheticals, actual gear in stock.",
+        "showcase_footnote": "Prices shown are illustrative examples based on current pro shop inventory. Trade-in values are estimates and subject to final verification at the time of in-store redemption.",
+        "terms": "Trade-in credit is issued as store credit to your Northcrest customer account and may be applied toward pro shop merchandise. Credit has no cash value and is non-transferable. Quoted values are estimates based on current market data provided by NextRound Golf. Final credit amount is subject to in-store inspection and must match the submitted quote; if clubs do not match the condition described, the offer may be adjusted at the time of redemption.\n\nNorthcrest Golf Driving Range reserves the right to modify or discontinue the trade-in program at any time."
+      }
+    },
+    "hours": {
+      "type": "ncdr-range-hours",
+      "blocks": {
+        "range": {
+          "type": "hours",
+          "settings": {
+            "name": "Driving Range",
+            "days_1": "Monday to Saturday",
+            "hours_1": "9am – 10pm",
+            "days_2": "Sunday",
+            "hours_2": "9am – 9pm"
+          }
+        },
+        "shop": {
+          "type": "hours",
+          "settings": {
+            "name": "Pro Shop",
+            "days_1": "Monday to Saturday",
+            "hours_1": "10am – 6pm",
+            "days_2": "Sunday",
+            "hours_2": "Closed"
+          }
+        }
+      },
+      "block_order": [
+        "range",
+        "shop"
+      ],
+      "settings": {
+        "anchor": "hours",
+        "heading": "Hours",
+        "note": "Grass tees are open spring through fall, weather permitting, and closed in winter. Covered bays are open year-round."
+      }
+    },
+    "anchor_pricing": {
+      "type": "ncdr-range-chapter",
+      "settings": {
+        "anchor": "pricing",
+        "heading": "",
+        "subtext": ""
+      }
+    },
+    "basket_pricing": {
+      "type": "ncdr-basket-pricing",
+      "blocks": {
+        "small": {
+          "type": "basket",
+          "settings": {
+            "name": "Small Basket",
+            "price": "13",
+            "featured": false,
+            "badge": "Best Value",
+            "feature_1": "45 Premium Balls",
+            "feature_2": "Access to Grass Tees",
+            "feature_3": "Access to Turf Mat Bays",
+            "next_price": "16",
+            "next_feature_1": "50 Premium Balls"
+          }
+        },
+        "medium": {
+          "type": "basket",
+          "settings": {
+            "name": "Medium Basket",
+            "price": "18",
+            "featured": true,
+            "badge": "Best Value",
+            "feature_1": "90 Premium Balls",
+            "feature_2": "Access to Grass Tees",
+            "feature_3": "Access to Turf Mat Bays",
+            "next_price": "26",
+            "next_feature_1": "100 Premium Balls"
+          }
+        },
+        "large": {
+          "type": "basket",
+          "settings": {
+            "name": "Large Basket",
+            "price": "22",
+            "featured": false,
+            "badge": "Best Value",
+            "feature_1": "140 Premium Balls",
+            "feature_2": "Access to Grass Tees",
+            "feature_3": "Access to Turf Mat Bays",
+            "next_price": "30",
+            "next_feature_1": "150 Premium Balls"
+          }
+        }
+      },
+      "block_order": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "settings": {
+        "heading": "Hit More. Pay Less.",
+        "subtext": "Premium range balls, access to grass tees, and turf mat bays. Every basket includes it all.",
+        "coupon_label": "Save up to 20% with a Coupon Book →",
+        "coupon_link": "shopify://collections/all",
+        "switch_date": "2027-01-01"
+      }
+    },
+    "anchor_sims": {
+      "type": "ncdr-range-chapter",
+      "settings": {
+        "anchor": "simulators",
+        "heading": "",
+        "subtext": ""
+      }
+    },
+    "simulators": {
+      "type": "ncdr-simulator-home",
+      "settings": {
+        "eyebrow": "Simulators",
+        "heading": "Golfzon Simulators",
+        "sub": "Year-round golf, rain or shine.",
+        "body": "Don't let the weather dictate your game. Play the world's most iconic courses indoors, in full comfort, no matter the season.",
+        "cta_label": "See Rates and Details",
+        "cta_link": "shopify://pages/simulators",
+        "image": "shopify://shop_images/Simulator_2.png"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "hours",
+    "anchor_pricing",
+    "basket_pricing",
+    "anchor_sims",
+    "simulators",
+    "chapter_repair",
+    "repair",
+    "chapter_trade",
+    "tradein"
+  ]
+}

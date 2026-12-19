@@ -1,0 +1,74 @@
+<style>
+  .ncdr-range-hours { background: #fff; padding: 60px; scroll-margin-top: 120px; border-bottom: 1px solid var(--ncdr-light-gray); }
+  .ncdr-range-hours__heading {
+    margin: 0 0 28px;
+    font-family: var(--ncdr-font-heading) !important;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--ncdr-green-deep);
+  }
+  .ncdr-range-hours__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px 56px; }
+  .ncdr-range-hours__name {
+    margin: 0 0 8px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid var(--ncdr-gold);
+    font-family: var(--ncdr-font-heading) !important;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--ncdr-text-dark);
+  }
+  .ncdr-range-hours__row { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; font-size: 18px; line-height: 1.5; color: var(--ncdr-text-dark); }
+  .ncdr-range-hours__row dt { margin: 0; }
+  .ncdr-range-hours__row dd { margin: 0; font-weight: 600; text-align: right; }
+  .ncdr-range-hours__list { margin: 0; }
+  .ncdr-range-hours__note { margin: 28px 0 0; font-size: 16px; line-height: 1.6; color: var(--ncdr-text-mid); }
+  @media (max-width: 749px) {
+    .ncdr-range-hours { padding: 44px 20px; }
+    .ncdr-range-hours__heading { font-size: 32px; }
+  }
+</style>
+
+<div class="ncdr-range-hours" id="{{ section.settings.anchor | handleize }}">
+  <h2 class="ncdr-range-hours__heading">{{ section.settings.heading }}</h2>
+  <div class="ncdr-range-hours__grid">
+    {%- for block in section.blocks -%}
+      <div {{ block.shopify_attributes }}>
+        <h3 class="ncdr-range-hours__name">{{ block.settings.name }}</h3>
+        <dl class="ncdr-range-hours__list">
+          {%- if block.settings.days_1 != blank -%}<div class="ncdr-range-hours__row"><dt>{{ block.settings.days_1 }}</dt><dd>{{ block.settings.hours_1 }}</dd></div>{%- endif -%}
+          {%- if block.settings.days_2 != blank -%}<div class="ncdr-range-hours__row"><dt>{{ block.settings.days_2 }}</dt><dd>{{ block.settings.hours_2 }}</dd></div>{%- endif -%}
+        </dl>
+      </div>
+    {%- endfor -%}
+  </div>
+  {%- if section.settings.note != blank -%}<p class="ncdr-range-hours__note">{{ section.settings.note }}</p>{%- endif -%}
+</div>
+
+{% schema %}
+{
+  "name": "NCDR Range Hours",
+  "tag": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor", "default": "hours" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Hours" },
+    { "type": "textarea", "id": "note", "label": "Note" }
+  ],
+  "blocks": [
+    {
+      "type": "hours",
+      "name": "Hours",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Name", "default": "Driving Range" },
+        { "type": "text", "id": "days_1", "label": "Days, row 1" },
+        { "type": "text", "id": "hours_1", "label": "Hours, row 1" },
+        { "type": "text", "id": "days_2", "label": "Days, row 2" },
+        { "type": "text", "id": "hours_2", "label": "Hours, row 2" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "NCDR Range Hours" }]
+}
+{% endschema %}

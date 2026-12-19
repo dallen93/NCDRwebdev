@@ -1,0 +1,41 @@
+<style>
+  .ncdr-range-chapter { background: #fff; padding: 60px 60px 44px; scroll-margin-top: 120px; }
+  .ncdr-range-chapter__heading {
+    margin: 0 0 12px;
+    font-family: var(--ncdr-font-heading) !important;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--ncdr-green-deep);
+  }
+  .ncdr-range-chapter__sub { margin: 0; max-width: 720px; font-size: 18px; line-height: 1.6; color: var(--ncdr-text-mid); }
+  @media (max-width: 749px) {
+    .ncdr-range-chapter { padding: 44px 20px 32px; }
+    .ncdr-range-chapter__heading { font-size: 32px; }
+  }
+</style>
+
+{%- if section.settings.heading == blank -%}
+<div id="{{ section.settings.anchor | handleize }}" style="scroll-margin-top: 120px"></div>
+{%- else -%}
+<div class="ncdr-range-chapter" id="{{ section.settings.anchor | handleize }}">
+  <h2 class="ncdr-range-chapter__heading">{{ section.settings.heading }}</h2>
+  {%- if section.settings.subtext != blank -%}<p class="ncdr-range-chapter__sub">{{ section.settings.subtext }}</p>{%- endif -%}
+</div>
+
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "NCDR Range Chapter",
+  "tag": "section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor", "info": "One word, used by the jump buttons at the top of the page.", "default": "repair" },
+    { "type": "text", "id": "heading", "label": "Heading", "info": "Leave empty to use this only as a jump target." },
+    { "type": "textarea", "id": "subtext", "label": "Subtext" }
+  ],
+  "presets": [{ "name": "NCDR Range Chapter" }]
+}
+{% endschema %}

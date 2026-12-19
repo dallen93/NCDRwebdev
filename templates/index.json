@@ -10,81 +10,80 @@
 {
   "sections": {
     "image_banner": {
-      "type": "ncdr-hero",
+      "type": "ncdr-release-hero",
       "blocks": {
-        "stat_Da4bQy": {
-          "type": "stat",
+        "majesty": {
+          "type": "release",
           "settings": {
-            "number": "125",
-            "label": "Covered Bays"
+            "name": "Majesty Prestigio 14",
+            "image": "shopify://shop_images/Northcrest_Majesty_Prestigio_14_Carousel_Banner.png",
+            "link": "shopify://collections/majesty-prestigio-14",
+            "fit": "cover",
+            "focus_y": 55,
+            "background": "#000000"
           }
         },
-        "stat3": {
-          "type": "stat",
+        "xxio": {
+          "type": "release",
           "settings": {
-            "number": "40",
-            "label": "Years in Atlanta"
+            "name": "XXIO 14",
+            "image": "shopify://shop_images/XXIO_14_Hero_Banner.png",
+            "link": "shopify://collections/xxio-14",
+            "fit": "cover",
+            "focus_y": 50,
+            "background": "#000000"
           }
         },
-        "stat_KreFJw": {
-          "type": "stat",
+        "honma": {
+          "type": "release",
           "settings": {
-            "number": "5",
-            "label": "Premium Brands"
+            "name": "Honma Beres 10",
+            "image": "shopify://shop_images/BERES_10_Website_Banner_-_Final.webp",
+            "link": "shopify://collections/honma-beres-10",
+            "fit": "cover",
+            "focus_y": 20,
+            "background": "#ffffff"
           }
         },
-        "slide_1": {
-          "type": "slide",
+        "taylormade": {
+          "type": "release",
           "settings": {
-            "image": "shopify://shop_images/Pro_Shop_4.png",
-            "caption": "Premium Pro Shop"
+            "name": "TaylorMade Qi4D",
+            "image": "shopify://shop_images/Qi4D_Hero_Banner.webp",
+            "link": "shopify://collections/taylormade-qi4d",
+            "fit": "cover",
+            "focus_y": 50,
+            "background": "#12100a"
           }
         },
-        "slide_2": {
-          "type": "slide",
+        "callaway": {
+          "type": "release",
           "settings": {
-            "image": "shopify://shop_images/Home_Page_Carousel_Driving_Range_Bays_1.jpg",
-            "caption": "Driving Range Bays"
-          }
-        },
-        "slide_3": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Driving_Range_1.jpg",
-            "caption": "Grass Tees"
-          }
-        },
-        "slide_4": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Simulator_2_676384a0-47a8-4b69-9e65-857158a4068f.png",
-            "caption": "Indoor Simulators"
+            "name": "Callaway Quantum",
+            "image": "shopify://shop_images/Quantam_Family.jpg",
+            "link": "shopify://collections/callaway-quantum",
+            "fit": "contain",
+            "focus_y": 50,
+            "background": "#000000"
           }
         }
       },
       "block_order": [
-        "stat_Da4bQy",
-        "stat3",
-        "stat_KreFJw",
-        "slide_1",
-        "slide_2",
-        "slide_3",
-        "slide_4"
+        "majesty",
+        "xxio",
+        "honma",
+        "taylormade",
+        "callaway"
       ],
-      "custom_css": [],
       "settings": {
-        "eyebrow": "",
+        "autoplay_seconds": 6,
+        "carousel_label": "New releases",
         "heading": "Where Your",
         "heading_gold": "Game Grows.",
-        "subtext": "Atlanta's place to practice, play, and connect year-round. Whether you're stepping onto the grass tees or dialing in your swing on our premium turf bays, this is where your game grows. Rain or shine, we're ready when you are.",
         "cta_label": "Shop the Pro Shop",
         "cta_link": "shopify://collections/all",
-        "member_cta_1_label": "",
-        "member_cta_1_link": "",
-        "member_cta_2_label": "",
-        "member_cta_2_link": "",
-        "map_image": "shopify://shop_images/ATL_City_Map.webp",
-        "autoplay_interval": 4000
+        "cta2_label": "Explore the Range",
+        "cta2_link": "/pages/range"
       }
     },
     "trust_bar": {
@@ -130,7 +129,9 @@
             "badge": "Best Value",
             "feature_1": "45 Premium Balls",
             "feature_2": "Access to Grass Tees",
-            "feature_3": "Access to Turf Mat Bays"
+            "feature_3": "Access to Turf Mat Bays",
+            "next_price": "16",
+            "next_feature_1": "50 Premium Balls"
           }
         },
         "medium": {
@@ -142,7 +143,9 @@
             "badge": "Best Value",
             "feature_1": "90 Premium Balls",
             "feature_2": "Access to Grass Tees",
-            "feature_3": "Access to Turf Mat Bays"
+            "feature_3": "Access to Turf Mat Bays",
+            "next_price": "26",
+            "next_feature_1": "100 Premium Balls"
           }
         },
         "large": {
@@ -154,7 +157,9 @@
             "badge": "Best Value",
             "feature_1": "140 Premium Balls",
             "feature_2": "Access to Grass Tees",
-            "feature_3": "Access to Turf Mat Bays"
+            "feature_3": "Access to Turf Mat Bays",
+            "next_price": "30",
+            "next_feature_1": "150 Premium Balls"
           }
         }
       },
@@ -167,7 +172,8 @@
         "heading": "Hit More. Pay Less.",
         "subtext": "Premium range balls, access to grass tees, and turf mat bays. Every basket includes it all.",
         "coupon_label": "Save up to 20% with a Coupon Book →",
-        "coupon_link": "shopify://collections/all"
+        "coupon_link": "shopify://collections/all",
+        "switch_date": "2027-01-01"
       }
     },
     "facility_strip": {
@@ -178,7 +184,7 @@
           "settings": {
             "icon": "clock",
             "label": "Open Late",
-            "sublabel": "9am–11pm (9pm Sun)"
+            "sublabel": "9am–10pm (9pm Sun)"
           }
         },
         "item2": {
@@ -246,7 +252,7 @@
           "name": "Memberships?",
           "settings": {
             "question": "Does Northcrest offer memberships?",
-            "answer": "<p>Not at this time. Northcrest Golf Driving Range does not currently offer memberships of any kind. However, we do offer basket coupon books as a great alternative for regular guests. Available in large, medium, and small basket sizes, these books allow you to purchase 10 baskets at once. This offers built-in savings compared to buying individual baskets. <a href=\"/collections/all\">Shop coupon books →</a></p>"
+            "answer": "<p>Our Basket Pass starts January 1, 2027. For $25 a month, you pay less on every range basket and get 10% off food, gear and simulators (sale items excluded). <a href=\"/pages/membership\">See the Basket Pass →</a></p><p>We also offer basket coupon books for regular guests. Available in large, medium, and small basket sizes, these books allow you to purchase 10 baskets at once. This offers built-in savings compared to buying individual baskets. <a href=\"/collections/all\">Shop coupon books →</a></p>"
           }
         },
         "item_HWKJGQ": {
@@ -317,11 +323,11 @@
   },
   "order": [
     "image_banner",
+    "facility_strip",
     "trust_bar",
     "pro_shop",
     "simulator_home",
     "basket_pricing",
-    "facility_strip",
     "faq"
   ]
 }
