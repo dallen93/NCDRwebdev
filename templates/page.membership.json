@@ -85,7 +85,7 @@
         "benefits_heading": "What's included",
         "join_label": "Join now",
         "notify_label": "Get notified when it starts",
-        "terms_note": "*Items already on sale are excluded. Baskets are discounted, not free or unlimited. Tax not included."
+        "terms_note": "*Items already on sale are excluded. Baskets are discounted, not free or unlimited. Tax not included. Full terms are shown before you sign up."
       }
     },
     "pricing": {
@@ -197,7 +197,7 @@
           "type": "question",
           "settings": {
             "question": "How does billing work?",
-            "answer": "<p>Your card is charged $25 plus tax each month through Submatic, our subscription partner. Billing starts January 1, 2027. If you join after that, it starts the day you join.</p>",
+            "answer": "<p>Your card is charged $25 plus tax each month through Submatic, our subscription partner. If you sign up before January 1, 2027, nothing is charged until that day, and your pass and discounts start then. If you change your mind before January 1, cancel through the subscription portal and you won't be charged. If you join after January 1, billing starts the day you join.</p>",
             "placeholder": false
           }
         },
@@ -213,7 +213,7 @@
           "type": "question",
           "settings": {
             "question": "How does the digital pass work?",
-            "answer": "<p>After you join, we email you a digital pass with your own QR code. Add it to Apple Wallet or Google Wallet and scan it at the counter. Your pass is for you only and can't be shared.</p>",
+            "answer": "<p>When your pass starts, we email you a digital pass with your own QR code. Add it to Apple Wallet or Google Wallet and scan it at the counter. Your pass is for you only and can't be shared.</p>",
             "placeholder": false
           }
         },
@@ -253,7 +253,7 @@
       "settings": {
         "heading": "Ready to pay less?",
         "heading_accent": "Your next basket could cost less.",
-        "subtext": "Join online in a few minutes.\nYour digital pass is ready for your next visit.",
+        "subtext": "Join online in a few minutes.",
         "join_label": "Join now",
         "soon_heading": "Basket Pass starts January 1",
         "soon_heading_accent": "Be the first to know.",
@@ -274,7 +274,7 @@
         "hint_payment": "Choose a payment option to continue.",
         "how_heading": "How it works at Northcrest",
         "point_1_title": "Add your digital pass to your phone",
-        "point_1_body": "We email your pass for Apple Wallet or Google Wallet.",
+        "point_1_body": "When your pass starts, we email it to you for Apple Wallet or Google Wallet.",
         "point_2_title": "Scan it at the counter",
         "point_2_body": "Our staff check that your pass is active before ringing you up.",
         "point_3_title": "Pay the pass price on every basket",

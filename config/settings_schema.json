@@ -1486,6 +1486,17 @@
         "default": "Membership launches January 1, 2027."
       },
       {
+        "type": "text",
+        "id": "mem_start_date",
+        "label": "Pass start date (YYYY-MM-DD)",
+        "info": "The sign-up note below shows until this date."
+      },
+      {
+        "type": "text",
+        "id": "mem_prelaunch_note",
+        "label": "Sign-up note before the start date"
+      },
+      {
         "type": "header",
         "content": "Waitlist (Klaviyo)"
       },

@@ -46,6 +46,7 @@
       {%- if price_line != blank -%}
         <p class="mem-hero__price">{{ price_line }}</p>
       {%- endif -%}
+      {% render "ncdr-mem-prelaunch" %}
       <div class="mem-btns">
         <a
           href="#mem-plan"

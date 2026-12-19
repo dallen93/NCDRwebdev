@@ -1,0 +1,11 @@
+{%- comment -%}
+  Shows the pre-launch note until the start date in
+  Theme settings → Northcrest Membership, then disappears on its own.
+{%- endcomment -%}
+{%- liquid
+  assign pre_today = "now" | date: "%Y%m%d" | plus: 0
+  assign pre_start = settings.mem_start_date | default: "0" | remove: "-" | plus: 0
+-%}
+{%- if settings.mem_prelaunch_note != blank and pre_today < pre_start -%}
+  <p class="mem-prelaunch" style="margin: 16px 0; text-align: center; font-size: 18px; font-weight: 600; line-height: 1.5;">{{ settings.mem_prelaunch_note | escape }}</p>
+{%- endif -%}

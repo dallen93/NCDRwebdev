@@ -156,6 +156,7 @@
 
       <div class="mem-plan__cta">
         {%- if launch == 'live' -%}
+          {% render "ncdr-mem-prelaunch" %}
           <a href="#mem-plan" class="mem-btn mem-btn--green mem-btn--block" data-mem-open aria-haspopup="dialog">
             {{- section.settings.join_label | escape -}}
           </a>

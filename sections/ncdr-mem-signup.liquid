@@ -173,6 +173,7 @@
       {%- comment -%} ── STEP: review and agree ── {%- endcomment -%}
       <section class="mem-signup__step" data-mem-step="review" aria-labelledby="{{ uid }}-h-review" hidden>
         <h2 class="mem-signup__heading" id="{{ uid }}-h-review" tabindex="-1">{{ section.settings.review_heading | escape }}</h2>
+        {% render "ncdr-mem-prelaunch" %}
         <dl class="mem-signup__summary">
           <div><dt>Plan</dt><dd>{{ plan_name }}</dd></div>
           <div><dt>Payment option</dt><dd data-mem-summary="label"></dd></div>
