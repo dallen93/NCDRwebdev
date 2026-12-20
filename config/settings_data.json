@@ -129,6 +129,18 @@
     "cart_drawer_collection": "",
     "cart_color_scheme": "scheme-1",
     "mem_launch_mode": "live",
+    "mem_launch_note": "Basket Pass starts January 1, 2027.",
+    "mem_start_date": "2027-01-01",
+    "mem_prelaunch_note": "Sign up now. Your pass starts January 1, and you won't be charged until then.",
+    "mem_plan_name": "Basket Pass",
+    "mem_monthly_price": 25,
+    "mem_monthly_url": "https://submatic.io/store/11982/subscribe",
+    "mem_prepay_a_enabled": false,
+    "mem_prepay_b_enabled": false,
+    "mem_notice_period": "no notice needed",
+    "mem_terms": "<ul><li><strong>Recurring billing.</strong> By joining, you authorize Northcrest Golf to charge your card $25.00 plus applicable tax each month until you cancel. Billing begins January 1, 2027, or the day you join if later. If you sign up before January 1, your pass and discounts are not active until that day.</li><li><strong>Cancelling.</strong> Cancel any time through the subscription portal. All cancellations must be made there. For help, email management@northcrestgolf.com. Cancelling stops future charges. Your benefits continue through the end of the month you've paid for. Partial months are not refunded.</li><li><strong>What's included.</strong> Pass-holder prices on range baskets and coupon books, and 10% off food and beverage, merchandise (clubs included) and simulator bookings. The 10% discount does not apply to items already on sale. Baskets are discounted, not free or unlimited.</li><li><strong>Your QR code.</strong> Your pass and QR code are for you only and cannot be shared or transferred. Staff may ask for ID.</li><li><strong>Birthday.</strong> Pass holders receive one free basket in their birthday month. It expires at the end of that month and does not roll over.</li><li><strong>Changes.</strong> Northcrest may change prices or benefits with at least 30 days' notice by email.</li><li><strong>Discounts.</strong> Pass discounts cannot be combined with other offers unless Northcrest says otherwise.</li><li><strong>Range rules.</strong> Pass holders must follow all posted range and safety rules. Northcrest may cancel a pass that is shared or misused, without refund.</li><li><strong>Emails.</strong> By signing up, you agree to receive emails from Northcrest Golf about your pass, news and offers. Unsubscribe anytime.</li></ul>",
+    "mem_billing_partner": "Submatic",
+    "mem_billing_line": "Payment is processed securely by Submatic, Northcrest's subscription partner.",
     "sections": {
       "main-password-header": {
         "type": "main-password-header",
@@ -207,19 +219,7 @@
           "shadow": "#1c1c1c"
         }
       }
-    },
-    "mem_plan_name": "Basket Pass",
-    "mem_monthly_price": 25,
-    "mem_launch_note": "Basket Pass starts January 1, 2027.",
-    "mem_prepay_a_enabled": false,
-    "mem_prepay_b_enabled": false,
-    "mem_notice_period": "no notice needed",
-    "mem_billing_partner": "Submatic",
-    "mem_billing_line": "Payment is processed securely by Submatic, Northcrest's subscription partner.",
-    "mem_terms": "<ul><li><strong>Recurring billing.</strong> By joining, you authorize Northcrest Golf to charge your card $25.00 plus applicable tax each month until you cancel. Billing begins January 1, 2027, or the day you join if later. If you sign up before January 1, your pass and discounts are not active until that day.</li><li><strong>Cancelling.</strong> Cancel any time through the subscription portal. All cancellations must be made there. For help, email management@northcrestgolf.com. Cancelling stops future charges. Your benefits continue through the end of the month you've paid for. Partial months are not refunded.</li><li><strong>What's included.</strong> Pass-holder prices on range baskets and coupon books, and 10% off food and beverage, merchandise (clubs included) and simulator bookings. The 10% discount does not apply to items already on sale. Baskets are discounted, not free or unlimited.</li><li><strong>Your QR code.</strong> Your pass and QR code are for you only and cannot be shared or transferred. Staff may ask for ID.</li><li><strong>Birthday.</strong> Pass holders receive one free basket in their birthday month. It expires at the end of that month and does not roll over.</li><li><strong>Changes.</strong> Northcrest may change prices or benefits with at least 30 days' notice by email.</li><li><strong>Discounts.</strong> Pass discounts cannot be combined with other offers unless Northcrest says otherwise.</li><li><strong>Range rules.</strong> Pass holders must follow all posted range and safety rules. Northcrest may cancel a pass that is shared or misused, without refund.</li><li><strong>Emails.</strong> By signing up, you agree to receive emails from Northcrest Golf about your pass, news and offers. Unsubscribe anytime.</li></ul>",
-    "mem_monthly_url": "https://submatic.io/store/11982/subscribe",
-    "mem_start_date": "2027-01-01",
-    "mem_prelaunch_note": "Sign up now. Your pass starts January 1, and you won't be charged until then."
+    }
   },
   "presets": {
     "Dawn": {
