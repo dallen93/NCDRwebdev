@@ -15,7 +15,7 @@
         "pc1": {
           "type": "photo_card",
           "settings": {
-            "image": "",
+            "image": "shopify://shop_images/Honma_Beres_10_5_Star_Men-s_Driver_1.webp",
             "title": "Takumi Craftsmanship",
             "description": "Each Beres 10 driver is hand-finished by master Takumi craftsmen in Sakata, Japan — a tradition of artistry that no machine can replicate."
           }
@@ -23,7 +23,7 @@
         "pc2": {
           "type": "photo_card",
           "settings": {
-            "image": "",
+            "image": "shopify://shop_images/Honma_Gear_Family.png",
             "title": "Edo Kiriko Inspiration",
             "description": "Intricate patterns inspired by traditional Edo Kiriko glass-cutting techniques adorn every club, making Beres 10 a true work of art."
           }
@@ -31,19 +31,23 @@
         "pc3": {
           "type": "photo_card",
           "settings": {
-            "image": "",
+            "image": "shopify://shop_images/Honma_Beres_10_5_Star_Men-s_Irons_1.webp",
             "title": "Effortless Power & Precision",
             "description": "Advanced materials engineering beneath the artisan exterior delivers effortless power, balance, and precision for the discerning golfer."
           }
         }
       },
-      "block_order": ["pc1", "pc2", "pc3"],
+      "block_order": [
+        "pc1",
+        "pc2",
+        "pc3"
+      ],
       "settings": {
         "title": "Honma Beres 10",
         "hero_eyebrow": "Handcrafted in Sakata. Available at Northcrest.",
         "hero_subtitle": "Handcrafted in Sakata.",
         "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
-        "hero_video": "",
+        "hero_video": "https://cdn.shopify.com/videos/c/vp/93e6c3f958144be3b04cdbaabf264439/93e6c3f958144be3b04cdbaabf264439.SD-480p-1.5Mbps-93745907.mp4",
         "intro_heading": "Where Mastery Meets Performance",
         "intro_body": "Honma's Beres 10 series represents the tenth generation of Japan's most revered golf club collection. Hand-finished by master Takumi craftsmen in Sakata, each club blends traditional artistry inspired by Edo Kiriko glass-cutting techniques with advanced materials engineered for effortless power and precision. Northcrest is honored to present this exceptional collection.",
         "excl_text": "For over 65 years, Honma has crafted the world's most <strong>luxurious</strong> golf equipment in their Sakata studio. The Beres collection has long been recognized globally as the choice of golfers who value craftsmanship at its most <strong>elevated</strong> level. Northcrest offers personalized guidance to help you experience the refinement, balance, and performance that define Beres 10.",
@@ -55,7 +59,7 @@
         "cta_btn1_link": "tel:770-723-0002",
         "cta_btn2_label": "Message the Pro Shop",
         "cta_btn2_link": "shopify://pages/contact",
-        "cta_bg_image": "",
+        "cta_bg_image": "shopify://shop_images/Honma_CTA_Sharing_Club.png",
         "collection_eyebrow": "The Beres 10 Collection",
         "collection_heading": "Handcrafted Excellence. Japanese Mastery.",
         "collection_sub": "Select a club below to learn more"
@@ -78,7 +82,10 @@
           }
         }
       },
-      "block_order": ["heading_honma", "text_honma"],
+      "block_order": [
+        "heading_honma",
+        "text_honma"
+      ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
         "desktop_content_position": "center",
@@ -93,7 +100,7 @@
       "type": "featured-collection",
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
-        "collection": "honma",
+        "collection": "honma-beres-10",
         "products_to_show": 4,
         "title": "",
         "heading_size": "h1",
@@ -119,5 +126,9 @@
       }
     }
   },
-  "order": ["release", "rich_text_honma", "featured_collection_honma"]
+  "order": [
+    "release",
+    "rich_text_honma",
+    "featured_collection_honma"
+  ]
 }

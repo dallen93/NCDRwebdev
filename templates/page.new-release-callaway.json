@@ -15,7 +15,7 @@
         "pc1": {
           "type": "photo_card",
           "settings": {
-            "image": "",
+            "image": "shopify://shop_images/Quantum_Men-s_Max_Fast_Driver_1_ab05143e-f66a-44fd-9c65-46b988a6aa7b.webp",
             "title": "Precision at Address",
             "description": "Quantum's AI-optimized face geometry ensures every shot launches with maximum speed and pinpoint accuracy from tee to fairway."
           }
@@ -23,7 +23,7 @@
         "pc2": {
           "type": "photo_card",
           "settings": {
-            "image": "",
+            "image": "shopify://shop_images/Quantum_Men-s_Max_Irons_-_Steel_Shaft_1.webp",
             "title": "Engineered Contact",
             "description": "The Quantum face delivers a responsive, premium feel at impact — backed by AI-driven material science that pushes the limits of performance."
           }
@@ -31,13 +31,17 @@
         "pc3": {
           "type": "photo_card",
           "settings": {
-            "image": "",
+            "image": "shopify://shop_images/Quantum_Men-s_Max_Fairway_Wood_1_69637df3-404a-4071-9240-8b0399c0132a.webp",
             "title": "Control. Confidence. Distance.",
             "description": "From driver to irons, every Quantum club is built to give you the confidence to attack any hole with speed and stability."
           }
         }
       },
-      "block_order": ["pc1", "pc2", "pc3"],
+      "block_order": [
+        "pc1",
+        "pc2",
+        "pc3"
+      ],
       "settings": {
         "title": "Callaway Quantum",
         "hero_eyebrow": "AI-Driven Innovation. Available at Northcrest.",
@@ -78,7 +82,10 @@
           }
         }
       },
-      "block_order": ["heading_callaway", "text_callaway"],
+      "block_order": [
+        "heading_callaway",
+        "text_callaway"
+      ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
         "desktop_content_position": "center",
@@ -93,7 +100,7 @@
       "type": "featured-collection",
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
-        "collection": "callaway",
+        "collection": "callaway-quantum",
         "products_to_show": 4,
         "title": "",
         "heading_size": "h1",
@@ -119,5 +126,9 @@
       }
     }
   },
-  "order": ["release", "rich_text_callaway", "featured_collection_callaway"]
+  "order": [
+    "release",
+    "rich_text_callaway",
+    "featured_collection_callaway"
+  ]
 }
