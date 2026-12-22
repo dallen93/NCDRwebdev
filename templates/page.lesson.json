@@ -74,7 +74,8 @@
             "bio": "Ho H-Yu brings more than 20 years of coaching experience to Northcrest Golf Driving Range. He offers expert instruction for golfers at every level and places special emphasis on the short game, focusing on chipping, putting, and precision around the green. His teaching helps players build consistency and confidence in the areas that matter most.\n\nHe began studying golf in Korea in 1985 and moved to the United States in 1989 to pursue the sport more competitively. Since entering the PGA apprenticeship program in 1999, he has remained committed to advancing his professional credentials and is currently pursuing PGA Class A membership. Over the years, Ho has played on local and mini tours across the U.S. and continues to refine his skills through study and competition. He is also a proud member of the United States Golf Association (USGA).\n\nHo is known for his calm demeanor and technical insight. His coaching style is tailored to each player's needs and designed to help golfers improve their game with clarity and purpose.",
             "native_language": "한국어 버전",
             "native_bio": "호 H-Yu 코치는 20년 이상의 지도 경험을 바탕으로, 모든 수준의 골퍼에게 전문적인 지도를 제공합니다. 그의 지도는 특히 쇼트 게임에 중점을 두며, 칩샷과 퍼팅, 그리고 그린 주변의 정밀한 플레이를 통해 일관성과 자신감을 키울 수 있도록 돕습니다.\n\n그는 1985년 한국에서 골프를 공부하기 시작했으며, 1989년에 미국으로 이주하여 경쟁력 있는 선수로서의 여정을 이어갔습니다. 1999년 PGA 견습 프로그램에 참여한 이후, 전문 자격 향상을 위해 꾸준히 노력해 왔으며 현재 PGA Class A 회원 자격을 취득하기 위해 학습 중입니다. 미국 전역의 지역 및 미니 투어에서 활약한 그는 현재도 지속적으로 기술을 연마하고 있으며, 미국골프협회(USGA)의 정회원으로 활동하고 있습니다.\n\n차분한 성격과 기술적인 통찰력을 갖춘 호 코치는 골퍼들이 탄탄한 기초를 다지고 명확한 방향성을 가지고 실력을 향상시킬 수 있도록 지원합니다."
-          }
+          },
+          "disabled": true
         },
         "i6": {
           "type": "instructor",
@@ -86,15 +87,28 @@
             "native_language": "",
             "native_bio": ""
           }
+        },
+        "i7": {
+          "type": "instructor",
+          "settings": {
+            "name": "Phillis Meti",
+            "credential": "NZPGA Class A Member",
+            "badge": "Head Professional",
+            "photo": "shopify://shop_images/Phillis_Meti_Headshot.png",
+            "bio": "Phillis is Northcrest Golf's Head Professional and a five-time World Long Drive Champion. She has spent 20 years in the game working out how golfers create speed, and how to keep that speed under control. She holds the 414-yard world record, but her lessons focus on your game, not hers.\n\nMost students come to Phillis with a specific problem: distance that has dropped off, a driver they can't trust, or a swing that works on the range but falls apart on the course. She finds the cause before she changes anything. Then she gives you a clear plan to add speed without losing accuracy, build a swing you can repeat, and stay composed when the shot matters.\n\nShe coaches juniors through adults, from beginners to competitive players.",
+            "native_language": "",
+            "native_bio": ""
+          }
         }
       },
       "block_order": [
         "i1",
+        "i7",
         "i2",
         "i3",
         "i4",
-        "i5",
-        "i6"
+        "i6",
+        "i5"
       ],
       "settings": {
         "heading": "Meet Our Pros"

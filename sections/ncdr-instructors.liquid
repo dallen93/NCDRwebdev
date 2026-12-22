@@ -48,6 +48,16 @@
     cursor: pointer;
     transition: box-shadow 0.2s, transform 0.2s;
   }
+  .ncdr-instructor-card { position: relative; overflow: hidden; padding-top: 52px; }
+  .ncdr-instructor-card--featured { border: 2px solid var(--ncdr-gold, #C9A84C); }
+  .ncdr-instructor-card__band {
+    position: absolute; top: 0; left: 0; right: 0;
+    background: var(--ncdr-green, #3A582B); color: #fff;
+    font-family: var(--ncdr-font-heading); font-size: 14px; font-weight: 500;
+    letter-spacing: 0.14em; text-transform: uppercase; line-height: 1;
+    padding: 9px 8px; text-align: center;
+  }
+  .ncdr-instructor-card--featured .ncdr-instructor-card__avatar { border-color: var(--ncdr-gold, #C9A84C); }
   .ncdr-instructor-card:hover {
     box-shadow: 0 6px 24px rgba(0,0,0,0.08);
     transform: translateY(-2px);
@@ -257,7 +267,8 @@
 
   <div class="ncdr-instructors__grid">
     {%- for block in section.blocks -%}
-      <div class="ncdr-instructor-card" onclick="ncdrOpenInstructor('{{ block.id }}')" role="button" tabindex="0" aria-label="View {{ block.settings.name }} bio">
+      <div class="ncdr-instructor-card{% if block.settings.badge != blank %} ncdr-instructor-card--featured{% endif %}" {{ block.shopify_attributes }} onclick="ncdrOpenInstructor('{{ block.id }}')" role="button" tabindex="0" aria-label="View {{ block.settings.name }} bio">
+        {%- if block.settings.badge != blank -%}<div class="ncdr-instructor-card__band">{{ block.settings.badge | escape }}</div>{%- endif -%}
         <div class="ncdr-instructor-card__avatar">
           {%- if block.settings.photo != blank -%}
             <img src="{{ block.settings.photo | image_url: width: 160 }}" alt="{{ block.settings.name | escape }}" width="80" height="80" loading="lazy">
@@ -385,6 +396,7 @@
       "settings": [
         { "type": "text", "id": "name", "label": "Name" },
         { "type": "text", "id": "credential", "label": "Credential / Title" },
+        { "type": "text", "id": "badge", "label": "Banner over the card (optional)", "info": "For example: Head Professional. Adds a green banner and gold border to this card only." },
         { "type": "image_picker", "id": "photo", "label": "Photo (optional)" },
         { "type": "textarea", "id": "bio", "label": "Bio (English)" },
         { "type": "text", "id": "native_language", "label": "Native language name (e.g. Korean)" },
