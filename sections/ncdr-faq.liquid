@@ -1,7 +1,8 @@
 <div class="ncdr-faq" style="padding:64px 60px;background:#fff;border-top:1px solid var(--ncdr-light-gray);">
   <div style="max-width:760px;margin:0 auto;">
     
-    <h2 style="font-size:32px;font-weight:600;text-transform:uppercase;margin-bottom:36px;">{{ section.settings.heading }}</h2>
+    {%- if section.settings.page_title -%}{%- assign faq_tag = "h1" -%}{%- else -%}{%- assign faq_tag = "h2" -%}{%- endif -%}
+    <{{ faq_tag }} style="font-size:32px;font-weight:600;text-transform:uppercase;margin-bottom:36px;">{{ section.settings.heading }}</{{ faq_tag }}>
 
     <div class="ncdr-faq-list">
       {%- for block in section.blocks -%}
@@ -37,7 +38,8 @@
   "name": "FAQ Accordion",
   "tag": "section",
   "settings": [
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Frequently Asked Questions" }
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Frequently Asked Questions" },
+    { "type": "checkbox", "id": "page_title", "label": "Use heading as the page title", "info": "Turn on when this section is the main content of its own page.", "default": false }
   ],
   "blocks": [
     {
