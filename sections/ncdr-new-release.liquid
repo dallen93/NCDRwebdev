@@ -753,11 +753,17 @@
           <input class="nrel-interest-form__input" type="tel" name="contact[phone]" placeholder="(Optional) Your phone number" autocomplete="tel">
           <fieldset class="nrel-interest-form__choices">
             <legend class="nrel-interest-form__legend">What are you interested in? <span>Check all that apply.</span></legend>
-            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: Full Set Fitting]" value="Yes"> Full Set Fitting</label>
-            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: Driver / Fairway Wood / Hybrid]" value="Yes"> Driver / Fairway Wood / Hybrid</label>
-            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: Irons]" value="Yes"> Irons</label>
-            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: Wedges / Putter]" value="Yes"> Wedges / Putter</label>
-            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: General Inquiry]" value="Yes"> General Inquiry</label>
+            {%- assign interest_opts = section.settings.interest_options | default: "Full Set Fitting
+Driver / Fairway Wood / Hybrid
+Irons
+Wedges / Putter
+General Inquiry" | newline_to_br | split: '<br />' -%}
+            {%- for opt in interest_opts -%}
+              {%- assign o = opt | strip -%}
+              {%- if o != blank -%}
+                <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: {{ o | escape }}]" value="Yes"> {{ o | escape }}</label>
+              {%- endif -%}
+            {%- endfor -%}
           </fieldset>
           <textarea class="nrel-interest-form__input nrel-interest-form__textarea" name="contact[body]" placeholder="Let us know what you're looking for or any questions you have" rows="4"></textarea>
           <button type="submit" class="nrel-interest-form__submit">Send Message</button>
@@ -994,6 +1000,7 @@
     { "type": "text", "id": "hero_sub2", "label": "Hero sub-line (gold)", "default": "Available at Northcrest Golf · Atlanta, GA" },
     { "type": "text", "id": "hero_video", "label": "Hero video URL (MP4 direct link or YouTube URL)" },
     { "type": "checkbox", "id": "hide_hero", "label": "Hide hero and contact form", "default": false, "info": "For a second copy of this section lower on the page, e.g. the closing band on gear pages." },
+    { "type": "textarea", "id": "interest_options", "label": "Interest form checkboxes", "info": "One option per line. Leave blank for the golf club list." },
     { "type": "image_picker", "id": "hero_image", "label": "Hero fallback image (used if no video)" },
 
     { "type": "header", "content": "Intro" },
