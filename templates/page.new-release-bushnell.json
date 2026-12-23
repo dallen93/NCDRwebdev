@@ -11,122 +11,171 @@
   "sections": {
     "release": {
       "type": "ncdr-new-release",
-      "blocks": {
-        "pc1": {
-          "type": "photo_card",
-          "settings": {
-            "image": "",
-            "title": "Tour Trusted Accuracy",
-            "description": "Bushnell's PinSeeker with JOLT technology vibrates to confirm you've locked onto the pin — trusted on tour for over 25 years."
-          }
-        },
-        "pc2": {
-          "type": "photo_card",
-          "settings": {
-            "image": "",
-            "title": "Slope-Switch Technology",
-            "description": "Instant slope on/off toggle keeps you tournament-legal while giving you the option to play with slope-adjusted distances in casual rounds."
-          }
-        },
-        "pc3": {
-          "type": "photo_card",
-          "settings": {
-            "image": "",
-            "title": "Vivid Display",
-            "description": "Bright, easy-to-read display with dual-color modes adapts to any lighting condition — morning sun, afternoon shade, or overcast skies."
-          }
-        }
-      },
-      "block_order": [
-        "pc1",
-        "pc2",
-        "pc3"
-      ],
       "settings": {
-        "title": "Bushnell Tour V6",
+        "title": "Bushnell Golf",
         "hero_eyebrow": "",
-        "hero_subtitle": "The Rangefinder of Record.",
+        "hero_subtitle": "Tour-Trusted Distance.",
         "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
         "hero_video": "",
-        "intro_heading": "25 Years of Tour-Level Precision",
-        "intro_body": "Bushnell Golf has been the standard bearer in golf rangefinding for over two decades. The Tour V6 continues that legacy with faster acquisition, sharper optics, and the PinSeeker with JOLT vibration confirmation that tour caddies rely on. Available now at Northcrest Golf.",
-        "excl_text": "Northcrest carries the full Bushnell Golf lineup, including the Tour V6 and Tour V6 Shift. <strong>Our staff can walk you through every feature</strong> and help you select the right model for your game and budget.",
-        "cta_heading": "Get Your Bushnell at Northcrest",
-        "cta_sub": "<b>The most trusted name in golf rangefinding is available at Northcrest. Come try the Tour V6 or contact us about current inventory.</b>",
+        "hide_hero": false,
+        "intro_heading": "Rangefinders and GPS for Every Round",
+        "intro_body": "Bushnell makes tour-trusted laser rangefinders, and now GPS speakers that put yardages and music on your cart. Northcrest carries the Tour V7 Shift and both Wingman speakers, so you can try each one in person before you buy.",
+        "excl_text": "",
+        "cta_heading": "",
+        "cta_sub": "<b>Stop by the pro shop or message us to check availability on a specific model.</b>",
+        "cta_sub_width": 460,
         "cta_btn1_label": "Call the Pro Shop",
         "cta_btn1_link": "tel:770-723-0002",
         "cta_btn2_label": "Message the Pro Shop",
         "cta_btn2_link": "shopify://pages/contact",
         "cta_bg_image": "",
+        "cta_style": "tint",
         "collection_eyebrow": "",
-        "collection_heading": "Tour-Trusted. Distance-Proven.",
-        "collection_sub": "Select a rangefinder below to learn more"
+        "collection_heading": "",
+        "collection_sub": "",
+        "interest_options": "Wingman Mini speaker\nWingman HD speaker\nTour V7 Shift rangefinder\nGeneral Inquiry",
+        "hero_image": "shopify://shop_images/WINGMAN_HD_Lifestyle_1.jpg"
       }
     },
-    "rich_text_bushnell": {
-      "type": "rich-text",
+    "spotlights": {
+      "type": "ncdr-gear-spotlight",
       "blocks": {
-        "heading_bushnell": {
-          "type": "heading",
+        "b1": {
+          "type": "spotlight",
           "settings": {
-            "heading": "THE BUSHNELL GOLF COLLECTION",
-            "heading_size": "h1"
+            "product": "bushnell-wingman-mini-gps-speaker",
+            "heading": "Wingman Mini",
+            "jump_label": "",
+            "kind": "Clip-on GPS speaker",
+            "image": "shopify://shop_images/BG-362311_WingmanMini_Hero_Flat_-_Medium_cbd238b2-fb08-4da6-8de1-f6f883fe7aa6.png",
+            "image_fit": "contain",
+            "video_url": "",
+            "story": "<p>A compact speaker that plays your music and calls out front, center and back yardages at the press of a button. Clip it to your bag when you walk or snap it to the cart with the BITE magnet when you ride.</p>",
+            "spec1_label": "Distances",
+            "spec1_value": "Audible, 38,000+ courses",
+            "spec2_label": "Battery",
+            "spec2_value": "Up to 10 hours",
+            "spec3_label": "Waterproof",
+            "spec3_value": "IPX7",
+            "spec4_label": "Mount",
+            "spec4_value": "BITE magnet and clip",
+            "spec5_label": "",
+            "spec5_value": "",
+            "spec6_label": "",
+            "spec6_value": "",
+            "spec7_label": "",
+            "spec7_value": "",
+            "spec8_label": "",
+            "spec8_value": "",
+            "button_label": "View details"
           }
         },
-        "text_bushnell": {
-          "type": "text",
+        "b2": {
+          "type": "spotlight",
           "settings": {
-            "text": "<p>TOUR-TRUSTED.<br/>DISTANCE-PROVEN.</p>"
+            "product": "bushnell-wingman-hd-gps-speaker",
+            "heading": "Wingman HD",
+            "jump_label": "",
+            "kind": "GPS speaker with HD touchscreen",
+            "image": "shopify://shop_images/WINGMAN_HD_Carousel_Image_1__93749.1760039492.386.513_c2959888-8393-49f9-bd6a-77908e835669.png",
+            "image_fit": "contain",
+            "video_url": "",
+            "story": "<p>Bushnell's GPS speaker now has a 3.5-inch color touchscreen with hole and green views, hazard distances and front, center and back yardages, plus 360-degree sound from two 15-watt speakers.</p>",
+            "spec1_label": "Screen",
+            "spec1_value": "3.5-inch color HD touchscreen",
+            "spec2_label": "Sound",
+            "spec2_value": "Two 15W speakers, 360-degree",
+            "spec3_label": "Waterproof",
+            "spec3_value": "IP67",
+            "spec4_label": "Mount",
+            "spec4_value": "BITE magnet",
+            "spec5_label": "",
+            "spec5_value": "",
+            "spec6_label": "",
+            "spec6_value": "",
+            "spec7_label": "",
+            "spec7_value": "",
+            "spec8_label": "",
+            "spec8_value": "",
+            "button_label": "View details"
+          }
+        },
+        "b3": {
+          "type": "spotlight",
+          "settings": {
+            "product": "bushnell-tour-v7-shift-rangefinder",
+            "heading": "Tour V7 Shift",
+            "jump_label": "",
+            "kind": "Laser rangefinder with Slope",
+            "image": "shopify://shop_images/TOUR_V7_Carousel_Image_1__03665.1773382564.386.513_fa921b3e-6d9e-4449-9297-a97d5faa0802.png",
+            "image_fit": "contain",
+            "video_url": "",
+            "story": "<p>The tour-trusted Tour V7 with Slope and a red and green OLED display. PinSeeker with Visual JOLT vibrates and flashes when you lock onto the flag, and Slope switches off for tournament play.</p>",
+            "spec1_label": "Range",
+            "spec1_value": "5 to 1,300 yards",
+            "spec2_label": "Magnification",
+            "spec2_value": "6x",
+            "spec3_label": "Slope",
+            "spec3_value": "Slope-Switch, tournament legal",
+            "spec4_label": "Waterproof",
+            "spec4_value": "IPX6",
+            "spec5_label": "",
+            "spec5_value": "",
+            "spec6_label": "",
+            "spec6_value": "",
+            "spec7_label": "",
+            "spec7_value": "",
+            "spec8_label": "",
+            "spec8_value": "",
+            "button_label": "View details"
           }
         }
       },
       "block_order": [
-        "heading_bushnell",
-        "text_bushnell"
+        "b1",
+        "b2",
+        "b3"
       ],
-      "name": "t:sections.rich-text.presets.name",
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 12
+        "heading": "The Bushnell Lineup",
+        "subheading": "Two GPS speakers and the Tour V7 Shift rangefinder. See all three in the Northcrest pro shop.",
+        "header_bg": "",
+        "show_jumps": true,
+        "fallback_link": "",
+        "show_compare": false,
+        "compare_heading": "Compare Models"
       }
     },
-    "featured_collection_bushnell": {
-      "type": "featured-collection",
-      "name": "t:sections.featured-collection.presets.name",
+    "release_close": {
+      "type": "ncdr-new-release",
       "settings": {
-        "collection": "bushnell",
-        "products_to_show": 4,
-        "title": "",
-        "heading_size": "h1",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "columns_desktop": 4,
-        "enable_desktop_slider": false,
-        "full_width": true,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "color_scheme": "",
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": true,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 12,
-        "padding_bottom": 36
+        "title": "Bushnell Golf",
+        "hero_eyebrow": "",
+        "hero_subtitle": "Know Your Distance.",
+        "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
+        "hero_video": "",
+        "hide_hero": true,
+        "intro_heading": "",
+        "intro_body": "",
+        "excl_text": "",
+        "cta_heading": "Try Bushnell in the Pro Shop",
+        "cta_sub": "<b>Our team can show you the Tour V7 Shift and both Wingman speakers side by side.</b>",
+        "cta_sub_width": 640,
+        "cta_btn1_label": "Call the Pro Shop",
+        "cta_btn1_link": "tel:770-723-0002",
+        "cta_btn2_label": "Message the Pro Shop",
+        "cta_btn2_link": "shopify://pages/contact",
+        "cta_bg_image": "shopify://shop_images/WINGMAN_HD_Lifestyle_1.jpg",
+        "cta_style": "tint",
+        "collection_eyebrow": "",
+        "collection_heading": "",
+        "collection_sub": ""
       }
     }
   },
   "order": [
     "release",
-    "rich_text_bushnell",
-    "featured_collection_bushnell"
+    "spotlights",
+    "release_close"
   ]
 }
