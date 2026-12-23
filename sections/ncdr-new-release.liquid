@@ -390,6 +390,7 @@
   }
 
   .nrel-cta__sub {
+    text-wrap: balance;
     font-size: 16px;
     color: var(--ncdr-gold);
     line-height: 1.7;
@@ -700,7 +701,7 @@
     <div class="nrel-cta__content nrel-reveal">
       <h2 class="nrel-cta__heading">{{ section.settings.cta_heading }}</h2>
       {%- if section.settings.cta_sub != blank -%}
-        <p class="nrel-cta__sub">{{ section.settings.cta_sub }}</p>
+        <p class="nrel-cta__sub"{% if section.settings.cta_sub_width != blank %} style="max-width: {{ section.settings.cta_sub_width }}px;"{% endif %}>{{ section.settings.cta_sub }}</p>
       {%- endif -%}
       <div class="nrel-cta__buttons">
         {%- if section.settings.cta_btn1_label != blank -%}
@@ -1028,6 +1029,7 @@
     { "type": "header", "content": "CTA Section" },
     { "type": "text", "id": "cta_heading", "label": "CTA heading", "default": "Experience Prestigio 14 In Person" },
     { "type": "textarea", "id": "cta_sub", "label": "CTA subtext", "default": "Schedule a private consultation with our team. Discover the ease, balance, and precision that define Majesty's newest flagship series." },
+    { "type": "range", "id": "cta_sub_width", "label": "CTA subtext width", "min": 400, "max": 900, "step": 20, "unit": "px", "default": 460, "info": "Widen to fit the subtext on fewer lines." },
     { "type": "text", "id": "cta_btn1_label", "label": "Button 1 label", "default": "Call the Pro Shop" },
     { "type": "url", "id": "cta_btn1_link", "label": "Button 1 link" },
     { "type": "text", "id": "cta_btn2_label", "label": "Button 2 label", "default": "Message the Pro Shop" },
