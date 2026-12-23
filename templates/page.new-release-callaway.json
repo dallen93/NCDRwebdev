@@ -15,7 +15,7 @@
         "pc1": {
           "type": "photo_card",
           "settings": {
-            "image": "shopify://shop_images/Quantum_Men-s_Max_Fast_Driver_1_ab05143e-f66a-44fd-9c65-46b988a6aa7b.webp",
+            "image": "shopify://shop_images/Callaway_Quantum_Lifestyle_Driver.jpg",
             "title": "Precision at Address",
             "description": "Quantum's AI-optimized face geometry ensures every shot launches with maximum speed and pinpoint accuracy from tee to fairway."
           }
@@ -23,7 +23,7 @@
         "pc2": {
           "type": "photo_card",
           "settings": {
-            "image": "shopify://shop_images/Quantum_Men-s_Max_Irons_-_Steel_Shaft_1.webp",
+            "image": "shopify://shop_images/Callaway_Quantum_Lifestyle_Irons.jpg",
             "title": "Engineered Contact",
             "description": "The Quantum face delivers a responsive, premium feel at impact — backed by AI-driven material science that pushes the limits of performance."
           }
@@ -31,7 +31,7 @@
         "pc3": {
           "type": "photo_card",
           "settings": {
-            "image": "shopify://shop_images/Quantum_Men-s_Max_Fairway_Wood_1_69637df3-404a-4071-9240-8b0399c0132a.webp",
+            "image": "shopify://shop_images/Callaway_Quantum_Lifestyle_Fairway.jpg",
             "title": "Control. Confidence. Distance.",
             "description": "From driver to irons, every Quantum club is built to give you the confidence to attack any hole with speed and stability."
           }
@@ -47,7 +47,7 @@
         "hero_eyebrow": "",
         "hero_subtitle": "AI-Driven Innovation.",
         "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
-        "hero_video": "",
+        "hero_video": "https://assets.contentstack.io/v3/assets/bltf7bc8e0c7e024392/blt0b34cf30e1e1d57d/6a1db4322b75a21c610794ea/Quantum_3D_Driver_Marketing_Page_1920x1280.webm",
         "intro_heading": "A Leap Forward in Performance",
         "intro_body": "Callaway's Quantum series represents a new era of golf club design — combining AI-driven innovation with premium materials to deliver unprecedented speed, stability, and feel. Northcrest is excited to bring Quantum technology to Atlanta golfers.",
         "excl_text": "Callaway has earned its place as one of golf's most trusted names through <strong>relentless</strong> innovation and performance. Northcrest offers personalized fittings to help you experience the <strong>craftsmanship</strong> and breakthrough technology behind the Quantum series.",
@@ -59,7 +59,7 @@
         "cta_btn1_link": "tel:770-723-0002",
         "cta_btn2_label": "Message the Pro Shop",
         "cta_btn2_link": "shopify://pages/contact",
-        "cta_bg_image": "",
+        "cta_bg_image": "shopify://shop_images/Callaway_Quantum_CTA_Golfer.jpg",
         "collection_eyebrow": "",
         "collection_heading": "AI-Power Performance. Precision-Engineered Feel.",
         "collection_sub": "Select a club below to learn more"
