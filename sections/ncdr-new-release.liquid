@@ -347,6 +347,18 @@
     background: rgba(42,64,32,0.72);
   }
 
+  .nrel-cta--spotlight { justify-content: flex-start; text-align: left; min-height: 520px; padding: 80px max(60px, calc((100% - 1200px) / 2)); background: #0b0b16; }
+  .nrel-cta--spotlight .nrel-cta__bg { opacity: 1; left: auto; right: 0; width: 66%; object-position: 30% 40%; z-index: 0; }
+  .nrel-cta--spotlight .nrel-cta__overlay { display: block; z-index: 1; background: linear-gradient(90deg, rgba(8,8,20,1) 0%, rgba(8,8,20,1) 36%, rgba(8,8,20,0.75) 44%, rgba(8,8,20,0.3) 54%, rgba(8,8,20,0) 64%); }
+  .nrel-cta--spotlight .nrel-cta__content { max-width: 600px; }
+  .nrel-cta--spotlight .nrel-cta__sub { margin-left: 0; margin-right: 0; }
+  .nrel-cta--spotlight .nrel-cta__buttons { justify-content: flex-start; }
+  @media (max-width: 749px) {
+    .nrel-cta--spotlight { min-height: 0; padding: 260px 24px 48px; }
+    .nrel-cta--spotlight .nrel-cta__bg { width: 100%; height: 300px; object-position: 35% center; }
+    .nrel-cta--spotlight .nrel-cta__overlay { background: linear-gradient(0deg, rgba(8,8,20,1) 0%, rgba(8,8,20,1) calc(100% - 300px), rgba(8,8,20,0) calc(100% - 180px)); }
+  }
+
   .nrel-cta__content {
     position: relative;
     z-index: 2;
@@ -660,7 +672,7 @@
 
 <!-- ── CTA ── -->
 {%- if section.settings.cta_heading != blank -%}
-  <div class="nrel-cta">
+  <div class="nrel-cta{% if section.settings.cta_style == 'spotlight' %} nrel-cta--spotlight{% endif %}">
     {%- if section.settings.cta_bg_image != blank -%}
       {{ section.settings.cta_bg_image | image_url: width: 2000 | image_tag: class: 'nrel-cta__bg', loading: 'lazy', alt: '' }}
     {%- endif -%}
@@ -1000,6 +1012,7 @@
     { "type": "text", "id": "cta_btn2_label", "label": "Button 2 label", "default": "Message the Pro Shop" },
     { "type": "url", "id": "cta_btn2_link", "label": "Button 2 link" },
     { "type": "image_picker", "id": "cta_bg_image", "label": "CTA background image" },
+    { "type": "select", "id": "cta_style", "label": "CTA background style", "options": [ { "value": "tint", "label": "Green tint over photo" }, { "value": "spotlight", "label": "Full photo, dark fade from left" } ], "default": "tint" },
 
     { "type": "header", "content": "Collection Grid" },
     { "type": "text", "id": "collection_eyebrow", "label": "Collection eyebrow", "default": "The Prestigio 14 Collection" },

@@ -26,7 +26,7 @@
         "cta_btn1_link": "tel:770-723-0002",
         "cta_btn2_label": "Message the Pro Shop",
         "cta_btn2_link": "shopify://pages/contact",
-        "cta_bg_image": "shopify://shop_images/BlueTees_Rainmaker_Indoor.webp",
+        "cta_bg_image": "shopify://shop_images/Rainmaker_PDP_1-2_1400x_e19f8619-3fb1-4148-a974-8f49aa5623b8.jpg",
         "collection_eyebrow": "",
         "collection_heading": "",
         "collection_sub": ""
@@ -101,7 +101,6 @@
             "product": "blue-tees-rainmaker-portable-launch-monitor",
             "heading": "Rainmaker",
             "kind": "Portable launch monitor",
-            "image": "shopify://shop_images/BlueTees_Rainmaker_Outdoor.webp",
             "image_fit": "cover",
             "story": "<p>Practice with real numbers. Rainmaker uses radar to track ball and club data at the range or at home, runs on its own in practice and swing-speed modes, and connects to the LAUNCH app for simulation and 20+ metrics.</p>",
             "spec1_label": "Tracking",
@@ -149,7 +148,8 @@
         "cta_btn1_link": "tel:770-723-0002",
         "cta_btn2_label": "Message the Pro Shop",
         "cta_btn2_link": "shopify://pages/contact",
-        "cta_bg_image": "shopify://shop_images/BlueTees_Rainmaker_Indoor.webp",
+        "cta_bg_image": "shopify://shop_images/Rainmaker_PDP_1-2_1400x_e19f8619-3fb1-4148-a974-8f49aa5623b8.jpg",
+        "cta_style": "spotlight",
         "collection_eyebrow": "",
         "collection_heading": "",
         "collection_sub": ""
