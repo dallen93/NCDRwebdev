@@ -758,26 +758,26 @@
   <div class="nrel-interest-modal">
     <button class="nrel-interest-modal__close" onclick="ncdrCloseInterestForm()" aria-label="Close">&times;</button>
     <h2 class="nrel-interest-modal__title">Let's Connect</h2>
-    <p class="nrel-interest-modal__sub">Interested in {{ section.settings.title }}? Share a few details and our team will reach out within 24 hours to answer questions or schedule a fitting.</p>
+    <p class="nrel-interest-modal__sub">Interested in {{ section.settings.title }}? Share a few details and our team will reach out within one business day to answer questions or schedule a fitting.</p>
 
     {%- form 'contact' -%}
       {%- if form.posted_successfully? -%}
-        <p class="nrel-interest-modal__success">Thank you! We'll be in touch within 24 hours.</p>
+        <p class="nrel-interest-modal__success">Thank you! We'll be in touch within one business day.</p>
       {%- else -%}
         <div class="nrel-interest-form">
           <input class="nrel-interest-form__input" type="text" name="contact[name]" placeholder="Your name" required autocomplete="name">
           <input class="nrel-interest-form__input" type="email" name="contact[email]" placeholder="Your email address" required autocomplete="email">
           <input class="nrel-interest-form__input" type="tel" name="contact[phone]" placeholder="(Optional) Your phone number" autocomplete="tel">
-          <select class="nrel-interest-form__input nrel-interest-form__select" name="contact[body_prefix]">
-            <option value="" disabled selected>What are you interested in?</option>
-            <option value="Full Set Fitting">Full Set Fitting</option>
-            <option value="Driver / Fairway Wood">Driver / Fairway Wood</option>
-            <option value="Irons">Irons</option>
-            <option value="General Inquiry">General Inquiry</option>
-          </select>
+          <fieldset class="nrel-interest-form__choices">
+            <legend class="nrel-interest-form__legend">What are you interested in? <span>Check all that apply.</span></legend>
+            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: Full Set Fitting]" value="Yes"> Full Set Fitting</label>
+            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: Driver / Fairway Wood / Hybrid]" value="Yes"> Driver / Fairway Wood / Hybrid</label>
+            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: Irons]" value="Yes"> Irons</label>
+            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: Wedges / Putter]" value="Yes"> Wedges / Putter</label>
+            <label class="nrel-interest-form__check"><input type="checkbox" name="contact[Interested in: General Inquiry]" value="Yes"> General Inquiry</label>
+          </fieldset>
           <textarea class="nrel-interest-form__input nrel-interest-form__textarea" name="contact[body]" placeholder="Let us know what you're looking for or any questions you have" rows="4"></textarea>
           <button type="submit" class="nrel-interest-form__submit">Send Message</button>
-          <p class="nrel-interest-form__note">We typically respond within one business day.</p>
         </div>
       {%- endif -%}
     {%- endform -%}
@@ -880,6 +880,11 @@
     cursor: pointer;
   }
   .nrel-interest-form__select option { background: var(--ncdr-green-deep); color: #fff; }
+  .nrel-interest-form__choices { border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; padding: 12px 16px 14px; margin: 0; display: grid; gap: 10px; }
+  .nrel-interest-form__legend { padding: 0 6px; font-family: var(--ncdr-font-body); font-size: 14px; color: #fff; }
+  .nrel-interest-form__legend span { color: rgba(255,255,255,0.5); font-size: 13px; }
+  .nrel-interest-form__check { display: flex; align-items: center; gap: 10px; font-family: var(--ncdr-font-body); font-size: 14px; color: #fff; cursor: pointer; }
+  .nrel-interest-form__check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ncdr-gold); flex-shrink: 0; cursor: pointer; }
 
   .nrel-interest-form__textarea { resize: vertical; min-height: 100px; }
 

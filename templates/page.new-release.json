@@ -44,7 +44,7 @@
       ],
       "settings": {
         "title": "Prestigio 14",
-        "hero_eyebrow": "Majesty Golf USA · Available at Northcrest",
+        "hero_eyebrow": "",
         "hero_subtitle": "Crafted in Japan.",
         "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
         "hero_video": "https://cdn.shopify.com/videos/c/vp/4b6e951b39e2443ebad763cb0413ce66/4b6e951b39e2443ebad763cb0413ce66.HD-1080p-2.5Mbps-93745894.mp4",
@@ -60,7 +60,7 @@
         "cta_btn2_label": "Message the Pro Shop",
         "cta_btn2_link": "shopify://pages/contact",
         "cta_bg_image": "shopify://shop_images/Majesty_CTA_Bags.png",
-        "collection_eyebrow": "The Prestigio 14 Collection",
+        "collection_eyebrow": "",
         "collection_heading": "Hand-Finished Precision. Effortless Power.",
         "collection_sub": "Select a club below to learn more"
       }

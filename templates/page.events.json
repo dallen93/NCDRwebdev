@@ -12,24 +12,10 @@
     "hero": {
       "type": "ncdr-inner-hero",
       "settings": {
-        "eyebrow": "Events",
+        "eyebrow": "",
         "heading": "Host Your Next Event",
         "heading_gold": "At Northcrest",
         "subtext": "Ongoing events of all kinds, hosted in a fun and flexible golf environment your guests will genuinely enjoy."
-      }
-    },
-    "banner": {
-      "type": "ncdr-events-banner",
-      "disabled": true,
-      "settings": {
-        "label": "Now Registering",
-        "title_line1": "1st Annual Northcrest",
-        "title_line2": "Long Drive Classic",
-        "subtext": "4 consecutive Friday evenings in May 2026. Progressive skill sessions led by our Head Professional, culminating in a championship competition night.",
-        "cta1_label": "Register Now",
-        "cta1_link": "",
-        "cta2_label": "Become a Sponsor",
-        "cta2_link": ""
       }
     },
     "events": {
@@ -98,7 +84,6 @@
   },
   "order": [
     "hero",
-    "banner",
     "events"
   ]
 }

@@ -12,7 +12,7 @@
     "hero": {
       "type": "ncdr-inner-hero",
       "settings": {
-        "eyebrow": "Club Repair",
+        "eyebrow": "",
         "heading": "Precision Repairs for",
         "heading_gold": "Peak Performance",
         "subtext": "When your gear doesn't feel right, your game suffers. We specialize in fast, reliable fixes that get you back to full swing."

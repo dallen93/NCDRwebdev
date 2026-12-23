@@ -12,7 +12,7 @@
     "hero": {
       "type": "ncdr-inner-hero",
       "settings": {
-        "eyebrow": "Pro Shop",
+        "eyebrow": "",
         "heading": "Golf Equipment",
         "heading_gold": "& Gear",
         "subtext": "Premium brands curated for every level of player — authorized dealer for Majesty, Honma, XXIO, TaylorMade, Callaway, and more."

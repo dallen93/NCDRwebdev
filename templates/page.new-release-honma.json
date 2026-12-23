@@ -44,7 +44,7 @@
       ],
       "settings": {
         "title": "Honma Beres 10",
-        "hero_eyebrow": "Handcrafted in Sakata. Available at Northcrest.",
+        "hero_eyebrow": "",
         "hero_subtitle": "Handcrafted in Sakata.",
         "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
         "hero_video": "https://cdn.shopify.com/videos/c/vp/93e6c3f958144be3b04cdbaabf264439/93e6c3f958144be3b04cdbaabf264439.SD-480p-1.5Mbps-93745907.mp4",
@@ -60,7 +60,7 @@
         "cta_btn2_label": "Message the Pro Shop",
         "cta_btn2_link": "shopify://pages/contact",
         "cta_bg_image": "shopify://shop_images/Honma_CTA_Sharing_Club.png",
-        "collection_eyebrow": "The Beres 10 Collection",
+        "collection_eyebrow": "",
         "collection_heading": "Handcrafted Excellence. Japanese Mastery.",
         "collection_sub": "Select a club below to learn more"
       }

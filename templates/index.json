@@ -108,7 +108,7 @@
     "simulator_home": {
       "type": "ncdr-simulator-home",
       "settings": {
-        "eyebrow": "Simulators",
+        "eyebrow": "",
         "heading": "Golfzon Simulators",
         "sub": "Year-round golf, rain or shine.",
         "body": "Don't let the weather dictate your game. Play the world's most iconic courses indoors, in full comfort, no matter the season.",
@@ -182,7 +182,6 @@
         "item1": {
           "type": "item",
           "settings": {
-            "icon": "clock",
             "label": "Open Late",
             "sublabel": "9am–10pm (9pm Sun)"
           }
@@ -190,7 +189,6 @@
         "item2": {
           "type": "item",
           "settings": {
-            "icon": "sun",
             "label": "Rain or Shine",
             "sublabel": "Covered bays, always open"
           }
@@ -198,7 +196,6 @@
         "item3": {
           "type": "item",
           "settings": {
-            "icon": "monitor",
             "label": "Golfzon Simulators",
             "sublabel": "5 indoor simulator bays"
           }
@@ -206,7 +203,6 @@
         "item4": {
           "type": "item",
           "settings": {
-            "icon": "layers",
             "label": "Grass Tees",
             "sublabel": "Natural turf, spring – fall"
           }

@@ -369,7 +369,7 @@
     "simulators": {
       "type": "ncdr-simulator-home",
       "settings": {
-        "eyebrow": "Simulators",
+        "eyebrow": "",
         "heading": "Golfzon Simulators",
         "sub": "Year-round golf, rain or shine.",
         "body": "Don't let the weather dictate your game. Play the world's most iconic courses indoors, in full comfort, no matter the season.",

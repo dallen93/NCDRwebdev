@@ -17,7 +17,7 @@
         "announcement_gxdpVF": {
           "type": "announcement",
           "settings": {
-            "text": "FREE SHIPPING ON ORDERS OVER $150",
+            "text": "FREE SHIPPING ON ORDERS OVER $499",
             "link": ""
           }
         },
@@ -26,7 +26,8 @@
           "settings": {
             "text": "Welcome to our store",
             "link": ""
-          }
+          },
+          "disabled": true
         }
       },
       "block_order": [

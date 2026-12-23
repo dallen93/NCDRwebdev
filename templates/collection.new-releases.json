@@ -12,7 +12,7 @@
     "hero": {
       "type": "ncdr-inner-hero",
       "settings": {
-        "eyebrow": "Pro Shop",
+        "eyebrow": "",
         "heading": "New Releases",
         "heading_gold": "Now In Stock.",
         "subtext": "The latest arrivals from Majesty, Honma, XXIO, TaylorMade, and more. Be the first to play the newest gear."

@@ -1,9 +1,18 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero": {
       "type": "ncdr-inner-hero",
       "settings": {
-        "eyebrow": "Simulators",
+        "eyebrow": "",
         "heading": "Play Any Course.",
         "heading_gold": "Any Time.",
         "subtext": "5 Golfzon indoor simulator bays — play world-famous courses, track your stats, and improve your game year-round. Rain or shine."
@@ -12,15 +21,75 @@
     "simulators": {
       "type": "ncdr-simulators",
       "blocks": {
-        "f1": { "type": "feature", "settings": { "name": "Golfzon Vision Technology", "description": "Ultra-realistic ball tracking and course simulation with slope detection, wind, and pin placement accuracy." } },
-        "f2": { "type": "feature", "settings": { "name": "200+ World Courses", "description": "Play Augusta, Pebble Beach, St Andrews, and over 200 other world-famous courses without leaving Atlanta." } },
-        "f3": { "type": "feature", "settings": { "name": "Swing Analysis", "description": "Every shot tracked with launch angle, ball speed, spin rate, and club path data. Improve faster with data-backed feedback." } },
-        "f4": { "type": "feature", "settings": { "name": "Open Rain or Shine", "description": "Unlike the range, simulators run no matter the weather. Perfect for winter practice or late-night sessions." } },
-        "r1": { "type": "rate", "settings": { "name": "30 Minutes", "price": "20", "price_note": "/ bay", "featured": false, "description": "A quick warm-up or skills session. Great for squeezing in practice before a round." } },
-        "r2": { "type": "rate", "settings": { "name": "1 Hour", "price": "35", "price_note": "/ bay", "featured": true, "badge": "Most Popular", "description": "Our most popular option. Enough time to play 9 holes or run a full practice session with swing analysis." } },
-        "r3": { "type": "rate", "settings": { "name": "2 Hours", "price": "60", "price_note": "/ bay", "featured": false, "description": "Play a full 18 holes or run a deep practice block. Best value for groups or serious training sessions." } }
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "name": "Golfzon Vision Technology",
+            "description": "Ultra-realistic ball tracking and course simulation with slope detection, wind, and pin placement accuracy."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "name": "200+ World Courses",
+            "description": "Play Augusta, Pebble Beach, St Andrews, and over 200 other world-famous courses without leaving Atlanta."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "name": "Swing Analysis",
+            "description": "Every shot tracked with launch angle, ball speed, spin rate, and club path data. Improve faster with data-backed feedback."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "name": "Open Rain or Shine",
+            "description": "Unlike the range, simulators run no matter the weather. Perfect for winter practice or late-night sessions."
+          }
+        },
+        "r1": {
+          "type": "rate",
+          "settings": {
+            "name": "30 Minutes",
+            "price": "20",
+            "price_note": "/ bay",
+            "featured": false,
+            "description": "A quick warm-up or skills session. Great for squeezing in practice before a round."
+          }
+        },
+        "r2": {
+          "type": "rate",
+          "settings": {
+            "name": "1 Hour",
+            "price": "35",
+            "price_note": "/ bay",
+            "featured": true,
+            "badge": "Most Popular",
+            "description": "Our most popular option. Enough time to play 9 holes or run a full practice session with swing analysis."
+          }
+        },
+        "r3": {
+          "type": "rate",
+          "settings": {
+            "name": "2 Hours",
+            "price": "60",
+            "price_note": "/ bay",
+            "featured": false,
+            "description": "Play a full 18 holes or run a deep practice block. Best value for groups or serious training sessions."
+          }
+        }
       },
-      "block_order": ["f1", "f2", "f3", "f4", "r1", "r2", "r3"],
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "r1",
+        "r2",
+        "r3"
+      ],
       "settings": {
         "features_heading": "Why Play at Northcrest Simulators",
         "features_subtext": "5 Golfzon indoor simulator bays — play world-famous courses, track your stats, and improve your game year-round. Rain or shine.",
@@ -30,9 +99,12 @@
         "cta_heading": "Ready to Play?",
         "cta_subtext": "Call us or stop by to reserve a simulator bay. Walk-ins welcome based on availability.",
         "cta_label": "Book a Bay",
-        "cta_link": "shopify:\/\/pages\/contact"
+        "cta_link": "shopify://pages/contact"
       }
     }
   },
-  "order": ["hero", "simulators"]
+  "order": [
+    "hero",
+    "simulators"
+  ]
 }

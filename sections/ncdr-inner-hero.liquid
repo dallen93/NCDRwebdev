@@ -116,7 +116,7 @@
 {%- assign mf_subtext     = collection.metafields.custom.hero_subtext.value -%}
 {%- assign mf_image       = collection.metafields.custom.hero_image.value -%}
 
-{%- assign hero_eyebrow      = mf_eyebrow      | default: section.settings.eyebrow -%}
+{%- assign hero_eyebrow      = section.settings.eyebrow -%}
 {%- assign hero_heading      = mf_heading      | default: section.settings.heading -%}
 {%- assign hero_heading_gold = mf_heading_gold | default: section.settings.heading_gold -%}
 {%- assign hero_subtext      = mf_subtext      | default: section.settings.subtext -%}

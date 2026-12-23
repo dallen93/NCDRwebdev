@@ -12,7 +12,7 @@
     "hero": {
       "type": "ncdr-inner-hero",
       "settings": {
-        "eyebrow": "Trade-In",
+        "eyebrow": "",
         "heading": "Trade In.",
         "heading_gold": "Upgrade. Play Better.",
         "subtext": "Get store credit for your old clubs — applied directly to your Northcrest account for use online or in-store at the range."

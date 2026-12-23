@@ -12,7 +12,7 @@
     "hero": {
       "type": "ncdr-mem-hero",
       "settings": {
-        "eyebrow": "Northcrest Basket Pass",
+        "eyebrow": "",
         "heading": "Practice more.",
         "heading_accent": "Pay less for every basket.",
         "subtext": "For [MONTHLY PRICE] a month, pass holders pay less on every range basket and get 10% off food, gear and simulators.",
@@ -75,7 +75,7 @@
         "benefit-6"
       ],
       "settings": {
-        "eyebrow": "The pass",
+        "eyebrow": "",
         "heading": "One pass. Every basket for less.",
         "subtext": "Pay monthly, or pay ahead and save.\nEvery option gets the same member pricing.",
         "subtext_monthly_only": "One simple monthly price, with lower prices every time you visit.",
@@ -125,7 +125,7 @@
         "basket-large"
       ],
       "settings": {
-        "eyebrow": "Pass savings",
+        "eyebrow": "",
         "heading": "See what you save",
         "subtext": "Prices and basket sizes starting January 1, 2027.",
         "col_basket": "Basket",
@@ -168,7 +168,7 @@
         "step-counter"
       ],
       "settings": {
-        "eyebrow": "How it works",
+        "eyebrow": "",
         "heading": "Three steps to lower prices",
         "subtext": "No app to download and no plastic card to carry.",
         "step_label": "Step"
@@ -244,7 +244,7 @@
         "faq-coupons"
       ],
       "settings": {
-        "eyebrow": "Questions",
+        "eyebrow": "",
         "heading": "Basket Pass FAQ"
       }
     },
