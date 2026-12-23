@@ -8,6 +8,15 @@
   .gear-spot__header { text-align: center; padding: 88px 24px 24px; max-width: 760px; margin: 0 auto; }
   .gear-spot__heading { font-family: var(--ncdr-font-heading); font-size: 44px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.01em; line-height: 1.1; color: var(--ncdr-text-dark); margin: 0 0 12px; }
   .gear-spot__sub { font-family: var(--ncdr-font-body); font-size: 17px; line-height: 1.6; color: var(--ncdr-text-mid); margin: 0; }
+  .gear-spot__intro { background: var(--gear-intro-bg, var(--ncdr-green-deep)); }
+  .gear-spot__intro .gear-spot__header { max-width: 1040px; padding: 72px 24px 64px; }
+  .gear-spot__intro .gear-spot__heading { color: #fff; }
+  .gear-spot__intro .gear-spot__sub { color: rgba(255,255,255,0.85); max-width: 720px; margin: 0 auto; }
+  .gear-spot__jumps { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 32px; }
+  .gear-spot__jump { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid var(--ncdr-gold); border-radius: 3px; color: #fff; font-family: var(--ncdr-font-heading); font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background 0.2s, color 0.2s; }
+  .gear-spot__jump:hover { background: var(--ncdr-gold); color: var(--ncdr-green-deep); }
+  .gear-spot__jump:focus-visible { outline: 3px solid var(--ncdr-gold); outline-offset: 3px; }
+  .gear-spot__item { scroll-margin-top: 110px; }
 
   .gear-spot__item { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 72px; padding: 72px max(48px, calc((100% - 1200px) / 2)); }
   .gear-spot__item:nth-child(even) { background: var(--ncdr-off-white); }
@@ -41,6 +50,7 @@
   .gear-compare tbody th { color: var(--ncdr-text-muted); font-weight: 400; width: 160px; }
   .gear-compare td { color: var(--ncdr-text-dark); }
   .gear-compare td a { color: var(--ncdr-green); }
+  .gear-compare thead th, .gear-compare td { text-align: center; }
 
   @media (max-width: 899px) {
     .gear-spot__header { padding: 56px 24px 8px; }
@@ -56,9 +66,19 @@
 
 <div class="gear-spot">
   {%- if section.settings.heading != blank or section.settings.subheading != blank -%}
-    <div class="gear-spot__header">
-      {%- if section.settings.heading != blank -%}<h2 class="gear-spot__heading">{{ section.settings.heading }}</h2>{%- endif -%}
-      {%- if section.settings.subheading != blank -%}<p class="gear-spot__sub">{{ section.settings.subheading }}</p>{%- endif -%}
+    <div class="gear-spot__intro"{% if section.settings.header_bg != blank %} style="--gear-intro-bg: {{ section.settings.header_bg }};"{% endif %}>
+      <div class="gear-spot__header">
+        {%- if section.settings.heading != blank -%}<h2 class="gear-spot__heading">{{ section.settings.heading }}</h2>{%- endif -%}
+        {%- if section.settings.subheading != blank -%}<p class="gear-spot__sub">{{ section.settings.subheading }}</p>{%- endif -%}
+        {%- if section.settings.show_jumps and section.blocks.size > 1 -%}
+          <nav class="gear-spot__jumps" aria-label="Jump to a product">
+            {%- for block in section.blocks -%}
+              {%- assign jl = block.settings.jump_label | default: block.settings.heading | default: block.settings.product.title -%}
+              <a class="gear-spot__jump" href="#spot-{{ block.id }}">{{ jl }}</a>
+            {%- endfor -%}
+          </nav>
+        {%- endif -%}
+      </div>
     </div>
   {%- endif -%}
 
@@ -67,7 +87,7 @@
       {%- assign p = block.settings.product -%}
       {%- assign spot_name = block.settings.heading | default: p.title -%}
       {%- assign spot_image = block.settings.image | default: p.featured_image -%}
-      <article class="gear-spot__item" {{ block.shopify_attributes }}>
+      <article class="gear-spot__item" id="spot-{{ block.id }}" {{ block.shopify_attributes }}>
         <div class="gear-spot__media{% if block.settings.image_fit == 'contain' %} gear-spot__media--contain{% endif %}">
           {%- if block.settings.video_url != blank -%}
             <video autoplay muted loop playsinline preload="metadata"{% if spot_image %} poster="{{ spot_image | image_url: width: 1400 }}"{% endif %}>
@@ -152,6 +172,8 @@
   "settings": [
     { "type": "text", "id": "heading", "label": "Heading", "default": "The Lineup" },
     { "type": "text", "id": "subheading", "label": "Subheading" },
+    { "type": "color", "id": "header_bg", "label": "Heading band background", "info": "Leave blank for NCDR deep green." },
+    { "type": "checkbox", "id": "show_jumps", "label": "Show jump buttons under the subheading", "default": true },
     { "type": "url", "id": "fallback_link", "label": "Button link when a product isn't available", "info": "Defaults to the Contact page." },
     { "type": "checkbox", "id": "show_compare", "label": "Show comparison table", "default": false, "info": "Rows use the spec labels from the first spotlight." },
     { "type": "text", "id": "compare_heading", "label": "Comparison heading", "default": "Compare Models" }
@@ -163,6 +185,7 @@
       "settings": [
         { "type": "product", "id": "product", "label": "Product" },
         { "type": "text", "id": "heading", "label": "Name", "info": "Leave blank to use the product title." },
+        { "type": "text", "id": "jump_label", "label": "Jump button label", "info": "Leave blank to use the name." },
         { "type": "text", "id": "kind", "label": "What it is", "info": "Short line under the name, e.g. Laser rangefinder with GPS" },
         { "type": "image_picker", "id": "image", "label": "Image", "info": "Leave blank to use the product's main photo." },
         { "type": "select", "id": "image_fit", "label": "Image fit", "options": [ { "value": "cover", "label": "Fill (photos)" }, { "value": "contain", "label": "Fit (product cut-outs)" } ], "default": "cover" },
