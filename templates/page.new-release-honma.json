@@ -15,7 +15,7 @@
         "pc1": {
           "type": "photo_card",
           "settings": {
-            "image": "shopify://shop_images/Honma_Beres_10_5_Star_Men-s_Driver_1.webp",
+            "image": "shopify://shop_images/Why_Honma_1.webp",
             "title": "Takumi Craftsmanship",
             "description": "Each Beres 10 driver is hand-finished by master Takumi craftsmen in Sakata, Japan — a tradition of artistry that no machine can replicate."
           }
@@ -48,11 +48,13 @@
         "hero_subtitle": "Handcrafted in Sakata.",
         "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
         "hero_video": "https://cdn.shopify.com/videos/c/vp/93e6c3f958144be3b04cdbaabf264439/93e6c3f958144be3b04cdbaabf264439.SD-480p-1.5Mbps-93745907.mp4",
+        "hide_hero": false,
         "intro_heading": "Where Mastery Meets Performance",
         "intro_body": "Honma's Beres 10 series represents the tenth generation of Japan's most revered golf club collection. Hand-finished by master Takumi craftsmen in Sakata, each club blends traditional artistry inspired by Edo Kiriko glass-cutting techniques with advanced materials engineered for effortless power and precision. Northcrest is honored to present this exceptional collection.",
         "excl_text": "For over 65 years, Honma has crafted the world's most <strong>luxurious</strong> golf equipment in their Sakata studio. The Beres collection has long been recognized globally as the choice of golfers who value craftsmanship at its most <strong>elevated</strong> level. Northcrest offers personalized guidance to help you experience the refinement, balance, and performance that define Beres 10.",
         "cta_heading": "Experience Beres 10 Craftsmanship",
         "cta_sub": "<b>Schedule a private consultation with our team. Discover the ease, balance, and precision that define Honma's newest flagship series.</b>",
+        "cta_sub_width": 460,
         "cta_btn1_label": "Call the Pro Shop",
         "cta_btn1_link": "tel:770-723-0002",
         "cta_btn2_label": "Message the Pro Shop",
