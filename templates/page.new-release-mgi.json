@@ -11,124 +11,157 @@
   "sections": {
     "release": {
       "type": "ncdr-new-release",
-      "blocks": {
-        "pc1": {
-          "type": "photo_card",
-          "settings": {
-            "image": "",
-            "title": "Remote-Controlled Navigation",
-            "description": "MGI's Zip X5 navigates the course autonomously with gyroscope-guided straight tracking, so your bag follows you hands-free."
-          }
-        },
-        "pc2": {
-          "type": "photo_card",
-          "settings": {
-            "image": "",
-            "title": "Lithium Power. All Day Long.",
-            "description": "A high-performance lithium battery delivers up to 36 holes of power on a single charge — plenty for even your longest days at Northcrest."
-          }
-        },
-        "pc3": {
-          "type": "photo_card",
-          "settings": {
-            "image": "",
-            "title": "Built to Handle Any Terrain",
-            "description": "All-terrain wheels, uphill power boost, and a downhill speed control system ensure smooth performance on any slope or surface."
-          }
-        }
-      },
-      "block_order": [
-        "pc1",
-        "pc2",
-        "pc3"
-      ],
       "settings": {
-        "title": "MGI Zip X5",
+        "title": "MGI Golf",
         "hero_eyebrow": "",
         "hero_subtitle": "Walk the Course. Effortlessly.",
         "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
-        "hero_video": "",
-        "intro_heading": "Walk More. Carry Less.",
-        "intro_body": "MGI has engineered the most advanced electric golf caddy on the market. The Zip X5's remote navigation, lithium battery, and rugged all-terrain design make walking 18 holes easier than ever. Ditch the cart and rediscover the game the way it was meant to be played — available now at Northcrest.",
-        "excl_text": "Northcrest is proud to carry the MGI Zip X5 and select MGI accessories. <strong>Come see it in person at our pro shop</strong> — our team can demonstrate the full feature set and help you configure the right setup for your walking game.",
-        "excl_badge_num": "In",
-        "excl_badge_label": "Stock at Northcrest Golf",
-        "cta_heading": "Walk the Course with MGI",
-        "cta_sub": "<b>Stop by the Northcrest pro shop to see the MGI Zip X5 in action, or reach out to check current availability and pricing.</b>",
+        "hero_video": "https://us.mgigolf.com/cdn/shop/videos/c/vp/45daf61487a04d8186d5dfc27a017cff/45daf61487a04d8186d5dfc27a017cff.HD-1080p-7.2Mbps-72751381.mp4?v=0",
+        "intro_heading": "Electric Caddies for Golfers Who Walk",
+        "intro_body": "MGI builds remote-controlled electric caddies and powered pushcarts that carry your bag, so you can walk the course without the strain. From the AI-guided Navigator Halo to the lightweight E-Boost pushcart, Northcrest carries the MGI lineup and can help you choose the right one.",
+        "excl_text": "",
+        "excl_badge_num": "4",
+        "excl_badge_label": "MGI Models at Northcrest",
+        "cta_heading": "",
+        "cta_sub": "<b>Visit the pro shop or message us to check availability and arrange a demonstration.</b>",
         "cta_btn1_label": "Call the Pro Shop",
         "cta_btn1_link": "tel:770-723-0002",
         "cta_btn2_label": "Message the Pro Shop",
         "cta_btn2_link": "shopify://pages/contact",
-        "cta_bg_image": "",
+        "cta_bg_image": "shopify://shop_images/MGI_Ai_Halo_OnCourse.jpg",
         "collection_eyebrow": "",
-        "collection_heading": "Remote Navigation. All-Day Power.",
-        "collection_sub": "Select a model below to learn more"
+        "collection_heading": "",
+        "collection_sub": ""
       }
     },
-    "rich_text_mgi": {
-      "type": "rich-text",
+    "spotlights": {
+      "type": "ncdr-gear-spotlight",
       "blocks": {
-        "heading_mgi": {
-          "type": "heading",
+        "s1": {
+          "type": "spotlight",
           "settings": {
-            "heading": "THE MGI GOLF COLLECTION",
-            "heading_size": "h1"
+            "product": "mgi-ai-navigator-halo-electric-cart",
+            "heading": "Ai Navigator Halo + Halo Eye",
+            "kind": "AI-guided electric caddy, Halo Eye bundle",
+            "image": "shopify://shop_images/MGI_Ai_Halo_OnCourse.jpg",
+            "image_fit": "cover",
+            "story": "<p>MGI&#39;s most advanced caddy. The Halo uses built-in GPS course maps to slow or stop near mapped hazards, holds a straight line with a gyroscope, and can add the Halo Eye for Follow Me and obstacle avoidance.</p>",
+            "spec1_label": "Control",
+            "spec1_value": "Remote with AI hazard avoidance",
+            "spec2_label": "Straight tracking",
+            "spec2_value": "Gyroscope",
+            "spec3_label": "GPS",
+            "spec3_value": "Built in, 40,000+ courses",
+            "spec4_label": "Standout",
+            "spec4_value": "Geo Protect hazard slowdown",
+            "button_label": "View details"
           }
         },
-        "text_mgi": {
-          "type": "text",
+        "s2": {
+          "type": "spotlight",
           "settings": {
-            "text": "<p>REMOTE NAVIGATION.<br/>ALL-DAY POWER.</p>"
+            "product": "mgi-ai-navigator-gps-plus-electric-cart",
+            "heading": "Ai Navigator GPS+",
+            "kind": "Remote-controlled caddy with GPS",
+            "image": "shopify://shop_images/MGI_Ai_Navigator_GPS.jpg",
+            "image_fit": "cover",
+            "story": "<p>Distances in the handle and a remote in your pocket. The GPS+ puts a 4-inch color screen on the cart, responds to a handheld remote from more than 110 yards, and syncs with the MGI app for scoring.</p>",
+            "spec1_label": "Control",
+            "spec1_value": "Handheld remote, 110+ yards",
+            "spec2_label": "Straight tracking",
+            "spec2_value": "Gyroscope",
+            "spec3_label": "GPS",
+            "spec3_value": "4-inch color screen, 40,000+ courses",
+            "spec4_label": "Standout",
+            "spec4_value": "MGI app with scoring",
+            "button_label": "View details"
+          }
+        },
+        "s3": {
+          "type": "spotlight",
+          "settings": {
+            "product": "mgi-zip-navigator-at-electric-cart",
+            "heading": "Zip Navigator AT",
+            "kind": "All-terrain remote-controlled caddy",
+            "image": "",
+            "image_fit": "contain",
+            "story": "<p>Built for hilly courses and rough ground. The Zip Navigator AT gives you full directional remote control, patented straight tracking, swiveling front wheels and a lithium battery rated for 36 holes.</p>",
+            "spec1_label": "Control",
+            "spec1_value": "Full directional remote",
+            "spec2_label": "Straight tracking",
+            "spec2_value": "Patented gyroscope",
+            "spec3_label": "GPS",
+            "spec3_value": "",
+            "spec4_label": "Standout",
+            "spec4_value": "36-hole lithium battery",
+            "button_label": "View details"
+          }
+        },
+        "s4": {
+          "type": "spotlight",
+          "settings": {
+            "product": "mgi-e-boost-pushcart",
+            "heading": "E-Boost Pushcart",
+            "kind": "Pushcart with motor assist",
+            "image": "shopify://shop_images/MGI_E-Boost_Lifestyle.jpg",
+            "image_fit": "cover",
+            "story": "<p>A classic pushcart with help on the hills. The E-Boost hides a motor with Push and Boost modes and variable speed, its battery covers about 18 holes of boosting, and it folds down to 25 lbs.</p>",
+            "spec1_label": "Control",
+            "spec1_value": "Push, with Boost mode",
+            "spec2_label": "Straight tracking",
+            "spec2_value": "",
+            "spec3_label": "GPS",
+            "spec3_value": "",
+            "spec4_label": "Standout",
+            "spec4_value": "Folds compact, 25 lbs",
+            "button_label": "View details"
           }
         }
       },
       "block_order": [
-        "heading_mgi",
-        "text_mgi"
+        "s1",
+        "s2",
+        "s3",
+        "s4"
       ],
-      "name": "t:sections.rich-text.presets.name",
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 12
+        "heading": "The MGI Lineup",
+        "subheading": "From the AI-guided Halo to the E-Boost pushcart, four ways to walk the course without carrying your bag.",
+        "fallback_link": "",
+        "show_compare": true,
+        "compare_heading": "Compare MGI Models"
       }
     },
-    "featured_collection_mgi": {
-      "type": "featured-collection",
-      "name": "t:sections.featured-collection.presets.name",
+    "release_close": {
+      "type": "ncdr-new-release",
       "settings": {
-        "collection": "mgi",
-        "products_to_show": 4,
-        "title": "",
-        "heading_size": "h1",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "columns_desktop": 4,
-        "enable_desktop_slider": false,
-        "full_width": true,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "color_scheme": "",
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": true,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 12,
-        "padding_bottom": 36
+        "title": "MGI Golf",
+        "hero_eyebrow": "",
+        "hero_subtitle": "Walk the Course. Effortlessly.",
+        "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
+        "hero_video": "",
+        "hide_hero": true,
+        "intro_heading": "",
+        "intro_body": "",
+        "excl_text": "An electric caddy is a real investment. <strong>See them in person</strong> at the pro shop, and our team will go over remote control, GPS and battery range with you before you decide.",
+        "excl_badge_num": "4",
+        "excl_badge_label": "MGI Models at Northcrest",
+        "cta_heading": "Find Your MGI at Northcrest",
+        "cta_sub": "<b>Visit the pro shop or message us to check availability and arrange a demonstration.</b>",
+        "cta_btn1_label": "Call the Pro Shop",
+        "cta_btn1_link": "tel:770-723-0002",
+        "cta_btn2_label": "Message the Pro Shop",
+        "cta_btn2_link": "shopify://pages/contact",
+        "cta_bg_image": "shopify://shop_images/MGI_Ai_Halo_OnCourse.jpg",
+        "collection_eyebrow": "",
+        "collection_heading": "",
+        "collection_sub": ""
       }
     }
   },
   "order": [
     "release",
-    "rich_text_mgi",
-    "featured_collection_mgi"
+    "spotlights",
+    "release_close"
   ]
 }

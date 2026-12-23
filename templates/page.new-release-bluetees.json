@@ -11,124 +11,157 @@
   "sections": {
     "release": {
       "type": "ncdr-new-release",
-      "blocks": {
-        "pc1": {
-          "type": "photo_card",
-          "settings": {
-            "image": "",
-            "title": "Laser-Precise Rangefinding",
-            "description": "Blue Tees' advanced laser technology locks onto the pin from 1,000+ yards with slope-adjusted distances in under a second."
-          }
-        },
-        "pc2": {
-          "type": "photo_card",
-          "settings": {
-            "image": "",
-            "title": "Magnetic Cart Mount",
-            "description": "The redesigned magnetic mount system attaches instantly to any cart rail, keeping your rangefinder accessible for every shot."
-          }
-        },
-        "pc3": {
-          "type": "photo_card",
-          "settings": {
-            "image": "",
-            "title": "Tournament-Legal Modes",
-            "description": "Flag-Lock vibration and a one-button slope toggle make Blue Tees Series 3 Pro legal for tournament play without sacrificing features."
-          }
-        }
-      },
-      "block_order": [
-        "pc1",
-        "pc2",
-        "pc3"
-      ],
       "settings": {
-        "title": "Blue Tees Series 3 Pro",
+        "title": "Blue Tees Golf",
         "hero_eyebrow": "",
         "hero_subtitle": "Know Your Distance.",
         "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
-        "hero_video": "",
-        "intro_heading": "Premium Rangefinding Without the Premium Price",
-        "intro_body": "Blue Tees Golf has redefined what golfers should expect from a rangefinder. The Series 3 Pro delivers tour-quality accuracy, slope compensation, and magnetic mounting in a package priced for every golfer. Pick one up at Northcrest and experience the confidence of knowing your exact yardage on every shot.",
-        "excl_text": "Northcrest carries the latest Blue Tees Golf lineup, including the Series 3 Pro. <strong>Try it before you buy it</strong> — our pro shop team is happy to demonstrate the full feature set and help you find the right model for your game.",
-        "excl_badge_num": "Latest",
-        "excl_badge_label": "Blue Tees Models In Stock",
-        "cta_heading": "Pick Up Blue Tees at Northcrest",
-        "cta_sub": "<b>Stop by the pro shop to see the full Blue Tees lineup or contact us to check availability on a specific model.</b>",
+        "hero_video": "https://cdn.shopify.com/videos/c/o/v/7dea60daf03645ac83d9bcd9bcc01bd7.mp4",
+        "intro_heading": "Smart Golf Tech, Built for Real Rounds",
+        "intro_body": "Blue Tees makes golf technology that helps you play with better information: rangefinders that lock onto the flag, a GPS speaker that rides on your cart, and a portable launch monitor for practice. Northcrest carries the current lineup, so you can see each one in person before you buy.",
+        "excl_text": "",
+        "excl_badge_num": "4",
+        "excl_badge_label": "Blue Tees Models at Northcrest",
+        "cta_heading": "",
+        "cta_sub": "<b>Stop by the pro shop or message us to check availability on a specific model.</b>",
         "cta_btn1_label": "Call the Pro Shop",
         "cta_btn1_link": "tel:770-723-0002",
         "cta_btn2_label": "Message the Pro Shop",
         "cta_btn2_link": "shopify://pages/contact",
-        "cta_bg_image": "",
+        "cta_bg_image": "shopify://shop_images/BlueTees_Rainmaker_Indoor.webp",
         "collection_eyebrow": "",
-        "collection_heading": "Pin-Precision. Every Shot.",
-        "collection_sub": "Select a rangefinder below to learn more"
+        "collection_heading": "",
+        "collection_sub": ""
       }
     },
-    "rich_text_bluetees": {
-      "type": "rich-text",
+    "spotlights": {
+      "type": "ncdr-gear-spotlight",
       "blocks": {
-        "heading_bluetees": {
-          "type": "heading",
+        "s1": {
+          "type": "spotlight",
           "settings": {
-            "heading": "THE BLUE TEES GOLF COLLECTION",
-            "heading_size": "h1"
+            "product": "blue-tees-captain-pro-connected-rangefinder",
+            "heading": "Captain Pro",
+            "kind": "Laser rangefinder with GPS",
+            "image": "shopify://shop_images/BlueTees_Captain_InPlay.jpg",
+            "image_fit": "cover",
+            "story": "<p>The flagship Blue Tees rangefinder. Captain Pro reaches out to 1,200 yards with 7X magnification, adds GPS distances, and pairs with the GAME app so you can track down a rangefinder left in the cart.</p>",
+            "spec1_label": "Range",
+            "spec1_value": "1,200 yards",
+            "spec2_label": "Magnification",
+            "spec2_value": "7X",
+            "spec3_label": "Weatherproofing",
+            "spec3_value": "IP67 waterproof",
+            "spec4_label": "Connected",
+            "spec4_value": "Bluetooth, Find My Rangefinder",
+            "button_label": "View details"
           }
         },
-        "text_bluetees": {
-          "type": "text",
+        "s2": {
+          "type": "spotlight",
           "settings": {
-            "text": "<p>PIN-PRECISION.<br/>EVERY SHOT.</p>"
+            "product": "blue-tees-captain-air-connected-rangefinder",
+            "heading": "Captain Air",
+            "kind": "Laser rangefinder with GPS and slope",
+            "image": "",
+            "image_fit": "contain",
+            "story": "<p>A lighter take on the Captain. Captain Air covers 1,000 yards at 6X, adds slope readings with a switch that makes it legal for tournament play, and connects to the same GAME app.</p>",
+            "spec1_label": "Range",
+            "spec1_value": "1,000 yards",
+            "spec2_label": "Magnification",
+            "spec2_value": "6X",
+            "spec3_label": "Weatherproofing",
+            "spec3_value": "IP65 dust and water resistant",
+            "spec4_label": "Slope",
+            "spec4_value": "Tournament-legal switch",
+            "button_label": "View details"
+          }
+        },
+        "s3": {
+          "type": "spotlight",
+          "settings": {
+            "product": "blue-tees-player-pro-gps-speaker",
+            "heading": "Player Pro",
+            "kind": "GPS golf speaker",
+            "image": "shopify://shop_images/BlueTees_PlayerPro_InPlay.jpg",
+            "image_fit": "cover",
+            "story": "<p>A speaker that doubles as a course guide. Player Pro shows hole views and front, center and back yardages on a touchscreen, tracks shot distances and keeps score, and mounts magnetically to your cart.</p>",
+            "spec1_label": "Courses",
+            "spec1_value": "42,000+",
+            "spec2_label": "Yardages",
+            "spec2_value": "Front, center, back",
+            "spec3_label": "Tracking",
+            "spec3_value": "Shot distance and scoring",
+            "spec4_label": "Audio",
+            "spec4_value": "360° sound, magnetic mount",
+            "button_label": "View details"
+          }
+        },
+        "s4": {
+          "type": "spotlight",
+          "settings": {
+            "product": "blue-tees-rainmaker-portable-launch-monitor",
+            "heading": "Rainmaker",
+            "kind": "Portable launch monitor",
+            "image": "shopify://shop_images/BlueTees_Rainmaker_Outdoor.webp",
+            "image_fit": "cover",
+            "story": "<p>Practice with real numbers. Rainmaker uses radar to track ball and club data at the range or at home, runs on its own in practice and swing-speed modes, and connects to the LAUNCH app for simulation and 20+ metrics.</p>",
+            "spec1_label": "Tracking",
+            "spec1_value": "Radar, ball and club data",
+            "spec2_label": "Battery",
+            "spec2_value": "Up to 10 hours",
+            "spec3_label": "Weatherproofing",
+            "spec3_value": "IPX5",
+            "spec4_label": "Modes",
+            "spec4_value": "Practice, target, swing speed",
+            "button_label": "View details"
           }
         }
       },
       "block_order": [
-        "heading_bluetees",
-        "text_bluetees"
+        "s1",
+        "s2",
+        "s3",
+        "s4"
       ],
-      "name": "t:sections.rich-text.presets.name",
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 12
+        "heading": "The Blue Tees Lineup",
+        "subheading": "Two rangefinders, a GPS speaker and a launch monitor. See all four in the Northcrest pro shop.",
+        "fallback_link": "",
+        "show_compare": false,
+        "compare_heading": "Compare Models"
       }
     },
-    "featured_collection_bluetees": {
-      "type": "featured-collection",
-      "name": "t:sections.featured-collection.presets.name",
+    "release_close": {
+      "type": "ncdr-new-release",
       "settings": {
-        "collection": "blue-tees",
-        "products_to_show": 4,
-        "title": "",
-        "heading_size": "h1",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "columns_desktop": 4,
-        "enable_desktop_slider": false,
-        "full_width": true,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "color_scheme": "",
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": true,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 12,
-        "padding_bottom": 36
+        "title": "Blue Tees Golf",
+        "hero_eyebrow": "",
+        "hero_subtitle": "Know Your Distance.",
+        "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
+        "hero_video": "",
+        "hide_hero": true,
+        "intro_heading": "",
+        "intro_body": "",
+        "excl_text": "Not sure which device fits your game? <strong>Try them in the pro shop.</strong> Our team can walk you through the Captain rangefinders, the Player Pro speaker and the Rainmaker launch monitor side by side.",
+        "excl_badge_num": "4",
+        "excl_badge_label": "Blue Tees Models at Northcrest",
+        "cta_heading": "See Blue Tees at Northcrest",
+        "cta_sub": "<b>Stop by the pro shop or message us to check availability on a specific model.</b>",
+        "cta_btn1_label": "Call the Pro Shop",
+        "cta_btn1_link": "tel:770-723-0002",
+        "cta_btn2_label": "Message the Pro Shop",
+        "cta_btn2_link": "shopify://pages/contact",
+        "cta_bg_image": "shopify://shop_images/BlueTees_Rainmaker_Indoor.webp",
+        "collection_eyebrow": "",
+        "collection_heading": "",
+        "collection_sub": ""
       }
     }
   },
   "order": [
     "release",
-    "rich_text_bluetees",
-    "featured_collection_bluetees"
+    "spotlights",
+    "release_close"
   ]
 }

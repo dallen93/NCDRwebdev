@@ -589,6 +589,7 @@
   }
 </style>
 
+{%- unless section.settings.hide_hero -%}
 <!-- ── Hero ── -->
 <div class="nrel-hero">
   {%- if section.settings.hero_video != blank -%}
@@ -639,6 +640,7 @@
     <div class="nrel-scroll-line"></div>
   </div>
 </div>
+{%- endunless -%}
 
 <!-- ── Intro ── -->
 {%- if section.settings.intro_heading != blank -%}
@@ -753,6 +755,7 @@
   </div>
 {%- endif -%}
 
+{%- unless section.settings.hide_hero -%}
 <!-- ── Interest Form Modal ── -->
 <div id="nrel-interest-modal" class="nrel-interest-overlay" role="dialog" aria-modal="true" aria-label="Contact form" style="display:none;">
   <div class="nrel-interest-modal">
@@ -783,6 +786,7 @@
     {%- endform -%}
   </div>
 </div>
+{%- endunless -%}
 
 <style>
   .nrel-interest-overlay {
@@ -1008,6 +1012,7 @@
     { "type": "text", "id": "hero_subtitle", "label": "Hero subtitle (italic)", "default": "Crafted in Japan." },
     { "type": "text", "id": "hero_sub2", "label": "Hero sub-line (gold)", "default": "Available at Northcrest Golf · Atlanta, GA" },
     { "type": "text", "id": "hero_video", "label": "Hero video URL (MP4 direct link or YouTube URL)" },
+    { "type": "checkbox", "id": "hide_hero", "label": "Hide hero and contact form", "default": false, "info": "For a second copy of this section lower on the page, e.g. the closing band on gear pages." },
     { "type": "image_picker", "id": "hero_image", "label": "Hero fallback image (used if no video)" },
 
     { "type": "header", "content": "Intro" },
