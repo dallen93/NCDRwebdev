@@ -17,13 +17,6 @@
 
   .ncdr-facility-item:last-child { border-right: none; }
 
-  .ncdr-facility-mark {
-    width: 3px;
-    align-self: stretch;
-    min-height: 36px;
-    background: var(--ncdr-gold);
-    flex-shrink: 0;
-  }
 
   .ncdr-facility-label {
     font-family: var(--ncdr-font-heading);
@@ -55,7 +48,6 @@
 <div class="ncdr-facility-strip">
   {%- for block in section.blocks -%}
     <div class="ncdr-facility-item" {{ block.shopify_attributes }}>
-      <span class="ncdr-facility-mark" aria-hidden="true"></span>
       <div>
         <div class="ncdr-facility-label">{{ block.settings.label }}</div>
         <div class="ncdr-facility-sub">{{ block.settings.sublabel }}</div>

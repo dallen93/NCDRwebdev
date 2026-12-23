@@ -283,7 +283,7 @@
     background: var(--ncdr-off-white);
     padding: 64px 80px;
     display: grid;
-    grid-template-columns: 1fr auto;
+    text-align: center;
     gap: 60px;
     align-items: center;
   }
@@ -308,7 +308,7 @@
     color: var(--ncdr-text-mid);
     line-height: 1.8;
     font-weight: 300;
-    max-width: 640px;
+    max-width: 640px; margin: 0 auto;
   }
 
   .nrel-exclusivity__text strong {
@@ -316,34 +316,8 @@
     font-weight: 600;
   }
 
-  .nrel-exclusivity__badge {
-    position: relative;
-    z-index: 1;
-    background: rgba(201,168,76,0.1);
-    border: 1px solid rgba(201,168,76,0.4);
-    border-radius: 8px;
-    padding: 28px 36px;
-    text-align: center;
-    flex-shrink: 0;
-  }
 
-  .nrel-exclusivity__badge-num {
-    font-family: var(--ncdr-font-heading);
-    font-size: 56px;
-    font-weight: 700;
-    color: var(--ncdr-gold);
-    line-height: 1;
-  }
 
-  .nrel-exclusivity__badge-label {
-    font-family: var(--ncdr-font-heading);
-    font-size: 10px;
-    color: var(--ncdr-text-mid);
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    margin-top: 4px;
-    line-height: 1.5;
-  }
 
   /* ── CTA Section ── */
   .nrel-cta {
@@ -578,7 +552,6 @@
     .nrel-intro { padding: 56px 24px; }
     .nrel-photo-cards { padding: 40px 24px; grid-template-columns: 1fr; }
     .nrel-exclusivity { padding: 48px 24px; grid-template-columns: 1fr; }
-    .nrel-exclusivity__badge { display: none; }
     .nrel-cta { padding: 60px 24px; }
     .nrel-cta__heading { font-size: 32px; }
     .nrel-collection { padding: 48px 24px; }
@@ -682,12 +655,6 @@
     <div class="nrel-exclusivity__content">
       <p class="nrel-exclusivity__text">{{ section.settings.excl_text }}</p>
     </div>
-    {%- if section.settings.excl_badge_num != blank -%}
-      <div class="nrel-exclusivity__badge">
-        <div class="nrel-exclusivity__badge-num">{{ section.settings.excl_badge_num }}</div>
-        <div class="nrel-exclusivity__badge-label">{{ section.settings.excl_badge_label }}</div>
-      </div>
-    {%- endif -%}
   </div>
 {%- endif -%}
 
@@ -1022,8 +989,6 @@
 
     { "type": "header", "content": "Exclusivity Banner" },
     { "type": "textarea", "id": "excl_text", "label": "Exclusivity paragraph (wrap key phrase in <strong> for gold highlight)", "default": "Majesty selects only a handful of retailers worldwide to represent the Prestigio line. <strong>Northcrest is one of nine locations in the United States</strong> entrusted with this collection. Our team offers personalized guidance to help you experience the full performance of these handcrafted clubs." },
-    { "type": "text", "id": "excl_badge_num", "label": "Badge number", "default": "9" },
-    { "type": "text", "id": "excl_badge_label", "label": "Badge label", "default": "U.S. Authorized Prestigio 14 Dealers" },
     { "type": "image_picker", "id": "excl_bg_image", "label": "Exclusivity background image (optional, subtle overlay)" },
 
     { "type": "header", "content": "CTA Section" },
