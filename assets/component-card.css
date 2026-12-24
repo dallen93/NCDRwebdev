@@ -593,3 +593,13 @@
     clip-path: polygon(var(--shape--blob-5));
   }
 }
+
+/* NCDR: show whole product photo inside square cards (no crop) */
+.product-card-wrapper .card__media .media {
+  background: #fff;
+}
+.product-card-wrapper .card__media .media img {
+  object-fit: contain;
+  padding: 6%;
+  box-sizing: border-box;
+}
