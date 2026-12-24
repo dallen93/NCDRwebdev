@@ -196,29 +196,100 @@
     .ncdr-events__grid { grid-template-columns: 1fr; }
     .ncdr-events-form__grid { grid-template-columns: 1fr; }
   }
+
+  /* ── Events We Host: photo + accordion ── */
+  .ncdr-events__split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 56px;
+    align-items: stretch;
+  }
+  .ncdr-events__media {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--ncdr-green-deep);
+    min-height: 460px;
+  }
+  .ncdr-events__media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.45s ease;
+  }
+  .ncdr-events__media img.is-active { opacity: 1; }
+  .ncdr-events__copy { display: flex; flex-direction: column; justify-content: center; }
+  .ncdr-events__accordion { border-top: 1px solid var(--ncdr-light-gray); }
+  .ncdr-acc__item { border-bottom: 1px solid var(--ncdr-light-gray); }
+  .ncdr-acc__btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 0;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    text-align: left;
+    font-family: var(--ncdr-font-heading);
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    color: var(--ncdr-text-dark);
+    transition: color 0.2s;
+  }
+  .ncdr-acc__btn:hover,
+  .ncdr-acc__btn[aria-expanded="true"] { color: var(--ncdr-green-deep); }
+  .ncdr-acc__btn:focus-visible { outline: 2px solid var(--ncdr-gold); outline-offset: 2px; }
+  .ncdr-acc__icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid var(--ncdr-gold);
+    position: relative;
+    transition: background 0.2s;
+  }
+  .ncdr-acc__icon::before,
+  .ncdr-acc__icon::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 1.5px;
+    background: var(--ncdr-gold);
+    transform: translate(-50%, -50%);
+    transition: transform 0.25s ease;
+  }
+  .ncdr-acc__icon::after { transform: translate(-50%, -50%) rotate(90deg); }
+  .ncdr-acc__btn[aria-expanded="true"] .ncdr-acc__icon { background: var(--ncdr-green-deep); border-color: var(--ncdr-green-deep); }
+  .ncdr-acc__btn[aria-expanded="true"] .ncdr-acc__icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+  .ncdr-acc__panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.3s ease;
+  }
+  .ncdr-acc__panel > div { overflow: hidden; }
+  .ncdr-acc__item.is-open .ncdr-acc__panel { grid-template-rows: 1fr; }
+  .ncdr-acc__text {
+    font-size: 14px;
+    color: var(--ncdr-text-mid);
+    line-height: 1.7;
+    font-weight: 300;
+    padding: 0 44px 22px 0;
+    margin: 0;
+  }
+  @media (max-width: 989px) {
+    .ncdr-events__split { grid-template-columns: 1fr; gap: 28px; }
+    .ncdr-events__media { min-height: 0; aspect-ratio: 4 / 3; }
+  }
 </style>
-
-<!-- Event Types -->
-<div class="ncdr-events">
-  <h2 class="ncdr-events__heading">{{ section.settings.types_heading }}</h2>
-  <p class="ncdr-events__sub">{{ section.settings.types_subtext }}</p>
-
-  <div class="ncdr-events__grid">
-    {%- for block in section.blocks -%}
-      {%- if block.type == 'event_type' -%}
-        <div class="ncdr-event-card">
-          <div class="ncdr-event-card__icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ncdr-gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-            </svg>
-          </div>
-          <div class="ncdr-event-card__name">{{ block.settings.name }}</div>
-          <div class="ncdr-event-card__desc">{{ block.settings.description }}</div>
-        </div>
-      {%- endif -%}
-    {%- endfor -%}
-  </div>
-</div>
 
 <!-- Inquiry Form -->
 <div class="ncdr-events-form">
@@ -276,6 +347,73 @@
   {% endform %}
 </div>
 
+<!-- Events We Host -->
+<div class="ncdr-events" id="ncdr-events-{{ section.id }}">
+  <div class="ncdr-events__split">
+    <div class="ncdr-events__media">
+      {%- for block in section.blocks -%}
+        {%- assign img = block.settings.image | default: section.settings.image -%}
+        {%- if forloop.first -%}{%- assign img_class = 'is-active' -%}{%- else -%}{%- assign img_class = '' -%}{%- endif -%}
+        {%- if img != blank -%}
+          {{ img | image_url: width: 1400 | image_tag: widths: '600, 900, 1200, 1400', sizes: '(min-width: 990px) 50vw, 100vw', loading: 'lazy', alt: block.settings.name, data-acc-img: block.id, class: img_class }}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+
+    <div class="ncdr-events__copy">
+      <h2 class="ncdr-events__heading">{{ section.settings.types_heading }}</h2>
+      {%- if section.settings.types_subtext != blank -%}
+        <p class="ncdr-events__sub">{{ section.settings.types_subtext }}</p>
+      {%- endif -%}
+
+      <div class="ncdr-events__accordion">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'event_type' -%}
+            <div class="ncdr-acc__item{% if forloop.first %} is-open{% endif %}" data-acc-item="{{ block.id }}" {{ block.shopify_attributes }}>
+              <button type="button" class="ncdr-acc__btn" id="acc-btn-{{ block.id }}" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="acc-panel-{{ block.id }}">
+                <span>{{ block.settings.name }}</span>
+                <span class="ncdr-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="ncdr-acc__panel" id="acc-panel-{{ block.id }}" role="region" aria-labelledby="acc-btn-{{ block.id }}">
+                <div><p class="ncdr-acc__text">{{ block.settings.description }}</p></div>
+              </div>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var root = document.getElementById('ncdr-events-{{ section.id }}');
+    if (!root) return;
+    var items = root.querySelectorAll('[data-acc-item]');
+    function showImg(id) {
+      var imgs = root.querySelectorAll('[data-acc-img]');
+      var match = root.querySelector('[data-acc-img="' + id + '"]');
+      if (!match) return;
+      imgs.forEach(function (i) { i.classList.toggle('is-active', i === match); });
+    }
+    items.forEach(function (item) {
+      var btn = item.querySelector('.ncdr-acc__btn');
+      btn.addEventListener('click', function () {
+        var open = item.classList.contains('is-open');
+        items.forEach(function (o) {
+          o.classList.remove('is-open');
+          o.querySelector('.ncdr-acc__btn').setAttribute('aria-expanded', 'false');
+        });
+        if (!open) {
+          item.classList.add('is-open');
+          btn.setAttribute('aria-expanded', 'true');
+          showImg(item.getAttribute('data-acc-item'));
+        }
+      });
+    });
+  })();
+</script>
+
 {% schema %}
 {
   "name": "NCDR Events",
@@ -284,6 +422,7 @@
     { "type": "text", "id": "types_eyebrow", "label": "Event types eyebrow", "default": "What We Can Do For You" },
     { "type": "text", "id": "types_heading", "label": "Event types heading", "default": "Events We Host" },
     { "type": "textarea", "id": "types_subtext", "label": "Event types subtext", "default": "Whether you're planning something casual or competitive, Northcrest is equipped to host events of all sizes and skill levels." },
+    { "type": "image_picker", "id": "image", "label": "Default event photo", "info": "Shown on the left when an event type has no photo of its own." },
     { "type": "text", "id": "form_eyebrow", "label": "Form eyebrow", "default": "Start Planning" },
     { "type": "text", "id": "form_heading", "label": "Form heading", "default": "Start Planning Your Event" },
     { "type": "textarea", "id": "form_subtext", "label": "Form subtext", "default": "Share a few details below and our team will follow up to discuss availability, pricing, and next steps." }
@@ -294,7 +433,8 @@
       "name": "Event Type",
       "settings": [
         { "type": "text", "id": "name", "label": "Event name" },
-        { "type": "textarea", "id": "description", "label": "Description" }
+        { "type": "textarea", "id": "description", "label": "Description" },
+        { "type": "image_picker", "id": "image", "label": "Photo (optional)", "info": "Shows on the left when this event is opened." }
       ]
     }
   ],

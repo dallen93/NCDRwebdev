@@ -90,7 +90,8 @@
             "image": "shopify://shop_images/J_Lindeberg_Polo.webp",
             "label": "Apparel",
             "link": "shopify://collections/apparel-shoes"
-          }
+          },
+          "disabled": true
         },
         "gear": {
           "type": "category",

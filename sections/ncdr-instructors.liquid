@@ -64,8 +64,8 @@
   }
 
   .ncdr-instructor-card__avatar {
-    width: 80px;
-    height: 80px;
+    width: 96px;
+    height: 96px;
     border-radius: 50%;
     background: var(--ncdr-off-white);
     border: 2px solid var(--ncdr-light-gray);
@@ -271,7 +271,7 @@
         {%- if block.settings.badge != blank -%}<div class="ncdr-instructor-card__band">{{ block.settings.badge | escape }}</div>{%- endif -%}
         <div class="ncdr-instructor-card__avatar">
           {%- if block.settings.photo != blank -%}
-            <img src="{{ block.settings.photo | image_url: width: 160 }}" alt="{{ block.settings.name | escape }}" width="80" height="80" loading="lazy">
+            <img src="{{ block.settings.photo | image_url: width: 192 }}" alt="{{ block.settings.name | escape }}" width="96" height="96" loading="lazy">
           {%- else -%}
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3A582B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>

@@ -39,7 +39,8 @@
           "type": "event_type",
           "settings": {
             "name": "Indoor Golf Tournaments",
-            "description": "Organize competitive play on our Golfzon simulator bays with real-time scoring and world-class courses."
+            "description": "Organize competitive play on our Golfzon simulator bays with real-time scoring and world-class courses.",
+            "image": "shopify://shop_images/Simulator_2.png"
           }
         },
         "e4": {
@@ -78,7 +79,8 @@
         "types_subtext": "Whether you're planning something casual or competitive, Northcrest is equipped to host events of all sizes and skill levels.",
         "form_eyebrow": "",
         "form_heading": "Start Planning Your Event",
-        "form_subtext": "Share a few details below and our team will follow up to discuss availability, pricing, and next steps."
+        "form_subtext": "Share a few details below and our team will follow up to discuss availability, pricing, and next steps.",
+        "image": "shopify://shop_images/Home_Page_Carousel_Driving_Range_Bays_2.jpg"
       }
     }
   },
