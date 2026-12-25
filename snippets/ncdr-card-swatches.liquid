@@ -1,0 +1,75 @@
+{%- comment -%}
+  NCDR: color dots under the price on product cards.
+  Accepts: product {Object}
+{%- endcomment -%}
+{%- liquid
+  assign color_option = null
+  for option in product.options_with_values
+    assign oname = option.name | downcase
+    if oname == 'color' or oname == 'colour'
+      assign color_option = option
+      break
+    endif
+  endfor
+-%}
+{%- if color_option and color_option.values.size > 1 -%}
+  {{ 'ncdr-card-swatches.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'ncdr-card-swatches.js' | asset_url }}" defer="defer"></script>
+  <div class="ncdr-swatches">
+    <ul class="ncdr-swatches__list" role="list">
+      {%- for value in color_option.values -%}
+        {%- liquid
+          assign v = value.variant
+          assign vmedia = v.featured_media
+          assign vname = value.name | downcase
+          assign fallback_hex = '#d9d9d9'
+          case vname
+            when 'bronze'
+              assign fallback_hex = '#8a6a3e'
+            when 'black'
+              assign fallback_hex = '#1a1a1a'
+            when 'white'
+              assign fallback_hex = '#f5f5f5'
+            when 'navy'
+              assign fallback_hex = '#1f2a44'
+            when 'red'
+              assign fallback_hex = '#b3262e'
+            when 'purple'
+              assign fallback_hex = '#5b3a8c'
+          endcase
+          assign dot_style_fallback = 'background-color: ' | append: fallback_hex
+          assign dot_style = dot_style_fallback
+          if value.swatch.color
+            assign dot_style = 'background-color: ' | append: value.swatch.color
+          elsif value.swatch.image
+            assign sw_img = value.swatch.image | image_url: width: 80
+            assign dot_style = 'background-image: url(' | append: sw_img | append: '); background-size: cover'
+          elsif vmedia
+            assign dot_img = vmedia | image_url: width: 200
+            assign dot_style = 'background-image: url(' | append: dot_img | append: ')'
+          endif
+          if value.available
+            assign label = 'ncdr_card.color_label' | t: color: value.name
+          else
+            assign label = 'ncdr_card.sold_out_label' | t: color: value.name
+          endif
+        -%}
+        <li>
+          <a
+            href="{{ v.url | default: product.url }}"
+            class="ncdr-swatch{% unless value.available %} ncdr-swatch--sold-out{% endunless %}"
+            aria-label="{{ label | escape }}"
+            title="{{ label | escape }}"
+            {% if vmedia %}
+              data-src="{{ vmedia | image_url: width: 533 }}"
+              data-srcset="{{ vmedia | image_url: width: 360 }} 360w, {{ vmedia | image_url: width: 533 }} 533w, {{ vmedia | image_url: width: 720 }} 720w, {{ vmedia | image_url: width: 940 }} 940w"
+            {% endif %}
+          >
+            <span class="ncdr-swatch__dot" style="{{ dot_style | escape }}"></span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+    <span class="ncdr-swatches__count">{{ 'ncdr_card.colors' | t: count: color_option.values.size }}</span>
+  </div>
+{%- endif -%}
