@@ -10,10 +10,11 @@
 {
   "sections": {
     "hero": {
-      "type": "ncdr-shop-hero",
+      "type": "ncdr-inner-hero",
       "settings": {
         "eyebrow": "",
-        "heading": "Gear for every golfer.",
+        "heading": "Gear for",
+        "heading_gold": "every golfer.",
         "subtext": "Clubs, bags and accessories from premium brands like Honma, Majesty, XXIO, Mizuno, Srixon and more."
       }
     },
