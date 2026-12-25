@@ -147,12 +147,28 @@
             "image": "shopify://shop_images/Photo_Wall_Image_3.jpg",
             "alt": "Group golf clinic with an instructor on the range"
           }
+        },
+        "p7": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Wall_Image_5.jpg",
+            "alt": "Birthday party group in a Golfzon simulator bay"
+          }
+        },
+        "p8": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Wall_Image_6.jpg",
+            "alt": "Guests celebrating with gold balloons at a Northcrest party"
+          }
         }
       },
       "block_order": [
         "p3",
+        "p7",
         "p1",
         "p4",
+        "p8",
         "p5",
         "p2",
         "p6",
