@@ -39,8 +39,7 @@
           "type": "event_type",
           "settings": {
             "name": "Indoor Golf Tournaments",
-            "description": "Organize competitive play on our Golfzon simulator bays with real-time scoring and world-class courses.",
-            "image": "shopify://shop_images/Simulator_2.png"
+            "description": "Organize competitive play on our Golfzon simulator bays with real-time scoring and world-class courses."
           }
         },
         "e4": {
@@ -63,15 +62,113 @@
             "name": "Private Celebrations",
             "description": "Reserve the range for your private event. Customizable packages available for any occasion."
           }
+        },
+        "p1": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Home_Page_Carousel_Driving_Range_Bays_2.jpg",
+            "alt": "Hitting bays at Northcrest Golf Driving Range"
+          }
+        },
+        "p2": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Simulator_2.png",
+            "alt": "Golfzon simulator bay at Northcrest"
+          }
+        },
+        "w1": {
+          "type": "why_point",
+          "settings": {
+            "text": "Serving Atlanta golfers since 1989"
+          }
+        },
+        "w2": {
+          "type": "why_point",
+          "settings": {
+            "text": "Open late, rain or shine, 365 days a year"
+          }
+        },
+        "w3": {
+          "type": "why_point",
+          "settings": {
+            "text": "Driving range bays and Golfzon simulators for every skill level"
+          }
+        },
+        "e7": {
+          "type": "event_type",
+          "settings": {
+            "name": "Film & TV Productions",
+            "description": "Rent the property for your film, TV or commercial shoot. See the filming details below, then send us your production dates."
+          }
+        },
+        "f1": {
+          "type": "film_point",
+          "settings": {
+            "text": "Two-level, 125-station driving range"
+          }
+        },
+        "f2": {
+          "type": "film_point",
+          "settings": {
+            "text": "Clubhouse, pro shop and Golfzon simulator bays"
+          }
+        },
+        "f3": {
+          "type": "film_point",
+          "settings": {
+            "text": "In Atlanta, right off I-285 and I-85"
+          }
+        },
+        "p3": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Wall_Image_2.jpg",
+            "alt": "Group paint night on the Northcrest range deck"
+          }
+        },
+        "p4": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Wall_Image_4.jpg",
+            "alt": "Women's group golf lesson on the range"
+          }
+        },
+        "p5": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Wall_Image_1.jpg",
+            "alt": "Kids practicing on the range during a youth event"
+          }
+        },
+        "p6": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Wall_Image_3.jpg",
+            "alt": "Group golf clinic with an instructor on the range"
+          }
         }
       },
       "block_order": [
+        "p3",
+        "p1",
+        "p4",
+        "p5",
+        "p2",
+        "p6",
         "e1",
         "e2",
         "e3",
         "e4",
         "e5",
-        "e6"
+        "e6",
+        "e7",
+        "w1",
+        "w2",
+        "w3",
+        "f1",
+        "f2",
+        "f3"
       ],
       "settings": {
         "types_eyebrow": "",
@@ -80,7 +177,13 @@
         "form_eyebrow": "",
         "form_heading": "Start Planning Your Event",
         "form_subtext": "Share a few details below and our team will follow up to discuss availability, pricing, and next steps.",
-        "image": "shopify://shop_images/Home_Page_Carousel_Driving_Range_Bays_2.jpg"
+        "why_heading": "Why Northcrest",
+        "why_button_label": "Plan Your Event",
+        "wall_label": "Photos from past events at Northcrest",
+        "film_heading": "Filming at",
+        "film_heading_gold": "Northcrest",
+        "film_text": "Northcrest welcomes film, TV and commercial crews on location. Our two-level driving range, clubhouse and simulator bays can stand in for anything from a tour practice day to a neighborhood range.",
+        "film_button_label": "Inquire About Filming"
       }
     }
   },

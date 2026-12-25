@@ -289,77 +289,256 @@
     .ncdr-events__split { grid-template-columns: 1fr; gap: 28px; }
     .ncdr-events__media { min-height: 0; aspect-ratio: 4 / 3; }
   }
+
+  /* ── NCDR: form + moving photo wall ── */
+  .ncdr-events-form__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 56px;
+    align-items: stretch;
+  }
+  .ncdr-events-form__layout .ncdr-events-form__grid { grid-template-columns: 1fr; max-width: none; }
+  .ncdr-wall {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    min-height: 560px;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+  .ncdr-wall__col { position: relative; overflow: hidden; height: 100%; }
+  .ncdr-wall__track {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: absolute; top: 0; left: 0; right: 0;
+    animation: ncdr-wall-up 60s linear infinite;
+  }
+  .ncdr-wall__col--down .ncdr-wall__track { animation-name: ncdr-wall-down; animation-duration: 70s; }
+  .ncdr-wall:hover .ncdr-wall__track,
+  .ncdr-wall:focus-within .ncdr-wall__track { animation-play-state: paused; }
+  .ncdr-wall__item { margin: 0; border-radius: 8px; overflow: hidden; background: var(--ncdr-light-gray); flex: none; }
+  .ncdr-wall__item:nth-child(3n+1) { aspect-ratio: 4 / 5; }
+  .ncdr-wall__item:nth-child(3n+2) { aspect-ratio: 1 / 1; }
+  .ncdr-wall__item:nth-child(3n) { aspect-ratio: 4 / 3; }
+  .ncdr-wall__item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @keyframes ncdr-wall-up { from { transform: translateY(0); } to { transform: translateY(calc(-50% - 6px)); } }
+  @keyframes ncdr-wall-down { from { transform: translateY(calc(-50% - 6px)); } to { transform: translateY(0); } }
+  @media (prefers-reduced-motion: reduce) { .ncdr-wall__track { animation: none; } }
+
+  /* ── NCDR: accordion + Why Northcrest ── */
+  .ncdr-events__split { align-items: center; }
+  .ncdr-why {
+    background: #fff;
+    border: 1px solid var(--ncdr-light-gray);
+    border-radius: 8px;
+    padding: 40px 36px;
+  }
+  .ncdr-why__heading {
+    font-family: var(--ncdr-font-heading);
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    margin: 0 0 20px;
+  }
+  .ncdr-why__list { list-style: none; margin: 0 0 28px; padding: 0; }
+  .ncdr-why__item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--ncdr-text-dark);
+    padding: 12px 0;
+    border-bottom: 1px solid var(--ncdr-light-gray);
+  }
+  .ncdr-why__item:last-child { border-bottom: 0; }
+  .ncdr-why__check {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--ncdr-green-deep);
+    position: relative;
+    margin-top: 1px;
+  }
+  .ncdr-why__check::after {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 4px;
+    width: 6px;
+    height: 10px;
+    border: solid var(--ncdr-gold);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  .ncdr-why__btn {
+    display: inline-block;
+    background: var(--ncdr-green-deep);
+    color: #fff;
+    font-family: var(--ncdr-font-heading);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 13px 28px;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .ncdr-why__btn:hover { background: var(--ncdr-green); }
+  .ncdr-why__btn:focus-visible { outline: 2px solid var(--ncdr-gold); outline-offset: 2px; }
+
+  @media (max-width: 989px) {
+    .ncdr-events-form__layout { grid-template-columns: 1fr; gap: 36px; }
+    .ncdr-wall { min-height: 0; height: 380px; }
+    .ncdr-why { padding: 28px 22px; }
+  }
+
+  /* ── NCDR: Filming band ── */
+  .ncdr-film { background: var(--ncdr-green-deep); color: #fff; padding: 72px 60px; }
+  .ncdr-film__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+  .ncdr-film__inner--solo { grid-template-columns: minmax(0, 720px); }
+  .ncdr-film__heading { font-family: var(--ncdr-font-heading); font-size: 32px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; line-height: 1.1; margin: 0 0 16px; color: #fff; }
+  .ncdr-film__heading span { color: var(--ncdr-gold); display: block; }
+  .ncdr-film__text { font-size: 15px; line-height: 1.7; font-weight: 300; color: rgba(255,255,255,0.82); margin: 0 0 24px; }
+  .ncdr-film__list { list-style: none; margin: 0 0 32px; padding: 0; }
+  .ncdr-film__item { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.55; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.14); }
+  .ncdr-film__item:last-child { border-bottom: 0; }
+  .ncdr-film__item::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: var(--ncdr-gold); }
+  .ncdr-film__btn { display: inline-block; background: var(--ncdr-gold); color: var(--ncdr-green-deep); font-family: var(--ncdr-font-heading); font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; padding: 13px 28px; border-radius: 3px; text-decoration: none; }
+  .ncdr-film__btn:hover { background: #fff; }
+  .ncdr-film__btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .ncdr-film__photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .ncdr-film__photo { margin: 0; border-radius: 8px; overflow: hidden; aspect-ratio: 4 / 3; background: rgba(255,255,255,0.08); }
+  .ncdr-film__photos--1 .ncdr-film__photo { grid-column: 1 / -1; }
+  .ncdr-film__photos--3 .ncdr-film__photo:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+  .ncdr-film__photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @media (max-width: 989px) {
+    .ncdr-film { padding: 56px 20px; }
+    .ncdr-film__inner { grid-template-columns: 1fr; gap: 32px; }
+    .ncdr-film__heading { font-size: 26px; }
+  }
 </style>
 
-<!-- Inquiry Form -->
-<div class="ncdr-events-form">
-  <h2 class="ncdr-events-form__heading">{{ section.settings.form_heading }}</h2>
-  <p class="ncdr-events-form__sub">{{ section.settings.form_subtext }}</p>
+{%- liquid
+  assign photos = section.blocks | where: 'type', 'photo'
+  assign photo_count = 0
+  for p in photos
+    if p.settings.image != blank
+      assign photo_count = photo_count | plus: 1
+    endif
+  endfor
+  assign reps = 1
+  if photo_count > 0
+    assign reps = 6 | divided_by: photo_count
+    if reps < 1
+      assign reps = 1
+    endif
+    if photo_count < 6
+      assign reps = reps | plus: 1
+    endif
+  endif
+-%}
 
-  {% form 'contact' %}
-    {%- if form.posted_successfully? -%}
-      <p style="color:var(--ncdr-green);font-weight:600;margin-bottom:20px;">Thanks! We'll be in touch shortly to discuss your event.</p>
-    {%- endif -%}
-    {%- if form.errors -%}
-      <p style="color:#c0392b;margin-bottom:12px;">{{ form.errors | default_errors }}</p>
-    {%- endif -%}
+<!-- Inquiry Form + photo wall -->
+<div class="ncdr-events-form" id="ncdr-events-form-{{ section.id }}">
+  <div class="ncdr-events-form__layout">
+    <div>
+      <h2 class="ncdr-events-form__heading">{{ section.settings.form_heading }}</h2>
+      <p class="ncdr-events-form__sub">{{ section.settings.form_subtext }}</p>
 
-    <div class="ncdr-events-form__grid">
-      <div class="ncdr-events-form__field">
-        <label class="ncdr-events-form__label" for="event-name">Name</label>
-        <input class="ncdr-events-form__input" type="text" id="event-name" name="contact[name]" required placeholder="Your full name">
-      </div>
-      <div class="ncdr-events-form__field">
-        <label class="ncdr-events-form__label" for="event-email">Email</label>
-        <input class="ncdr-events-form__input" type="email" id="event-email" name="contact[email]" required placeholder="your@email.com">
-      </div>
-      <div class="ncdr-events-form__field">
-        <label class="ncdr-events-form__label" for="event-phone">Phone</label>
-        <input class="ncdr-events-form__input" type="tel" id="event-phone" name="contact[phone]" required placeholder="(xxx) xxx-xxxx">
-      </div>
-      <div class="ncdr-events-form__field">
-        <label class="ncdr-events-form__label" for="event-type">Event Type</label>
-        <select class="ncdr-events-form__input" id="event-type" name="contact[event_type]">
-          <option value="">Select event type</option>
-          <option>Birthday Party</option>
-          <option>Corporate Event / Team Outing</option>
-          <option>Indoor Golf Tournament</option>
-          <option>School / Youth Group</option>
-          <option>Family Gathering</option>
-          <option>Private Celebration</option>
-          <option>Other</option>
-        </select>
-      </div>
-      <div class="ncdr-events-form__field">
-        <label class="ncdr-events-form__label" for="event-date">Preferred Date</label>
-        <input class="ncdr-events-form__input" type="date" id="event-date" name="contact[preferred_date]">
-      </div>
-      <div class="ncdr-events-form__field">
-        <label class="ncdr-events-form__label" for="event-guests">Estimated Guest Count</label>
-        <input class="ncdr-events-form__input" type="number" id="event-guests" name="contact[guest_count]" placeholder="e.g. 20" min="1">
-      </div>
-      <div class="ncdr-events-form__field ncdr-events-form__field--full">
-        <label class="ncdr-events-form__label" for="event-message">Additional Details</label>
-        <textarea class="ncdr-events-form__input" id="event-message" name="contact[body]" rows="4" placeholder="Tell us about your event, any special requests, or questions…"></textarea>
-      </div>
+      {% form 'contact' %}
+        {%- if form.posted_successfully? -%}
+          <p style="color:var(--ncdr-green);font-weight:600;margin-bottom:20px;">Thanks! We'll be in touch shortly to discuss your event.</p>
+        {%- endif -%}
+        {%- if form.errors -%}
+          <p style="color:#c0392b;margin-bottom:12px;">{{ form.errors | default_errors }}</p>
+        {%- endif -%}
+
+        <div class="ncdr-events-form__grid">
+          <div class="ncdr-events-form__field">
+            <label class="ncdr-events-form__label" for="event-name">Name</label>
+            <input class="ncdr-events-form__input" type="text" id="event-name" name="contact[name]" required placeholder="Your full name" autocomplete="name">
+          </div>
+          <div class="ncdr-events-form__field">
+            <label class="ncdr-events-form__label" for="event-phone">Phone</label>
+            <input class="ncdr-events-form__input" type="tel" id="event-phone" name="contact[phone]" required placeholder="(xxx) xxx-xxxx" autocomplete="tel">
+          </div>
+          <div class="ncdr-events-form__field">
+            <label class="ncdr-events-form__label" for="event-date">Preferred Date</label>
+            <input class="ncdr-events-form__input" type="date" id="event-date" name="contact[preferred_date]">
+          </div>
+          <div class="ncdr-events-form__field">
+            <label class="ncdr-events-form__label" for="event-email">Email</label>
+            <input class="ncdr-events-form__input" type="email" id="event-email" name="contact[email]" required placeholder="your@email.com" autocomplete="email">
+          </div>
+          <div class="ncdr-events-form__field">
+            <label class="ncdr-events-form__label" for="event-type">Event Type</label>
+            <select class="ncdr-events-form__input" id="event-type" name="contact[event_type]">
+              <option value="">Select event type</option>
+              <option>Birthday Party</option>
+              <option>Corporate Event / Team Outing</option>
+              <option>Indoor Golf Tournament</option>
+              <option>School / Youth Group</option>
+              <option>Family Gathering</option>
+              <option>Private Celebration</option>
+              <option>Film / TV Production</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="ncdr-events-form__field">
+            <label class="ncdr-events-form__label" for="event-guests">Estimated Guest Count</label>
+            <input class="ncdr-events-form__input" type="number" id="event-guests" name="contact[guest_count]" placeholder="e.g. 20" min="1">
+          </div>
+          <div class="ncdr-events-form__field">
+            <label class="ncdr-events-form__label" for="event-message">Additional Details</label>
+            <textarea class="ncdr-events-form__input" id="event-message" name="contact[body]" rows="4" placeholder="Tell us about your event, any special requests, or questions…"></textarea>
+          </div>
+        </div>
+        <button type="submit" class="ncdr-events-form__submit">Submit Inquiry</button>
+      {% endform %}
     </div>
-    <button type="submit" class="ncdr-events-form__submit">Submit Inquiry</button>
-  {% endform %}
+
+    {%- if photo_count > 0 -%}
+      <div class="ncdr-wall" aria-label="{{ section.settings.wall_label | escape }}" role="group">
+        {%- for col in (1..2) -%}
+          <div class="ncdr-wall__col{% if col == 2 %} ncdr-wall__col--down{% endif %}">
+            <div class="ncdr-wall__track">
+              {%- for half in (1..2) -%}
+                {%- for r in (1..reps) -%}
+                  {%- if col == 1 -%}{%- assign list = photos -%}{%- else -%}{%- assign list = photos | reverse -%}{%- endif -%}
+                  {%- for block in list -%}
+                    {%- if block.settings.image != blank -%}
+                      {%- assign is_copy = false -%}
+                      {%- if half == 2 or r > 1 or col == 2 -%}{%- assign is_copy = true -%}{%- endif -%}
+                      <figure class="ncdr-wall__item"{% if is_copy %} aria-hidden="true"{% else %} {{ block.shopify_attributes }}{% endif %}>
+                        {%- liquid
+                          assign alt = block.settings.alt | default: block.settings.image.alt
+                          if is_copy
+                            assign alt = ''
+                          endif
+                        -%}
+                        {{ block.settings.image | image_url: width: 800 | image_tag: widths: '400, 600, 800', sizes: '(min-width: 990px) 25vw, 50vw', loading: 'lazy', alt: alt }}
+                      </figure>
+                    {%- endif -%}
+                  {%- endfor -%}
+                {%- endfor -%}
+              {%- endfor -%}
+            </div>
+          </div>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
 </div>
 
-<!-- Events We Host -->
+<!-- Events We Host + Why Northcrest -->
 <div class="ncdr-events" id="ncdr-events-{{ section.id }}">
   <div class="ncdr-events__split">
-    <div class="ncdr-events__media">
-      {%- for block in section.blocks -%}
-        {%- assign img = block.settings.image | default: section.settings.image -%}
-        {%- if forloop.first -%}{%- assign img_class = 'is-active' -%}{%- else -%}{%- assign img_class = '' -%}{%- endif -%}
-        {%- if img != blank -%}
-          {{ img | image_url: width: 1400 | image_tag: widths: '600, 900, 1200, 1400', sizes: '(min-width: 990px) 50vw, 100vw', loading: 'lazy', alt: block.settings.name, data-acc-img: block.id, class: img_class }}
-        {%- endif -%}
-      {%- endfor -%}
-    </div>
-
     <div class="ncdr-events__copy">
       <h2 class="ncdr-events__heading">{{ section.settings.types_heading }}</h2>
       {%- if section.settings.types_subtext != blank -%}
@@ -367,10 +546,11 @@
       {%- endif -%}
 
       <div class="ncdr-events__accordion">
+        {%- assign first_done = false -%}
         {%- for block in section.blocks -%}
           {%- if block.type == 'event_type' -%}
-            <div class="ncdr-acc__item{% if forloop.first %} is-open{% endif %}" data-acc-item="{{ block.id }}" {{ block.shopify_attributes }}>
-              <button type="button" class="ncdr-acc__btn" id="acc-btn-{{ block.id }}" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="acc-panel-{{ block.id }}">
+            <div class="ncdr-acc__item{% unless first_done %} is-open{% endunless %}" data-acc-item="{{ block.id }}" {{ block.shopify_attributes }}>
+              <button type="button" class="ncdr-acc__btn" id="acc-btn-{{ block.id }}" aria-expanded="{% unless first_done %}true{% else %}false{% endunless %}" aria-controls="acc-panel-{{ block.id }}">
                 <span>{{ block.settings.name }}</span>
                 <span class="ncdr-acc__icon" aria-hidden="true"></span>
               </button>
@@ -378,24 +558,102 @@
                 <div><p class="ncdr-acc__text">{{ block.settings.description }}</p></div>
               </div>
             </div>
+            {%- assign first_done = true -%}
           {%- endif -%}
         {%- endfor -%}
       </div>
     </div>
+
+    <div class="ncdr-why">
+      {%- if section.settings.why_heading != blank -%}
+        <h2 class="ncdr-why__heading">{{ section.settings.why_heading }}</h2>
+      {%- endif -%}
+      <ul class="ncdr-why__list" role="list">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'why_point' and block.settings.text != blank -%}
+            <li class="ncdr-why__item" {{ block.shopify_attributes }}>
+              <span class="ncdr-why__check" aria-hidden="true"></span>
+              <span>{{ block.settings.text }}</span>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+      {%- if section.settings.why_button_label != blank -%}
+        <a class="ncdr-why__btn" href="#ncdr-events-form-{{ section.id }}">{{ section.settings.why_button_label }}</a>
+      {%- endif -%}
+    </div>
   </div>
 </div>
 
+{%- liquid
+  assign film_photos = section.blocks | where: 'type', 'film_photo'
+  assign film_count = 0
+  for p in film_photos
+    if p.settings.image != blank
+      assign film_count = film_count | plus: 1
+    endif
+  endfor
+  if film_count > 4
+    assign film_count = 4
+  endif
+-%}
+{%- if section.settings.film_heading != blank -%}
+<!-- Filming at Northcrest -->
+<div class="ncdr-film" id="ncdr-film-{{ section.id }}">
+  <div class="ncdr-film__inner{% if film_count == 0 %} ncdr-film__inner--solo{% endif %}">
+    <div>
+      <h2 class="ncdr-film__heading">
+        {{ section.settings.film_heading }}
+        {%- if section.settings.film_heading_gold != blank %} <span>{{ section.settings.film_heading_gold }}</span>{% endif -%}
+      </h2>
+      {%- if section.settings.film_text != blank -%}
+        <p class="ncdr-film__text">{{ section.settings.film_text }}</p>
+      {%- endif -%}
+      <ul class="ncdr-film__list" role="list">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'film_point' and block.settings.text != blank -%}
+            <li class="ncdr-film__item" {{ block.shopify_attributes }}>{{ block.settings.text }}</li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+      {%- if section.settings.film_button_label != blank -%}
+        <a class="ncdr-film__btn" href="#ncdr-events-form-{{ section.id }}" data-ncdr-film-cta>{{ section.settings.film_button_label }}</a>
+      {%- endif -%}
+    </div>
+    {%- if film_count > 0 -%}
+      <div class="ncdr-film__photos ncdr-film__photos--{{ film_count }}">
+        {%- assign shown = 0 -%}
+        {%- for block in film_photos -%}
+          {%- if block.settings.image != blank and shown < 4 -%}
+            <figure class="ncdr-film__photo" {{ block.shopify_attributes }}>
+              {{ block.settings.image | image_url: width: 1000 | image_tag: widths: '500, 750, 1000', sizes: '(min-width: 990px) 25vw, 50vw', loading: 'lazy', alt: block.settings.alt }}
+            </figure>
+            {%- assign shown = shown | plus: 1 -%}
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+{%- endif -%}
+
+<script>
+  (function () {
+    var cta = document.querySelector('#ncdr-film-{{ section.id }} [data-ncdr-film-cta]');
+    var sel = document.getElementById('event-type');
+    if (!cta || !sel) return;
+    cta.addEventListener('click', function () {
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].text === 'Film / TV Production') { sel.selectedIndex = i; break; }
+      }
+    });
+  })();
+</script>
 <script>
   (function () {
     var root = document.getElementById('ncdr-events-{{ section.id }}');
     if (!root) return;
     var items = root.querySelectorAll('[data-acc-item]');
-    function showImg(id) {
-      var imgs = root.querySelectorAll('[data-acc-img]');
-      var match = root.querySelector('[data-acc-img="' + id + '"]');
-      if (!match) return;
-      imgs.forEach(function (i) { i.classList.toggle('is-active', i === match); });
-    }
     items.forEach(function (item) {
       var btn = item.querySelector('.ncdr-acc__btn');
       btn.addEventListener('click', function () {
@@ -407,7 +665,6 @@
         if (!open) {
           item.classList.add('is-open');
           btn.setAttribute('aria-expanded', 'true');
-          showImg(item.getAttribute('data-acc-item'));
         }
       });
     });
@@ -419,25 +676,177 @@
   "name": "NCDR Events",
   "tag": "section",
   "settings": [
-    { "type": "text", "id": "types_eyebrow", "label": "Event types eyebrow", "default": "What We Can Do For You" },
-    { "type": "text", "id": "types_heading", "label": "Event types heading", "default": "Events We Host" },
-    { "type": "textarea", "id": "types_subtext", "label": "Event types subtext", "default": "Whether you're planning something casual or competitive, Northcrest is equipped to host events of all sizes and skill levels." },
-    { "type": "image_picker", "id": "image", "label": "Default event photo", "info": "Shown on the left when an event type has no photo of its own." },
-    { "type": "text", "id": "form_eyebrow", "label": "Form eyebrow", "default": "Start Planning" },
-    { "type": "text", "id": "form_heading", "label": "Form heading", "default": "Start Planning Your Event" },
-    { "type": "textarea", "id": "form_subtext", "label": "Form subtext", "default": "Share a few details below and our team will follow up to discuss availability, pricing, and next steps." }
+    {
+      "type": "header",
+      "content": "Inquiry form"
+    },
+    {
+      "type": "text",
+      "id": "form_heading",
+      "label": "Form heading",
+      "default": "Start Planning Your Event"
+    },
+    {
+      "type": "textarea",
+      "id": "form_subtext",
+      "label": "Form subtext",
+      "default": "Share a few details below and our team will follow up to discuss availability, pricing, and next steps."
+    },
+    {
+      "type": "text",
+      "id": "wall_label",
+      "label": "Photo wall description (for screen readers)",
+      "default": "Photos from past events at Northcrest"
+    },
+    {
+      "type": "header",
+      "content": "Events we host"
+    },
+    {
+      "type": "text",
+      "id": "types_eyebrow",
+      "label": "Event types eyebrow"
+    },
+    {
+      "type": "text",
+      "id": "types_heading",
+      "label": "Event types heading",
+      "default": "Events We Host"
+    },
+    {
+      "type": "textarea",
+      "id": "types_subtext",
+      "label": "Event types subtext",
+      "default": "Whether you're planning something casual or competitive, Northcrest is equipped to host events of all sizes and skill levels."
+    },
+    {
+      "type": "header",
+      "content": "Why Northcrest panel"
+    },
+    {
+      "type": "text",
+      "id": "why_heading",
+      "label": "Panel heading",
+      "default": "Why Northcrest"
+    },
+    {
+      "type": "text",
+      "id": "why_button_label",
+      "label": "Button label",
+      "default": "Plan Your Event",
+      "info": "Scrolls back up to the form."
+    },
+    {
+      "type": "text",
+      "id": "form_eyebrow",
+      "label": "Form eyebrow (unused)"
+    },
+    {
+      "type": "header",
+      "content": "Filming band"
+    },
+    {
+      "type": "text",
+      "id": "film_heading",
+      "label": "Heading",
+      "default": "Filming at"
+    },
+    {
+      "type": "text",
+      "id": "film_heading_gold",
+      "label": "Heading line 2 (gold)",
+      "default": "Northcrest"
+    },
+    {
+      "type": "textarea",
+      "id": "film_text",
+      "label": "Text"
+    },
+    {
+      "type": "text",
+      "id": "film_button_label",
+      "label": "Button label",
+      "default": "Inquire About Filming",
+      "info": "Jumps to the form with Film / TV Production selected."
+    }
   ],
   "blocks": [
+    {
+      "type": "photo",
+      "name": "Event photo",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo"
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Photo description",
+          "info": "Describe the photo for screen readers, e.g. Team outing on the range."
+        }
+      ]
+    },
     {
       "type": "event_type",
       "name": "Event Type",
       "settings": [
-        { "type": "text", "id": "name", "label": "Event name" },
-        { "type": "textarea", "id": "description", "label": "Description" },
-        { "type": "image_picker", "id": "image", "label": "Photo (optional)", "info": "Shows on the left when this event is opened." }
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Event name"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description"
+        }
+      ]
+    },
+    {
+      "type": "why_point",
+      "name": "Why Northcrest point",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Point"
+        }
+      ]
+    },
+    {
+      "type": "film_photo",
+      "name": "Filming photo",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo"
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Photo description"
+        }
+      ]
+    },
+    {
+      "type": "film_point",
+      "name": "Filming detail",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Detail"
+        }
       ]
     }
   ],
-  "presets": [{ "name": "NCDR Events" }]
+  "presets": [
+    {
+      "name": "NCDR Events"
+    }
+  ]
 }
 {% endschema %}
