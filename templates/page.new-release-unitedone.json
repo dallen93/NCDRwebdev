@@ -1,0 +1,211 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "release": {
+      "type": "ncdr-new-release",
+      "settings": {
+        "title": "United One",
+        "hero_eyebrow": "",
+        "hero_subtitle": "Made in USA. Built for Golf.",
+        "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
+        "hero_video": "",
+        "hide_hero": false,
+        "interest_options": "Golf Socks\nCaddie Socks\nSleeves & Bands\nApparel\nSeat Pad\nGeneral Inquiry",
+        "hero_image": "shopify://shop_images/united-one-caddie-socks-1.jpg",
+        "intro_heading": "Four Decades of Made-in-USA Performance Wear",
+        "intro_body": "United One Group has made performance wear in the USA for more than forty years. Northcrest is a recognized United One dealer, carrying their golf and caddie socks, arm, knee and calf sleeves, performance apparel, grip tape and seat pad. Stop by the pro shop to check fit and sizing in person.",
+        "excl_text": "",
+        "cta_heading": "",
+        "cta_sub": "<b>Stop by the pro shop or message us to check sizes and availability.</b>",
+        "cta_sub_width": 460,
+        "cta_btn1_label": "Call the Pro Shop",
+        "cta_btn1_link": "tel:770-723-0002",
+        "cta_btn2_label": "Message the Pro Shop",
+        "cta_btn2_link": "shopify://pages/contact",
+        "cta_style": "tint",
+        "collection_eyebrow": "",
+        "collection_heading": "",
+        "collection_sub": ""
+      }
+    },
+    "spotlights": {
+      "type": "ncdr-gear-spotlight",
+      "blocks": {
+        "b1": {
+          "type": "spotlight",
+          "settings": {
+            "product": "united-one-golf-socks",
+            "heading": "Golf Socks",
+            "jump_label": "",
+            "kind": "Mid-crew golf sock",
+            "image": "shopify://shop_images/united-one-golf-socks-1.jpg",
+            "image_fit": "contain",
+            "video_url": "",
+            "story": "<p>A mid-crew sock sized for golf shoes, with arch and ankle support and cushioning underfoot for the walk from tee to green.</p>",
+            "spec1_label": "Height",
+            "spec1_value": "Mid-crew",
+            "spec2_label": "Fabric",
+            "spec2_value": "65% cotton, 30% poly, 5% spandex",
+            "spec3_label": "Sizes",
+            "spec3_value": "Men and women, S/M and L/XXL",
+            "spec4_label": "Made in",
+            "spec4_value": "USA",
+            "spec5_label": "",
+            "spec5_value": "",
+            "spec6_label": "",
+            "spec6_value": "",
+            "spec7_label": "",
+            "spec7_value": "",
+            "spec8_label": "",
+            "spec8_value": "",
+            "button_label": "View details"
+          }
+        },
+        "b2": {
+          "type": "spotlight",
+          "settings": {
+            "product": "united-one-caddie-socks",
+            "heading": "Caddie Socks",
+            "jump_label": "",
+            "kind": "Sock for walking every hole",
+            "image": "shopify://shop_images/united-one-caddie-socks-2.jpg",
+            "image_fit": "contain",
+            "video_url": "",
+            "story": "<p>Built for caddies and walkers, with a snug athletic fit, a mid-crew cut for golf shoes and dot texture from the toe through the forefoot.</p>",
+            "spec1_label": "Height",
+            "spec1_value": "Mid-crew",
+            "spec2_label": "Fit",
+            "spec2_value": "Athletic compression",
+            "spec3_label": "Sizes",
+            "spec3_value": "Men and women, S/M and L/XXL",
+            "spec4_label": "Made in",
+            "spec4_value": "USA",
+            "spec5_label": "",
+            "spec5_value": "",
+            "spec6_label": "",
+            "spec6_value": "",
+            "spec7_label": "",
+            "spec7_value": "",
+            "spec8_label": "",
+            "spec8_value": "",
+            "button_label": "View details"
+          }
+        },
+        "b3": {
+          "type": "spotlight",
+          "settings": {
+            "product": "united-one-seat-pad",
+            "heading": "Seat Pad",
+            "jump_label": "",
+            "kind": "Portable cushion for cart, car or desk",
+            "image": "shopify://shop_images/united-one-seat-pad-1.jpg",
+            "image_fit": "contain",
+            "video_url": "",
+            "story": "<p>A thin, light pad that cushions the hips and tailbone. At a third of a pound it fits in a golf bag pocket for the cart, the car or the office.</p>",
+            "spec1_label": "Size",
+            "spec1_value": "11 x 8 x 0.5 in",
+            "spec2_label": "Weight",
+            "spec2_value": "0.33 lb",
+            "spec3_label": "Power",
+            "spec3_value": "None needed",
+            "spec4_label": "Made in",
+            "spec4_value": "USA",
+            "spec5_label": "",
+            "spec5_value": "",
+            "spec6_label": "",
+            "spec6_value": "",
+            "spec7_label": "",
+            "spec7_value": "",
+            "spec8_label": "",
+            "spec8_value": "",
+            "button_label": "View details"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "settings": {
+        "heading": "The United One Lineup",
+        "subheading": "Socks for players and caddies, plus the seat pad for the cart. See them in the Northcrest pro shop.",
+        "header_bg": "",
+        "show_jumps": true,
+        "fallback_link": "",
+        "show_compare": false,
+        "compare_heading": "Compare Models"
+      }
+    },
+    "release_close": {
+      "type": "ncdr-new-release",
+      "settings": {
+        "title": "United One",
+        "hero_eyebrow": "",
+        "hero_subtitle": "Made in USA.",
+        "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
+        "hero_video": "",
+        "hide_hero": true,
+        "interest_options": "",
+        "intro_heading": "",
+        "intro_body": "",
+        "excl_text": "",
+        "cta_heading": "See United One in the Pro Shop",
+        "cta_sub": "<b>Our team can help you find the right sock, sleeve or apparel size.</b>",
+        "cta_sub_width": 640,
+        "cta_btn1_label": "Call the Pro Shop",
+        "cta_btn1_link": "tel:770-723-0002",
+        "cta_btn2_label": "Message the Pro Shop",
+        "cta_btn2_link": "shopify://pages/contact",
+        "cta_bg_image": "shopify://shop_images/united-one-caddie-socks-1.jpg",
+        "cta_style": "tint",
+        "collection_eyebrow": "",
+        "collection_heading": "",
+        "collection_sub": ""
+      }
+    },
+    "collection": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "united-one",
+        "products_to_show": 16,
+        "title": "Shop All United One",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 12,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "release",
+    "spotlights",
+    "collection",
+    "release_close"
+  ]
+}
