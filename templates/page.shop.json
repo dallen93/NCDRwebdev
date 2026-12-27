@@ -27,7 +27,7 @@
             "image": "shopify://shop_images/Majesty_Prestigio_13_Ladies_Iron_1.jpg",
             "brand_name": "Majesty",
             "credential": "",
-            "link": "shopify://pages/majesty-prestigio-14"
+            "link": "shopify://collections/majesty"
           }
         },
         "honma": {
@@ -36,7 +36,7 @@
             "image": "shopify://shop_images/Ladies_5-Star_Fairway_Wood_1.webp",
             "brand_name": "Honma",
             "credential": "",
-            "link": "shopify://pages/honma-beres-10"
+            "link": "shopify://collections/honma"
           }
         },
         "xxio": {
@@ -45,17 +45,81 @@
             "image": "shopify://shop_images/XXIO_14_CTA_Clubs_on_Grass.jpg",
             "brand_name": "XXIO",
             "credential": "",
-            "link": "shopify://pages/xxio-14"
+            "link": "shopify://collections/xxio"
+          }
+        },
+        "m_taylormade": {
+          "type": "brand_mini",
+          "settings": {
+            "collection": "taylormade"
+          }
+        },
+        "m_callaway": {
+          "type": "brand_mini",
+          "settings": {
+            "collection": "callaway"
+          }
+        },
+        "m_mizuno": {
+          "type": "brand_mini",
+          "settings": {
+            "collection": "mizuno"
+          }
+        },
+        "m_srixon": {
+          "type": "brand_mini",
+          "settings": {
+            "collection": "srixon"
+          }
+        },
+        "l_ogio": {
+          "type": "more_brand",
+          "settings": {
+            "collection": "ogio"
+          }
+        },
+        "l_cleveland": {
+          "type": "more_brand",
+          "settings": {
+            "collection": "cleveland"
+          }
+        },
+        "l_bushnell": {
+          "type": "more_brand",
+          "settings": {
+            "collection": "bushnell"
+          }
+        },
+        "l_bluetees": {
+          "type": "more_brand",
+          "settings": {
+            "collection": "blue-tees"
+          }
+        },
+        "l_mgi": {
+          "type": "more_brand",
+          "settings": {
+            "collection": "mgi"
           }
         }
       },
       "block_order": [
         "majesty",
         "honma",
-        "xxio"
+        "xxio",
+        "m_taylormade",
+        "m_callaway",
+        "m_mizuno",
+        "m_srixon",
+        "l_ogio",
+        "l_cleveland",
+        "l_bushnell",
+        "l_bluetees",
+        "l_mgi"
       ],
       "settings": {
-        "heading": "Shop by Brand"
+        "heading": "Shop by Brand",
+        "more_label": "Also carrying"
       }
     },
     "categories": {
