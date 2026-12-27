@@ -14,7 +14,7 @@
       "settings": {
         "heading": "Book a Simulator",
         "intro": "<p>Pick your bay, choose a time, and you are set. Book online in under a minute. Check in at the counter when you arrive, and pay after your session.</p>",
-        "terms": "<p><strong>The first hour is a flat rate</strong>, charged in full even if you leave early. After that, time is pro-rated to the quarter hour.</p><p>Questions or a group booking? Call us at <a href=\"tel:+17707230002\">(770) 723-0002</a>. Walk-ins welcome based on availability.</p>",
+        "terms": "<p><strong>The first hour is a flat rate</strong>, charged in full even if you leave early. After that, time is pro-rated to the quarter hour.</p><p>Groups larger than 4 in an open bay or 6 in a private room: book a second bay, or call us at <a href=\"tel:+17707230002\">(770) 723-0002</a>. Walk-ins welcome based on availability.</p>",
         "show_deal": true,
         "promo_title": "Limited-time offer: book 2 hours, pay for 1",
         "promo_text": "For a limited time, the second hour is on us in every bay. Book a 2-hour session online before the offer ends."
@@ -27,7 +27,7 @@
             "price": "$55",
             "price_note": "/ hour",
             "deal": "Limited time: 2 hours for $55",
-            "description": "<p>One of our three open Golfzon bays, for right-handed players. $13.75 per extra 15 minutes.</p>",
+            "description": "<p>One of our three open bays, for right-handed players. Up to 4 players per bay. $13.75 per extra 15 minutes.</p>",
             "button_label": "Book an open bay",
             "link": "https://book.squareup.com/appointments/2tcx8alyz79bhs/location/L0S4KS8ZFEVTK/services/A323X4BTRYUB7KZ6FYZBEB5J"
           }
@@ -39,7 +39,7 @@
             "price": "$70",
             "price_note": "/ hour",
             "deal": "Limited time: 2 hours for $70",
-            "description": "<p>Augusta or Pebble Beach, our two private rooms. $17.50 per extra 15 minutes.</p>",
+            "description": "<p>Augusta or Pebble Beach, our two private rooms. Up to 6 players per room. $17.50 per extra 15 minutes.</p>",
             "button_label": "Book a private room",
             "link": "https://book.squareup.com/appointments/2tcx8alyz79bhs/location/L0S4KS8ZFEVTK/services/N6U5PFLSX3L5C3234E4JV6IQ"
           }
@@ -51,7 +51,7 @@
             "price": "$55",
             "price_note": "/ hour",
             "deal": "Limited time: 2 hours for $55",
-            "description": "<p>Augusta is our only left-handed room, at the open bay rate. Book ahead to make sure it is free. $13.75 per extra 15 minutes.</p>",
+            "description": "<p>Augusta is our only left-handed room, at the open bay rate. Up to 6 players. Book ahead to make sure it is free. $13.75 per extra 15 minutes.</p>",
             "button_label": "Book left-handed",
             "link": "https://book.squareup.com/appointments/2tcx8alyz79bhs/location/L0S4KS8ZFEVTK/services/4VKXU5IIERHNMBEZEPC7RMYN"
           }
