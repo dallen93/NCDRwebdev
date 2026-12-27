@@ -98,8 +98,8 @@
         "cta_heading": "Ready to Play?",
         "cta_subtext": "Book online in under a minute, or call us at (770) 723-0002. Walk-ins welcome based on availability.",
         "cta_label": "Book a Simulator",
-        "cta_link": "https://app.squareup.com/appointments/book/2tcx8alyz79bhs/L0S4KS8ZFEVTK/start",
-        "intro_cta_link": "https://app.squareup.com/appointments/book/2tcx8alyz79bhs/L0S4KS8ZFEVTK/start",
+        "cta_link": "/pages/book",
+        "intro_cta_link": "/pages/book",
         "intro_cta_label": "Book a Simulator"
       }
     }

@@ -1,0 +1,30 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "booking": {
+      "type": "ncdr-booking-embed",
+      "settings": {
+        "heading": "Book a Simulator",
+        "intro": "<p>Open bay $55 an hour, private room $70 an hour. Book 2 hours and the second hour is free.</p><p>The first hour is a flat rate, charged in full even if you leave early. After that, time is pro-rated to the quarter hour. Pay at your visit.</p>",
+        "embed_mode": "script",
+        "booking_url": "https://app.squareup.com/appointments/book/2tcx8alyz79bhs/L0S4KS8ZFEVTK/start",
+        "script_src": "https://square.site/appointments/buyer/widget/2tcx8alyz79bhs/L0S4KS8ZFEVTK.js",
+        "frame_title": "Book a simulator bay with Square",
+        "frame_height": 1000,
+        "frame_height_mobile": 1200,
+        "fallback_label": "Trouble booking? Open booking in a new tab"
+      }
+    }
+  },
+  "order": [
+    "booking"
+  ]
+}
