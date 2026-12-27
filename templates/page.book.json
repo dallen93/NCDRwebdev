@@ -13,7 +13,7 @@
       "type": "ncdr-booking-services",
       "settings": {
         "heading": "Book a Simulator",
-        "intro": "<p>Pick your bay, choose a time, and you are set. Book online in under a minute. You pay at your visit.</p>",
+        "intro": "<p>Pick your bay, choose a time, and you are set. Book online in under a minute. Check in at the counter when you arrive, and pay after your session.</p>",
         "terms": "<p><strong>The first hour is a flat rate</strong>, charged in full even if you leave early. After that, time is pro-rated to the quarter hour.</p><p>Questions or a group booking? Call us at <a href=\"tel:+17707230002\">(770) 723-0002</a>. Walk-ins welcome based on availability.</p>",
         "show_deal": true,
         "promo_title": "Limited-time offer: book 2 hours, pay for 1",
