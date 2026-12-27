@@ -101,6 +101,12 @@
           "settings": {
             "collection": "mgi"
           }
+        },
+        "l_unitedone": {
+          "type": "more_brand",
+          "settings": {
+            "collection": "united-one"
+          }
         }
       },
       "block_order": [
@@ -115,7 +121,8 @@
         "l_cleveland",
         "l_bushnell",
         "l_bluetees",
-        "l_mgi"
+        "l_mgi",
+        "l_unitedone"
       ],
       "settings": {
         "heading": "Shop by Brand",
