@@ -10,18 +10,58 @@
 {
   "sections": {
     "booking": {
-      "type": "ncdr-booking-embed",
+      "type": "ncdr-booking-services",
       "settings": {
         "heading": "Book a Simulator",
-        "intro": "<p>Open bay $55 an hour, private room $70 an hour. Book 2 hours and the second hour is free.</p><p>The first hour is a flat rate, charged in full even if you leave early. After that, time is pro-rated to the quarter hour. Pay at your visit.</p>",
-        "embed_mode": "script",
-        "booking_url": "https://app.squareup.com/appointments/book/2tcx8alyz79bhs/L0S4KS8ZFEVTK/start",
-        "script_src": "https://square.site/appointments/buyer/widget/2tcx8alyz79bhs/L0S4KS8ZFEVTK.js",
-        "frame_title": "Book a simulator bay with Square",
-        "frame_height": 1000,
-        "frame_height_mobile": 1200,
-        "fallback_label": "Trouble booking? Open booking in a new tab"
-      }
+        "intro": "<p>Pick your bay, choose a time, and you are set. Book online in under a minute. You pay at your visit.</p>",
+        "terms": "<p><strong>The first hour is a flat rate</strong>, charged in full even if you leave early. After that, time is pro-rated to the quarter hour.</p><p>Questions or a group booking? Call us at <a href=\"tel:+17707230002\">(770) 723-0002</a>. Walk-ins welcome based on availability.</p>",
+        "show_deal": true,
+        "promo_title": "Limited-time offer: book 2 hours, pay for 1",
+        "promo_text": "For a limited time, the second hour is on us in every bay. Book a 2-hour session online before the offer ends."
+      },
+      "blocks": {
+        "open": {
+          "type": "service",
+          "settings": {
+            "name": "Open Bay",
+            "price": "$55",
+            "price_note": "/ hour",
+            "deal": "Limited time: 2 hours for $55",
+            "description": "<p>One of our three open Golfzon bays, for right-handed players. $13.75 per extra 15 minutes.</p>",
+            "button_label": "Book an open bay",
+            "link": "https://app.squareup.com/appointments/book/2tcx8alyz79bhs/L0S4KS8ZFEVTK/start"
+          }
+        },
+        "private": {
+          "type": "service",
+          "settings": {
+            "name": "Private Room",
+            "price": "$70",
+            "price_note": "/ hour",
+            "deal": "Limited time: 2 hours for $70",
+            "description": "<p>Augusta or Pebble Beach, our two private rooms. $17.50 per extra 15 minutes.</p>",
+            "button_label": "Book a private room",
+            "link": "https://app.squareup.com/appointments/book/2tcx8alyz79bhs/L0S4KS8ZFEVTK/start"
+          }
+        },
+        "lefty": {
+          "type": "service",
+          "settings": {
+            "name": "Left-Handed",
+            "price": "$55",
+            "price_note": "/ hour",
+            "deal": "Limited time: 2 hours for $55",
+            "description": "<p>Augusta is our only left-handed room, at the open bay rate. Book ahead to make sure it is free. $13.75 per extra 15 minutes.</p>",
+            "button_label": "Book left-handed",
+            "link": "https://app.squareup.com/appointments/book/2tcx8alyz79bhs/L0S4KS8ZFEVTK/start"
+          }
+        }
+      },
+      "block_order": [
+        "open",
+        "private",
+        "lefty"
+      ]
     }
   },
   "order": [

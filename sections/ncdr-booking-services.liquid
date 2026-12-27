@@ -1,0 +1,121 @@
+{%- comment -%}
+  Simulator booking page: one card per Square service. Each button opens that
+  service's Square booking page in the same tab. Edit cards in the theme editor.
+{%- endcomment -%}
+<style>
+  .ncdr-bsv { padding: 56px 24px 72px; background: var(--ncdr-off-white); }
+  .ncdr-bsv__inner { max-width: 1080px; margin: 0 auto; }
+  .ncdr-bsv__heading {
+    font-family: var(--ncdr-font-heading); font-size: 32px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.02em; line-height: 1.1;
+    color: var(--ncdr-text-dark); margin: 0 0 12px; text-align: center;
+  }
+  .ncdr-bsv__intro { color: var(--ncdr-text-mid); font-size: 15px; line-height: 1.6; max-width: 640px; margin: 0 auto 36px; text-align: center; }
+  .ncdr-bsv__intro p { margin: 0; }
+  .ncdr-bsv__promo { max-width: 760px; margin: 0 auto 32px; padding: 16px 22px; background: #fff; border: 1px solid var(--ncdr-gold); border-left: 4px solid var(--ncdr-gold); border-radius: 6px; text-align: center; }
+  .ncdr-bsv__promo-title { font-family: var(--ncdr-font-heading); font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ncdr-text-dark); margin: 0 0 4px; }
+  .ncdr-bsv__promo-text { font-size: 14px; line-height: 1.5; color: var(--ncdr-text-mid); margin: 0; }
+  .ncdr-bsv__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .ncdr-bsv__card {
+    background: #fff; border: 1px solid var(--ncdr-light-gray); border-radius: 8px;
+    padding: 28px 24px; display: flex; flex-direction: column;
+  }
+  .ncdr-bsv__name {
+    font-family: var(--ncdr-font-heading); font-size: 20px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.02em; color: var(--ncdr-text-dark); margin: 0 0 10px;
+  }
+  .ncdr-bsv__price { font-family: var(--ncdr-font-heading); font-size: 36px; font-weight: 700; color: var(--ncdr-green-deep); line-height: 1; margin: 0 0 4px; }
+  .ncdr-bsv__price small { font-size: 14px; font-weight: 500; color: var(--ncdr-text-mid); letter-spacing: 0; }
+  .ncdr-bsv__deal { font-size: 14px; font-weight: 600; color: var(--ncdr-gold); margin: 0 0 14px; }
+  .ncdr-bsv__desc { font-size: 14px; line-height: 1.6; color: var(--ncdr-text-mid); margin: 0 0 22px; flex: 1; }
+  .ncdr-bsv__desc p { margin: 0; }
+  .ncdr-bsv__btn {
+    display: block; text-align: center; background: var(--ncdr-green-deep); color: #fff;
+    font-family: var(--ncdr-font-heading); font-size: 14px; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none;
+    padding: 14px 18px; border-radius: 4px; transition: background 0.2s;
+  }
+  .ncdr-bsv__btn:hover, .ncdr-bsv__btn:focus-visible { background: var(--ncdr-green); color: #fff; }
+  .ncdr-bsv__btn:focus-visible { outline: 2px solid var(--ncdr-gold); outline-offset: 2px; }
+  .ncdr-bsv__terms {
+    margin: 32px auto 0; max-width: 760px; font-size: 14px; line-height: 1.7;
+    color: var(--ncdr-text-mid); text-align: center;
+  }
+  .ncdr-bsv__terms p { margin: 0 0 6px; }
+  .ncdr-bsv__terms a { color: var(--ncdr-green-deep); font-weight: 600; }
+  @media (max-width: 899px) {
+    .ncdr-bsv__grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
+  }
+  @media (max-width: 749px) {
+    .ncdr-bsv { padding: 36px 16px 48px; }
+    .ncdr-bsv__heading { font-size: 24px; }
+  }
+</style>
+
+<section class="ncdr-bsv">
+  <div class="ncdr-bsv__inner">
+    {%- if section.settings.heading != blank -%}
+      <h1 class="ncdr-bsv__heading">{{ section.settings.heading | escape }}</h1>
+    {%- endif -%}
+    {%- if section.settings.intro != blank -%}
+      <div class="ncdr-bsv__intro">{{ section.settings.intro }}</div>
+    {%- endif -%}
+
+    {%- if section.settings.show_deal and section.settings.promo_title != blank -%}
+      <div class="ncdr-bsv__promo">
+        <p class="ncdr-bsv__promo-title">{{ section.settings.promo_title | escape }}</p>
+        {%- if section.settings.promo_text != blank -%}<p class="ncdr-bsv__promo-text">{{ section.settings.promo_text | escape }}</p>{%- endif -%}
+      </div>
+    {%- endif -%}
+    <div class="ncdr-bsv__grid">
+      {%- for block in section.blocks -%}
+        <div class="ncdr-bsv__card" {{ block.shopify_attributes }}>
+          {%- if block.settings.name != blank -%}<h2 class="ncdr-bsv__name">{{ block.settings.name | escape }}</h2>{%- endif -%}
+          {%- if block.settings.price != blank -%}
+            <p class="ncdr-bsv__price">{{ block.settings.price | escape }} <small>{{ block.settings.price_note | escape }}</small></p>
+          {%- endif -%}
+          {%- if section.settings.show_deal and block.settings.deal != blank -%}<p class="ncdr-bsv__deal">{{ block.settings.deal | escape }}</p>{%- endif -%}
+          {%- if block.settings.description != blank -%}<div class="ncdr-bsv__desc">{{ block.settings.description }}</div>{%- endif -%}
+          {%- if block.settings.link != blank and block.settings.button_label != blank -%}
+            <a class="ncdr-bsv__btn" href="{{ block.settings.link }}">{{ block.settings.button_label | escape }}</a>
+          {%- endif -%}
+        </div>
+      {%- endfor -%}
+    </div>
+
+    {%- if section.settings.terms != blank -%}
+      <div class="ncdr-bsv__terms">{{ section.settings.terms }}</div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "NCDR booking services",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Book a Simulator" },
+    { "type": "richtext", "id": "intro", "label": "Intro" },
+    { "type": "richtext", "id": "terms", "label": "Booking terms (below the cards)" },
+    { "type": "header", "content": "Limited-time deal" },
+    { "type": "checkbox", "id": "show_deal", "label": "Show the buy-one-get-one deal", "default": true, "info": "Untick when the deal ends. This hides the deal box and every card deal line. Also update the 2-hour services in Square." },
+    { "type": "text", "id": "promo_title", "label": "Deal headline" },
+    { "type": "text", "id": "promo_text", "label": "Deal details" }
+  ],
+  "blocks": [
+    {
+      "type": "service",
+      "name": "Service card",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Service name" },
+        { "type": "text", "id": "price", "label": "Price", "info": "Example: $55" },
+        { "type": "text", "id": "price_note", "label": "Price note", "default": "/ hour" },
+        { "type": "text", "id": "deal", "label": "Deal line" },
+        { "type": "richtext", "id": "description", "label": "Description" },
+        { "type": "text", "id": "button_label", "label": "Button text", "default": "Book now" },
+        { "type": "url", "id": "link", "label": "Square booking link for this service", "info": "Copy from your Square booking page after selecting the service. If you recreate the service in Square, paste the new link here." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "NCDR booking services" }]
+}
+{% endschema %}
