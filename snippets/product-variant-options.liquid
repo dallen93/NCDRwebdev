@@ -37,6 +37,9 @@
     if value.available
       assign option_disabled = false
     endif
+    if value.variant.metafields.custom.preorder.value == true
+      assign option_disabled = false
+    endif
   -%}
 
   {%- capture input_id -%}

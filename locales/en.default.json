@@ -543,5 +543,20 @@
     },
     "color_label": "{{ color }}",
     "sold_out_label": "{{ color }}, sold out"
+  },
+  "ncdr_preorder": {
+    "badge": "Pre-order",
+    "eta": "Expected to arrive {{ eta }}.",
+    "lead": "This set is not in the shop yet. Choose how you would like to reserve yours.",
+    "deposit_button": "Secure your set: {{ amount }} refundable deposit",
+    "deposit_note": "Credited toward the full price at pickup. Fully refundable until your set arrives.",
+    "request_summary": "Request a reservation (no payment)",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Anything we should know? (flex, fitting, questions)",
+    "submit": "Send reservation request",
+    "success": "Thanks. Your reservation request is in, and the pro shop will contact you shortly.",
+    "call": "Or call the pro shop: (770) 723-0002"
   }
 }

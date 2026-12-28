@@ -1,0 +1,75 @@
+{%- comment -%}
+  Pre-order panel. Shows for a variant whose metafield custom.preorder is true and that is
+  not available. Hides the sold-out button and offers: a deposit checkout (deposit variant id in
+  custom.preorder_deposit_variant, label in custom.preorder_deposit_amount), a reservation
+  request form, and a call link. ETA comes from custom.preorder_eta.
+  Usage: render 'ncdr-preorder', product: product, variant: variant, section_id: section.id
+{%- endcomment -%}
+<div id="Preorder-{{ section_id }}" class="ncdr-po-wrap">
+  {%- if variant and variant.metafields.custom.preorder.value == true and variant.available == false -%}
+    {%- assign dep_id = variant.metafields.custom.preorder_deposit_variant.value -%}
+    {%- assign dep_amount = variant.metafields.custom.preorder_deposit_amount.value | default: '$1,000' -%}
+    {%- assign eta = variant.metafields.custom.preorder_eta.value -%}
+    <style>
+      #ProductSubmitButton-{{ section_id }},
+      #product-form-{{ section_id }} .shopify-payment-button,
+      #MainProduct-{{ section_id }} .product-form__buttons,
+      #Quantity-Form-{{ section_id }} { display: none !important; }
+      .ncdr-po { border: 1px solid rgba(var(--color-foreground), 0.15); border-radius: 8px; padding: 20px; margin: 4px 0 16px; display: grid; gap: 12px; }
+      .ncdr-po__badge { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #b8933f; }
+      .ncdr-po__eta { margin: 0; font-weight: 600; }
+      .ncdr-po__lead, .ncdr-po__note { margin: 0; font-size: 14px; line-height: 1.5; color: rgba(var(--color-foreground), 0.75); }
+      .ncdr-po__note { margin-top: 8px; font-size: 13px; }
+      .ncdr-po__request summary { list-style: none; cursor: pointer; }
+      .ncdr-po__request summary::-webkit-details-marker { display: none; }
+      .ncdr-po__form { display: grid; gap: 6px; margin-top: 12px; }
+      .ncdr-po__label { font-size: 13px; margin-top: 6px; }
+      .ncdr-po__input { width: 100%; padding: 10px 12px; font: inherit; border: 1px solid rgba(var(--color-foreground), 0.3); border-radius: 4px; background: transparent; color: inherit; }
+      .ncdr-po__form .button { margin-top: 10px; }
+      .ncdr-po__success { margin: 0; font-weight: 600; }
+      .ncdr-po__call { margin: 0; text-align: center; font-size: 14px; }
+      .ncdr-po__call a { color: inherit; font-weight: 600; }
+    </style>
+    <div class="ncdr-po">
+      <p class="ncdr-po__badge">{{ 'ncdr_preorder.badge' | t }}</p>
+      {%- if eta != blank -%}<p class="ncdr-po__eta">{{ 'ncdr_preorder.eta' | t: eta: eta }}</p>{%- endif -%}
+      <p class="ncdr-po__lead">{{ 'ncdr_preorder.lead' | t }}</p>
+
+      {%- if dep_id != blank -%}
+        <form action="{{ routes.cart_add_url }}" method="post" class="ncdr-po__deposit">
+          <input type="hidden" name="id" value="{{ dep_id | escape }}">
+          <input type="hidden" name="quantity" value="1">
+          <input type="hidden" name="properties[For]" value="{{ product.title | escape }} - {{ variant.title | escape }}">
+          <input type="hidden" name="return_to" value="/checkout">
+          <button type="submit" class="button button--full-width button--primary">
+            {{ 'ncdr_preorder.deposit_button' | t: amount: dep_amount }}
+          </button>
+          <p class="ncdr-po__note">{{ 'ncdr_preorder.deposit_note' | t }}</p>
+        </form>
+      {%- endif -%}
+
+      <details class="ncdr-po__request">
+        <summary class="button button--full-width button--secondary">{{ 'ncdr_preorder.request_summary' | t }}</summary>
+        {%- form 'contact', id: 'ncdr-po-form', class: 'ncdr-po__form' -%}
+          {%- if form.posted_successfully? -%}
+            <p class="ncdr-po__success" role="status">{{ 'ncdr_preorder.success' | t }}</p>
+          {%- else -%}
+            {{ form.errors | default_errors }}
+            <input type="hidden" name="contact[Reservation]" value="{{ product.title | escape }} - {{ variant.title | escape }}">
+            <label class="ncdr-po__label" for="ncdr-po-name">{{ 'ncdr_preorder.name' | t }}</label>
+            <input class="ncdr-po__input" id="ncdr-po-name" type="text" name="contact[name]" autocomplete="name" required>
+            <label class="ncdr-po__label" for="ncdr-po-email">{{ 'ncdr_preorder.email' | t }}</label>
+            <input class="ncdr-po__input" id="ncdr-po-email" type="email" name="contact[email]" autocomplete="email" required>
+            <label class="ncdr-po__label" for="ncdr-po-phone">{{ 'ncdr_preorder.phone' | t }}</label>
+            <input class="ncdr-po__input" id="ncdr-po-phone" type="tel" name="contact[phone]" autocomplete="tel">
+            <label class="ncdr-po__label" for="ncdr-po-msg">{{ 'ncdr_preorder.message' | t }}</label>
+            <textarea class="ncdr-po__input" id="ncdr-po-msg" name="contact[body]" rows="3"></textarea>
+            <button type="submit" class="button button--full-width">{{ 'ncdr_preorder.submit' | t }}</button>
+          {%- endif -%}
+        {%- endform -%}
+      </details>
+
+      <p class="ncdr-po__call"><a href="tel:+17707230002">{{ 'ncdr_preorder.call' | t }}</a></p>
+    </div>
+  {%- endif -%}
+</div>

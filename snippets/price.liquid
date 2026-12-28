@@ -118,7 +118,7 @@
       </span>
 
       <span class="badge price__badge-sold-out color-{{ settings.sold_out_badge_color_scheme }}">
-        {{ 'products.product.sold_out' | t }}
+        {%- if target.metafields.custom.preorder.value == true -%}{{ 'ncdr_preorder.badge' | t }}{%- else -%}{{ 'products.product.sold_out' | t }}{%- endif -%}
       </span>
     {%- endif -%}
   </div>

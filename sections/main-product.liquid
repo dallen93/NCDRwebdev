@@ -505,6 +505,7 @@
                   section_id: section.id,
                   show_pickup_availability: true
                 -%}
+                {%- render 'ncdr-preorder', product: product, variant: product.selected_or_first_available_variant, section_id: section.id -%}
               {%- when 'rating' -%}
                 {%- if product.metafields.reviews.rating.value != blank -%}
                   <div class="rating-wrapper">
