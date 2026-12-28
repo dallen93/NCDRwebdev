@@ -1,0 +1,137 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "release": {
+      "type": "ncdr-new-release",
+      "blocks": {
+        "pc1": {
+          "type": "photo_card",
+          "settings": {
+            "image": "shopify://shop_images/majesty-55th-feature-2.png",
+            "title": "A Baroque Relief in Gold",
+            "description": "Every head carries an ornate Baroque-inspired relief in a golden pearl finish, so no two sets look exactly alike."
+          }
+        },
+        "pc2": {
+          "type": "photo_card",
+          "settings": {
+            "image": "shopify://shop_images/majesty-55th-feature-3.png",
+            "title": "3D-Printed Performance",
+            "description": "A fully 3D-printed titanium driver head and a 3D-printed L-cup iron face, tuned for high launch, ball speed and forgiveness."
+          }
+        },
+        "pc3": {
+          "type": "photo_card",
+          "settings": {
+            "image": "shopify://shop_images/majesty-55th-feature-4.png",
+            "title": "Made to Be Collected",
+            "description": "Each set comes in a Majesty collector's case with a serial-numbered certificate and matching leather headcovers."
+          }
+        }
+      },
+      "block_order": [
+        "pc1",
+        "pc2",
+        "pc3"
+      ],
+      "settings": {
+        "title": "55th Anniversary Edition",
+        "hero_eyebrow": "",
+        "hero_subtitle": "Crafted in Japan. 55 years in the making.",
+        "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
+        "hero_video": "https://www.youtube.com/watch?v=b0_eQnaUtOk",
+        "hide_hero": false,
+        "interest_options": "Men's Set\nLadies' Set (Pre-Order)\nGeneral Inquiry",
+        "hero_image": "shopify://shop_images/20260812113606288-6c4447b3-73c9-49d9-af5a-2846339a3c06.png",
+        "intro_heading": "A Limited Edition for 55 Years of Majesty",
+        "intro_body": "Majesty marks its 55th anniversary with a limited-production full set for men and ladies. Every head is finished in gold with a Baroque-inspired relief, and each set ships in a Majesty collector's case with a serial-numbered certificate. Northcrest has 2 men's sets in the pro shop and is taking pre-orders for the ladies' set, expected in February 2027.",
+        "excl_text": "Production of the 55th Anniversary set is limited worldwide. <strong>Northcrest has only 2 men's sets</strong>, so call or stop by to see one in person while they last.",
+        "cta_heading": "See the 55th Anniversary Set In Person",
+        "cta_sub": "<b>Stop by the pro shop to see the men's set, or reserve a ladies' set before it arrives in February.</b>",
+        "cta_sub_width": 520,
+        "cta_btn1_label": "Call the Pro Shop",
+        "cta_btn1_link": "tel:770-723-0002",
+        "cta_btn2_label": "Message the Pro Shop",
+        "cta_btn2_link": "shopify://pages/contact",
+        "cta_bg_image": "shopify://shop_images/Majesty_CTA_Bags.png",
+        "cta_style": "tint",
+        "collection_eyebrow": "",
+        "collection_heading": "Gold-Finished Craft. 55 Years in the Making.",
+        "collection_sub": "Select a set below to learn more"
+      }
+    },
+    "rich_text_55": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_xq4TV4": {
+          "type": "heading",
+          "settings": {
+            "heading": "THE 55TH ANNIVERSARY COLLECTION",
+            "heading_size": "h1"
+          }
+        },
+        "text_JyTVyW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A BAROQUE RELIEF IN GOLD.<br/>LIMITED WORLDWIDE.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xq4TV4",
+        "text_JyTVyW"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 12
+      }
+    },
+    "featured_collection_55": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "majesty-55th-anniversary",
+        "products_to_show": 14,
+        "title": "",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": true,
+        "show_view_all": false,
+        "view_all_style": "link",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 12,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "release",
+    "rich_text_55",
+    "featured_collection_55"
+  ]
+}
