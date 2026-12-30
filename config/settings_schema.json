@@ -1692,5 +1692,80 @@
         "info": "[BILLING PARTNER] fills in from the setting above."
       }
     ]
+  },
+  {
+    "name": "United One link",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "A quiet link to United One's own store, shown under the description on United One products and as a card on the United One page."
+      },
+      {
+        "type": "checkbox",
+        "id": "uo_enabled",
+        "label": "Show the United One link",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "uo_vendor",
+        "label": "Vendor name to match",
+        "default": "United One"
+      },
+      {
+        "type": "url",
+        "id": "uo_url",
+        "label": "United One store link"
+      },
+      {
+        "type": "text",
+        "id": "uo_site_label",
+        "label": "Site name shown",
+        "default": "uohealthcare.com"
+      },
+      {
+        "type": "text",
+        "id": "uo_line",
+        "label": "Product page line",
+        "default": "Looking for more from United One? See the full lineup at"
+      },
+      {
+        "type": "text",
+        "id": "uo_heading",
+        "label": "Card heading",
+        "default": "Explore the full United One lineup"
+      },
+      {
+        "type": "textarea",
+        "id": "uo_text",
+        "label": "Card text",
+        "default": "We carry United One's most popular pieces in the shop. For the complete collection, visit United One's own store."
+      },
+      {
+        "type": "text",
+        "id": "uo_button",
+        "label": "Card button label",
+        "default": "Shop at uohealthcare.com"
+      },
+      {
+        "type": "text",
+        "id": "uo_code",
+        "label": "Discount code",
+        "info": "Leave blank to hide the code line."
+      },
+      {
+        "type": "text",
+        "id": "uo_code_text",
+        "label": "Code line",
+        "default": "Use code [CODE] at checkout to save.",
+        "info": "[CODE] fills in from the setting above."
+      },
+      {
+        "type": "text",
+        "id": "uo_newtab_note",
+        "label": "New tab note",
+        "default": "Opens United One's website in a new tab."
+      }
+    ]
   }
 ]

@@ -18,10 +18,10 @@
         "hero_sub2": "Available at Northcrest Golf · Atlanta, GA",
         "hero_video": "",
         "hide_hero": false,
-        "interest_options": "Golf Socks\nCaddie Socks\nSleeves & Bands\nApparel\nSeat Pad\nGeneral Inquiry",
+        "interest_options": "Golf Socks\nSleeves & Bands\nApparel\nSeat Pad\nGeneral Inquiry",
         "hero_image": "shopify://shop_images/united-one-caddie-socks-1.jpg",
         "intro_heading": "Four Decades of<br><span style=\"white-space:nowrap\">Made-in-USA</span> Performance Wear",
-        "intro_body": "United One Group has made performance wear in the USA for more than forty years. Northcrest is a recognized United One dealer, carrying their golf and caddie socks, arm, knee and calf sleeves, performance apparel, grip tape and seat pad. Stop by the pro shop to check fit and sizing in person.",
+        "intro_body": "United One Group has made performance wear in the USA for more than forty years. Northcrest is a recognized United One dealer, carrying their golf socks, arm, knee and calf sleeves, performance tank top, grip wrap, therapy balls, wellness band and seat pad. Stop by the pro shop to check fit and sizing in person.",
         "excl_text": "",
         "cta_heading": "",
         "cta_sub": "<b>Stop by the pro shop or message us to check sizes and availability.</b>",
@@ -72,20 +72,20 @@
         "b2": {
           "type": "spotlight",
           "settings": {
-            "product": "united-one-caddie-socks",
-            "heading": "Caddie Socks",
+            "product": "united-one-knee-sleeves",
+            "heading": "Knee Sleeves",
             "jump_label": "",
-            "kind": "Sock for walking every hole",
-            "image": "shopify://shop_images/united-one-caddie-socks-2.jpg",
+            "kind": "Slip-on sleeve for golf and walking",
+            "image": "shopify://shop_images/united-one-knee-sleeves-1.jpg",
             "image_fit": "contain",
             "video_url": "",
-            "story": "<p>Built for caddies and walkers, with a snug athletic fit, a mid-crew cut for golf shoes and dot texture from the toe through the forefoot.</p>",
-            "spec1_label": "Height",
-            "spec1_value": "Mid-crew",
-            "spec2_label": "Fit",
-            "spec2_value": "Athletic compression",
+            "story": "<p>A snug, slip-on knee sleeve in a breathable, flexible fabric that moves with you through the swing and the walk. Sold as a single sleeve or a pair.</p>",
+            "spec1_label": "Fit",
+            "spec1_value": "Snug slip-on",
+            "spec2_label": "Options",
+            "spec2_value": "Single or pair",
             "spec3_label": "Sizes",
-            "spec3_value": "Men and women, S/M and L/XXL",
+            "spec3_value": "S/M to 3XL",
             "spec4_label": "Made in",
             "spec4_value": "USA",
             "spec5_label": "",
@@ -137,7 +137,7 @@
       ],
       "settings": {
         "heading": "The United One Lineup",
-        "subheading": "Socks for players and caddies, plus the seat pad for the cart. See them in the Northcrest pro shop.",
+        "subheading": "Golf socks, knee sleeves and the seat pad for the cart. See them in the Northcrest pro shop.",
         "header_bg": "",
         "show_jumps": true,
         "fallback_link": "",
@@ -200,12 +200,22 @@
         "padding_top": 12,
         "padding_bottom": 36
       }
+    },
+    "uo_more": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% render 'ncdr-uo-more', style: 'card' %}",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
     "release",
     "spotlights",
     "collection",
+    "uo_more",
     "release_close"
   ]
 }

@@ -216,6 +216,7 @@
                   <div class="product__description rte quick-add-hidden" {{ block.shopify_attributes }}>
                     {{ product.description }}
                   </div>
+                  {%- if product.vendor == settings.uo_vendor -%}{%- render 'ncdr-uo-more', style: 'line' -%}{%- endif -%}
                 {%- endif -%}
               {%- when 'sku' -%}
                 <p

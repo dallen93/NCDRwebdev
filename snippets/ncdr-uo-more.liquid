@@ -1,0 +1,37 @@
+{%- comment -%}
+  Quiet link to United One's own store. style: 'line' (product page) or 'card' (United One page).
+  Copy and link live in Theme settings > United One link.
+{%- endcomment -%}
+{%- if settings.uo_enabled and settings.uo_url != blank -%}
+  {%- assign uo_code_line = '' -%}
+  {%- if settings.uo_code != blank -%}
+    {%- capture code_html -%}<strong>{{ settings.uo_code | escape }}</strong>{%- endcapture -%}
+    {%- assign uo_code_line = settings.uo_code_text | escape | replace: '[CODE]', code_html -%}
+  {%- endif -%}
+  {%- if style == 'card' -%}
+    <div class="ncdr-uo-card page-width">
+      <div class="ncdr-uo-card__inner">
+        <h2 class="ncdr-uo-card__heading h3">{{ settings.uo_heading | escape }}</h2>
+        <p class="ncdr-uo-card__text">{{ settings.uo_text | escape }}</p>
+        {%- if uo_code_line != '' -%}<p class="ncdr-uo-card__code">{{ uo_code_line }}</p>{%- endif -%}
+        <a class="button button--secondary" href="{{ settings.uo_url }}" target="_blank" rel="noopener">{{ settings.uo_button | escape }} <span aria-hidden="true">&#8599;</span><span class="visually-hidden"> ({{ settings.uo_newtab_note | escape }})</span></a>
+        <p class="ncdr-uo-card__note">{{ settings.uo_newtab_note | escape }}</p>
+      </div>
+    </div>
+  {%- else -%}
+    <p class="ncdr-uo-line">
+      {{ settings.uo_line | escape }}
+      <a href="{{ settings.uo_url }}" target="_blank" rel="noopener">{{ settings.uo_site_label | escape }}&nbsp;<span aria-hidden="true">&#8599;</span><span class="visually-hidden"> ({{ settings.uo_newtab_note | escape }})</span></a>.
+      {%- if uo_code_line != '' %} {{ uo_code_line }}{%- endif -%}
+    </p>
+  {%- endif -%}
+  <style>
+    .ncdr-uo-line { font-size: 1.4rem; color: rgba(var(--color-foreground), 0.75); margin: 1.2rem 0 0; padding-top: 1.2rem; border-top: 1px solid rgba(var(--color-foreground), 0.1); }
+    .ncdr-uo-line a { color: rgb(var(--color-foreground)); text-underline-offset: 0.3rem; }
+    .ncdr-uo-card { padding-top: 4rem; padding-bottom: 4rem; }
+    .ncdr-uo-card__inner { max-width: 64rem; margin: 0 auto; text-align: center; padding: 3.2rem 2.4rem; border: 1px solid rgba(var(--color-foreground), 0.12); }
+    .ncdr-uo-card__heading { margin: 0 0 1rem; }
+    .ncdr-uo-card__text, .ncdr-uo-card__code { margin: 0 0 1.6rem; }
+    .ncdr-uo-card__note { margin: 1rem 0 0; font-size: 1.2rem; color: rgba(var(--color-foreground), 0.6); }
+  </style>
+{%- endif -%}
