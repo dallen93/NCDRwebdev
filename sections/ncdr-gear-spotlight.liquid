@@ -12,7 +12,9 @@
   .gear-spot__intro .gear-spot__header { max-width: 1040px; padding: 72px 24px 64px; }
   .gear-spot__intro .gear-spot__heading { color: #fff; }
   .gear-spot__intro .gear-spot__sub { color: rgba(255,255,255,0.85); max-width: 720px; margin: 0 auto; }
-  .gear-spot__jumps { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 32px; }
+  .gear-spot__jumps { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin: 32px auto 0; max-width: calc(var(--jump-cols, 4) * 230px + (var(--jump-cols, 4) - 1) * 12px); }
+  .gear-spot__jumps .gear-spot__jump { flex: 0 0 calc((100% - (var(--jump-cols, 4) - 1) * 12px) / var(--jump-cols, 4)); justify-content: center; text-align: center; padding: 0 16px; box-sizing: border-box; }
+  @media screen and (max-width: 749px) { .gear-spot__jumps { --jump-cols: 2 !important; } }
   .gear-spot__jump { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid var(--ncdr-gold); border-radius: 3px; color: #fff; font-family: var(--ncdr-font-heading); font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background 0.2s, color 0.2s; }
   .gear-spot__jump:hover { background: var(--ncdr-gold); color: var(--ncdr-green-deep); }
   .gear-spot__jump:focus-visible { outline: 3px solid var(--ncdr-gold); outline-offset: 3px; }
@@ -71,7 +73,8 @@
         {%- if section.settings.heading != blank -%}<h2 class="gear-spot__heading">{{ section.settings.heading }}</h2>{%- endif -%}
         {%- if section.settings.subheading != blank -%}<p class="gear-spot__sub">{{ section.settings.subheading }}</p>{%- endif -%}
         {%- if section.settings.show_jumps and section.blocks.size > 1 -%}
-          <nav class="gear-spot__jumps" aria-label="Jump to a product">
+          {%- assign jn = section.blocks.size -%}{%- assign jrows = jn | plus: 3 | divided_by: 4 -%}{%- assign jcols = jn | plus: jrows | minus: 1 | divided_by: jrows -%}
+          <nav class="gear-spot__jumps" style="--jump-cols: {{ jcols }};" aria-label="Jump to a product">
             {%- for block in section.blocks -%}
               {%- assign jl = block.settings.jump_label | default: block.settings.heading | default: block.settings.product.title -%}
               <a class="gear-spot__jump" href="#spot-{{ block.id }}">{{ jl }}</a>
