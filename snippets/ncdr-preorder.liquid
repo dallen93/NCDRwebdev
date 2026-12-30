@@ -48,7 +48,7 @@
         </form>
       {%- endif -%}
 
-      <details class="ncdr-po__request"{% if dep_id == blank %} open{% endif %}>
+      <details class="ncdr-po__request">
         <summary class="button button--full-width button--secondary">{{ 'ncdr_preorder.request_summary' | t }}</summary>
         {%- form 'contact', id: 'ncdr-po-form', class: 'ncdr-po__form' -%}
           {%- if form.posted_successfully? -%}
