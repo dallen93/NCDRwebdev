@@ -33,7 +33,7 @@
     <div class="ncdr-po">
       <p class="ncdr-po__badge">{{ 'ncdr_preorder.badge' | t }}</p>
       {%- if eta != blank -%}<p class="ncdr-po__eta">{{ 'ncdr_preorder.eta' | t: eta: eta }}</p>{%- endif -%}
-      <p class="ncdr-po__lead">{{ 'ncdr_preorder.lead' | t }}</p>
+      <p class="ncdr-po__lead">{%- if dep_id != blank -%}{{ 'ncdr_preorder.lead' | t }}{%- else -%}{{ 'ncdr_preorder.lead_request' | t }}{%- endif -%}</p>
 
       {%- if dep_id != blank -%}
         <form action="{{ routes.cart_add_url }}" method="post" class="ncdr-po__deposit">
@@ -48,7 +48,7 @@
         </form>
       {%- endif -%}
 
-      <details class="ncdr-po__request">
+      <details class="ncdr-po__request"{% if dep_id == blank %} open{% endif %}>
         <summary class="button button--full-width button--secondary">{{ 'ncdr_preorder.request_summary' | t }}</summary>
         {%- form 'contact', id: 'ncdr-po-form', class: 'ncdr-po__form' -%}
           {%- if form.posted_successfully? -%}

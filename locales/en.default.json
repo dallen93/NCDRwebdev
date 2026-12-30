@@ -557,6 +557,7 @@
     "message": "Anything we should know? (flex, fitting, questions)",
     "submit": "Send reservation request",
     "success": "Thanks. Your reservation request is in, and the pro shop will contact you shortly.",
-    "call": "Or call the pro shop: (770) 723-0002"
+    "call": "Or call the pro shop: (770) 723-0002",
+    "lead_request": "This set is not in the shop yet. Send a reservation request, with no payment needed, and the pro shop will contact you to confirm."
   }
 }
