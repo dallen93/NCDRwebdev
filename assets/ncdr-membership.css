@@ -34,7 +34,7 @@
 /* ── Layout ── */
 .mem-section { padding: 88px 24px; background: var(--mem-white); }
 .mem-section--tint { background: var(--mem-off-white); }
-.mem-section--green { background: var(--mem-green); color: var(--mem-white); }
+.mem-section--green { background: var(--mem-green-deep); color: var(--mem-white); }
 .mem-wrap { max-width: 1080px; margin: 0 auto; }
 .mem-wrap--narrow { max-width: 760px; }
 .mem-center { text-align: center; }

@@ -20,7 +20,7 @@ html.mem-signup-open { overflow: hidden; }
 .mem-signup__top {
   position: sticky; top: 0; z-index: 2;
   display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;
-  padding: 20px 24px 16px 32px; background: var(--mem-green); color: var(--mem-white);
+  padding: 20px 24px 16px 32px; background: var(--mem-green-deep); color: var(--mem-white);
 }
 .mem-signup__title { margin: 0; font-family: var(--mem-font-head); font-size: 22px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
 .mem-signup__progress { margin: 2px 0 0; font-size: 16px; color: var(--mem-gold-on-green); font-weight: 600; letter-spacing: .04em; }
