@@ -69,6 +69,13 @@
             "label": "Complete Sets",
             "collection_handle": "complete-sets"
           }
+        },
+        "f7": {
+          "type": "filter",
+          "settings": {
+            "label": "Iron Sets",
+            "collection_handle": "iron-sets"
+          }
         }
       },
       "block_order": [
@@ -76,6 +83,7 @@
         "f2",
         "filter_paqknr",
         "f3",
+        "f7",
         "f6",
         "f4",
         "f5"
