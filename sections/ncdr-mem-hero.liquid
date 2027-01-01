@@ -47,6 +47,13 @@
         <p class="mem-hero__price">{{ price_line }}</p>
       {%- endif -%}
       {% render "ncdr-mem-prelaunch" %}
+      {%- if section.blocks.size > 0 -%}
+        <nav class="mem-hero__jumps" style="--jump-cols: {{ section.blocks.size }};" aria-label="Choose a plan">
+          {%- for block in section.blocks -%}
+            <a class="mem-hero__jump" href="{{ block.settings.link | default: '#mem-plan' | escape }}" {{ block.shopify_attributes }}>{{ block.settings.label | escape }}</a>
+          {%- endfor -%}
+        </nav>
+      {%- else -%}
       <div class="mem-btns">
         <a
           href="#mem-plan"
@@ -58,6 +65,7 @@
           <a href="{{ section.settings.secondary_anchor | default: '#mem-pricing' | escape }}" class="mem-btn mem-btn--ghost">{{ section.settings.secondary_label | escape }}</a>
         {%- endif -%}
       </div>
+      {%- endif -%}
     {%- else -%}
       <div class="mem-hero__notify">
         {%- render 'ncdr-mem-notify',
@@ -87,11 +95,17 @@
   .mem-hero__sub { font-size: 22px; margin-bottom: 30px; }
   .mem-hero__price { font-family: var(--mem-font-head); font-size: 22px; letter-spacing: .05em; text-transform: uppercase; color: var(--mem-white); margin: 0 0 26px; }
   .mem-hero__notify { max-width: 520px; margin: 0 auto; }
+  .mem-hero__jumps { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin: 0 auto; max-width: calc(var(--jump-cols, 3) * 240px + (var(--jump-cols, 3) - 1) * 12px); }
+  .mem-hero__jump { flex: 0 0 calc((100% - (var(--jump-cols, 3) - 1) * 12px) / var(--jump-cols, 3)); box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; text-align: center; min-height: 48px; padding: 0 16px; border: 1px solid var(--mem-gold); border-radius: 3px; color: var(--mem-white); font-family: var(--mem-font-head); font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; transition: background .2s, color .2s; }
+  .mem-hero__jump:hover { background: var(--mem-gold); color: var(--mem-green-deep); }
+  .mem-hero__jump:focus-visible { outline: 3px solid var(--mem-gold); outline-offset: 3px; }
   .mem-hero__editor-note { display: inline-block; background: #fff4cc; color: #3d2f00; font-size: 15px; padding: 6px 12px; border-radius: 2px; margin: 0 0 24px; }
   @media (max-width: 749px) {
     .mem-hero { min-height: 0; padding-top: 72px; padding-bottom: 72px; }
     .mem-hero__sub { font-size: 19px; }
     .mem-hero__price { font-size: 19px; }
+    .mem-hero__jumps { flex-direction: column; max-width: 360px; }
+    .mem-hero__jump { flex: 0 0 auto; width: 100%; }
   }
 {% endstyle %}
 
@@ -119,6 +133,17 @@
     { "type": "image_picker", "id": "image", "label": "Background image (optional)" },
     { "type": "range", "id": "image_overlay", "label": "Green overlay on image", "min": 40, "max": 95, "step": 5, "unit": "%", "default": 75 }
   ],
+  "blocks": [
+    {
+      "type": "plan_jump",
+      "name": "Plan button",
+      "settings": [
+        { "type": "text", "id": "label", "label": "Label", "default": "Basket Pass" },
+        { "type": "text", "id": "link", "label": "Jumps to", "default": "#mem-plan", "info": "#mem-plan is the Basket Pass card. #mem-single and #mem-couple are the membership cards." }
+      ]
+    }
+  ],
+  "max_blocks": 4,
   "presets": [{ "name": "Membership: Hero" }]
 }
 {% endschema %}

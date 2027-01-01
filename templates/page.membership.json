@@ -15,8 +15,8 @@
         "eyebrow": "",
         "heading": "Practice more.",
         "heading_accent": "Pay less for every basket.",
-        "subtext": "For [MONTHLY PRICE] a month, pass holders pay less on every range basket and get 10% off food, gear and simulators.",
-        "price_line": "[PLAN NAME] · [MONTHLY PRICE] a month",
+        "subtext": "Pay less on every range basket with the Basket Pass, or get a free basket every day with a membership.",
+        "price_line": "Plans from [MONTHLY PRICE] a month",
         "join_label": "Join now",
         "secondary_label": "See what you save",
         "secondary_anchor": "#mem-pricing",
@@ -24,7 +24,35 @@
         "notify_button": "Notify me",
         "notify_success": "Almost there! Check your email and confirm to join the list.",
         "image_overlay": 75
-      }
+      },
+      "blocks": {
+        "jump-pass": {
+          "type": "plan_jump",
+          "settings": {
+            "label": "Basket Pass",
+            "link": "#mem-plan"
+          }
+        },
+        "jump-single": {
+          "type": "plan_jump",
+          "settings": {
+            "label": "Single Membership",
+            "link": "#mem-single"
+          }
+        },
+        "jump-couple": {
+          "type": "plan_jump",
+          "settings": {
+            "label": "Couple Membership",
+            "link": "#mem-couple"
+          }
+        }
+      },
+      "block_order": [
+        "jump-pass",
+        "jump-single",
+        "jump-couple"
+      ]
     },
     "plan": {
       "type": "ncdr-mem-plan",

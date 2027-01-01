@@ -16,7 +16,7 @@
     <div class="mem-memberships__grid">
       {%- for block in section.blocks -%}
         {%- assign price_fmt = block.settings.price | times: 100 | money_without_trailing_zeros -%}
-        <article class="mem-memberships__card" aria-label="{{ block.settings.name | escape }}" {{ block.shopify_attributes }}>
+        <article class="mem-memberships__card" id="mem-{{ block.id }}" aria-label="{{ block.settings.name | escape }}" {{ block.shopify_attributes }}>
           <div class="mem-memberships__head">
             <h3 class="mem-h3 mem-memberships__name">{{ block.settings.name | escape }}</h3>
             {%- if block.settings.tagline != blank -%}
@@ -64,6 +64,7 @@
 {% style %}
   .mem-memberships { border-top: 1px solid var(--mem-line); border-bottom: 1px solid var(--mem-line); }
   .mem-memberships__header { margin-bottom: 44px; }
+  .mem-memberships__card { scroll-margin-top: 120px; }
   .mem-memberships__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 980px; margin: 0 auto; }
   .mem-memberships__card {
     display: flex; flex-direction: column; background: var(--mem-white);
