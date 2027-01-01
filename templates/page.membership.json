@@ -170,7 +170,7 @@
           "settings": {
             "icon": "join",
             "title": "Join online",
-            "body": "Sign up and finish through our secure checkout."
+            "body": "Sign up and finish through the secure checkout."
           }
         },
         "step-wallet": {
@@ -225,7 +225,7 @@
           "type": "question",
           "settings": {
             "question": "How does billing work?",
-            "answer": "<p>Your card is charged $25 plus tax through Submatic, our subscription partner, the day you join and on the same date each month until you cancel.</p>",
+            "answer": "<p>Your card is charged $25 plus tax through Submatic, Northcrest's subscription partner, the day you join and on the same date each month until you cancel.</p>",
             "placeholder": false
           }
         },
@@ -241,7 +241,7 @@
           "type": "question",
           "settings": {
             "question": "How does the digital pass work?",
-            "answer": "<p>Right after you sign up, we email you a digital pass with your own QR code. Add it to Apple Wallet or Google Wallet and scan it at the counter. Your pass is for you only and can't be shared.</p>",
+            "answer": "<p>Right after you sign up, you will receive an email with your digital pass and your own QR code. Add it to Apple Wallet or Google Wallet and scan it at the counter. Your pass is for you only and can't be shared.</p>",
             "placeholder": false
           }
         },
@@ -285,7 +285,7 @@
         "join_label": "Join now",
         "soon_heading": "Basket Pass starts January 1",
         "soon_heading_accent": "Be the first to know.",
-        "soon_subtext": "Leave your email and we'll let you know\nwhen it's time to join.",
+        "soon_subtext": "Leave your email and you will receive a note\nwhen it's time to join.",
         "notify_placeholder": "Your email address",
         "notify_button": "Notify me",
         "notify_success": "Almost there! Check your email and confirm to join the list."
@@ -302,9 +302,9 @@
         "hint_payment": "Choose a payment option to continue.",
         "how_heading": "How it works at Northcrest",
         "point_1_title": "Add your digital pass to your phone",
-        "point_1_body": "Right after you sign up, we email it to you for Apple Wallet or Google Wallet.",
+        "point_1_body": "Right after you sign up, you will receive it by email for Apple Wallet or Google Wallet.",
         "point_2_title": "Scan it at the counter",
-        "point_2_body": "Our staff check that your pass is active before ringing you up.",
+        "point_2_body": "Northcrest staff check that your pass is active before ringing you up.",
         "point_3_title": "Pay the pass price on every basket",
         "point_3_body": "Any size, as many as you like. Baskets are discounted, not free or unlimited.",
         "understand_label": "I understand. I'll scan my digital pass at the counter to get pass prices.",
@@ -314,7 +314,7 @@
         "agree_label": "I agree to the Basket Pass terms.",
         "hint_review": "Check the box above to agree to the terms.",
         "checkout_label": "Continue to secure checkout",
-        "missing_url_message": "Online sign-up for this option isn't available yet. Please ask us at the counter."
+        "missing_url_message": "Online sign-up for this option isn't available yet. Please ask at the counter."
       }
     },
     "memberships": {
@@ -354,7 +354,7 @@
       "settings": {
         "heading": "Want a basket every day?",
         "subtext": "Memberships include a free basket every day plus every Basket Pass benefit.",
-        "counter_message": "Ask us at the counter to join.",
+        "counter_message": "Ask at the counter to join.",
         "note": "*Items already on sale are excluded. Daily baskets are for the member only and do not roll over. After your first 3 months, cancel anytime through the subscription portal. If you cancel, you can rejoin after 3 months."
       }
     }
