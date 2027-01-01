@@ -355,7 +355,11 @@
         "subtext": "Premium range balls, access to grass tees, and turf mat bays. Every basket includes it all.",
         "coupon_label": "Save up to 20% with a Coupon Book →",
         "coupon_link": "shopify://collections/all",
-        "switch_date": "2027-01-01"
+        "switch_date": "2027-01-01",
+        "member_text": "Pay less for every basket with a Basket Pass, or get a free basket every day with a membership.",
+        "member_note": "Basket Pass from $25 a month. Memberships from $225 a month.",
+        "member_label": "See passes and memberships",
+        "member_link": "shopify://pages/membership"
       }
     },
     "anchor_sims": {
