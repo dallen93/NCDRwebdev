@@ -1,0 +1,126 @@
+{%- comment -%}
+  Membership page: Single and Couple membership cards.
+  Each card is a "Membership" block. Benefits are one per line.
+{%- endcomment -%}
+{% render 'ncdr-mem-assets' %}
+
+<section class="mem mem-section mem-memberships" id="mem-memberships" aria-labelledby="mem-memberships-heading-{{ section.id }}">
+  <div class="mem-wrap">
+    <header class="mem-center mem-memberships__header">
+      <h2 class="mem-h2" id="mem-memberships-heading-{{ section.id }}">{{ section.settings.heading | escape }}</h2>
+      {%- if section.settings.subtext != blank -%}
+        <p class="mem-sub">{{ section.settings.subtext | escape | newline_to_br }}</p>
+      {%- endif -%}
+    </header>
+
+    <div class="mem-memberships__grid">
+      {%- for block in section.blocks -%}
+        {%- assign price_fmt = block.settings.price | times: 100 | money_without_trailing_zeros -%}
+        <article class="mem-memberships__card" aria-label="{{ block.settings.name | escape }}" {{ block.shopify_attributes }}>
+          <div class="mem-memberships__head">
+            <h3 class="mem-h3 mem-memberships__name">{{ block.settings.name | escape }}</h3>
+            {%- if block.settings.tagline != blank -%}
+              <p class="mem-memberships__tagline mem-accent">{{ block.settings.tagline | escape }}</p>
+            {%- endif -%}
+          </div>
+
+          <div class="mem-memberships__price-wrap">
+            <p class="mem-memberships__price-row">
+              <span class="mem-price mem-memberships__price">{{ price_fmt }}</span>
+              <span class="mem-memberships__per">{{ block.settings.price_suffix | escape }}</span>
+            </p>
+            {%- if block.settings.commitment != blank -%}
+              <p class="mem-memberships__commit">{{ block.settings.commitment | escape }}</p>
+            {%- endif -%}
+          </div>
+
+          {%- assign lines = block.settings.benefits | newline_to_br | split: '<br />' -%}
+          <ul class="mem-memberships__benefits">
+            {%- for line in lines -%}
+              {%- assign item = line | strip -%}
+              {%- if item != blank -%}
+                <li><span class="mem-plan__check" aria-hidden="true"></span><span>{{ item | escape }}</span></li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+
+          <div class="mem-memberships__cta">
+            {%- if block.settings.join_url != blank -%}
+              <a href="{{ block.settings.join_url }}" class="mem-btn mem-btn--green mem-btn--block">{{ block.settings.join_label | escape }}</a>
+            {%- else -%}
+              <p class="mem-memberships__counter">{{ section.settings.counter_message | escape }}</p>
+            {%- endif -%}
+          </div>
+        </article>
+      {%- endfor -%}
+    </div>
+
+    {%- if section.settings.note != blank -%}
+      <p class="mem-memberships__note">{{ section.settings.note | escape }}</p>
+    {%- endif -%}
+  </div>
+</section>
+
+{% style %}
+  .mem-memberships { border-top: 1px solid var(--mem-line); border-bottom: 1px solid var(--mem-line); }
+  .mem-memberships__header { margin-bottom: 44px; }
+  .mem-memberships__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 980px; margin: 0 auto; }
+  .mem-memberships__card {
+    display: flex; flex-direction: column; background: var(--mem-white);
+    border: 2px solid var(--mem-green); border-radius: 4px; overflow: hidden;
+    box-shadow: 0 10px 40px rgba(26, 45, 16, .08);
+  }
+  .mem-memberships__head { background: var(--mem-green); padding: 24px 32px; text-align: center; }
+  .mem .mem-memberships__head .mem-memberships__name { color: var(--mem-white); margin: 0; font-size: 28px; }
+  .mem-memberships__tagline { margin: 6px 0 0; font-size: 19px; color: var(--mem-gold-on-green); }
+  .mem-memberships__price-wrap { text-align: center; padding: 30px 32px 6px; }
+  .mem-memberships__price-row { margin: 0; display: flex; align-items: baseline; justify-content: center; gap: 8px; flex-wrap: wrap; }
+  .mem-memberships__price { font-size: 60px; }
+  .mem-memberships__per { font-size: 19px; color: var(--mem-text-mid); }
+  .mem-memberships__commit { margin: 10px 0 0; font-size: 17px; color: var(--mem-text-mid); }
+  .mem-memberships__benefits { list-style: none; margin: 0; padding: 24px 32px 8px; display: grid; gap: 14px; flex: 1 1 auto; }
+  .mem-memberships__benefits li { display: flex; gap: 12px; align-items: flex-start; font-size: 18px; line-height: 1.5; }
+  .mem-memberships__cta { padding: 24px 32px 32px; }
+  .mem-memberships__counter { text-align: center; font-size: 18px; font-weight: 600; color: var(--mem-green); margin: 0; }
+  .mem-memberships__note { max-width: 980px; margin: 18px auto 0; text-align: center; font-size: 17px; color: var(--mem-text-mid); }
+  @media (max-width: 749px) {
+    .mem-memberships__grid { grid-template-columns: 1fr; gap: 24px; }
+    .mem-memberships__head { padding: 20px; }
+    .mem-memberships__price-wrap { padding: 26px 20px 4px; }
+    .mem-memberships__price { font-size: 54px; }
+    .mem-memberships__benefits { padding: 22px 20px 4px; }
+    .mem-memberships__cta { padding: 22px 20px 26px; }
+  }
+{% endstyle %}
+
+{% schema %}
+{
+  "name": "Membership: Memberships",
+  "tag": "div",
+  "class": "ncdr-mem-memberships-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Want a basket every day?" },
+    { "type": "textarea", "id": "subtext", "label": "Subtext" },
+    { "type": "text", "id": "counter_message", "label": "Message when a card has no sign-up link", "default": "Ask us at the counter to join." },
+    { "type": "text", "id": "note", "label": "Note under the cards" }
+  ],
+  "blocks": [
+    {
+      "type": "membership",
+      "name": "Membership",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Name", "default": "Single Membership" },
+        { "type": "text", "id": "tagline", "label": "Tagline" },
+        { "type": "number", "id": "price", "label": "Monthly price", "default": 225 },
+        { "type": "text", "id": "price_suffix", "label": "Text after the price", "default": "/ month" },
+        { "type": "text", "id": "commitment", "label": "Commitment line" },
+        { "type": "textarea", "id": "benefits", "label": "Benefits", "info": "One benefit per line." },
+        { "type": "text", "id": "join_label", "label": "Join button label", "default": "Join now" },
+        { "type": "url", "id": "join_url", "label": "Sign-up link", "info": "Leave blank to show the counter message instead." }
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [{ "name": "Membership: Memberships" }]
+}
+{% endschema %}

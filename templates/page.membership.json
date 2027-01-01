@@ -127,7 +127,7 @@
       "settings": {
         "eyebrow": "",
         "heading": "See what you save",
-        "subtext": "Prices and basket sizes starting January 1, 2027.",
+        "subtext": "Walk-in and Basket Pass prices for each basket size.",
         "col_basket": "Basket",
         "col_walkin": "Walk-in",
         "col_member": "Basket Pass",
@@ -197,7 +197,7 @@
           "type": "question",
           "settings": {
             "question": "How does billing work?",
-            "answer": "<p>Your card is charged $25 plus tax each month through Submatic, our subscription partner. If you sign up before January 1, 2027, nothing is charged until that day, and your pass and discounts start then. If you change your mind before January 1, cancel through the subscription portal and you won't be charged. If you join after January 1, billing starts the day you join.</p>",
+            "answer": "<p>Your card is charged $25 plus tax through Submatic, our subscription partner, the day you join and on the same date each month until you cancel.</p>",
             "placeholder": false
           }
         },
@@ -213,7 +213,7 @@
           "type": "question",
           "settings": {
             "question": "How does the digital pass work?",
-            "answer": "<p>When your pass starts, we email you a digital pass with your own QR code. Add it to Apple Wallet or Google Wallet and scan it at the counter. Your pass is for you only and can't be shared.</p>",
+            "answer": "<p>Right after you sign up, we email you a digital pass with your own QR code. Add it to Apple Wallet or Google Wallet and scan it at the counter. Your pass is for you only and can't be shared.</p>",
             "placeholder": false
           }
         },
@@ -274,7 +274,7 @@
         "hint_payment": "Choose a payment option to continue.",
         "how_heading": "How it works at Northcrest",
         "point_1_title": "Add your digital pass to your phone",
-        "point_1_body": "When your pass starts, we email it to you for Apple Wallet or Google Wallet.",
+        "point_1_body": "Right after you sign up, we email it to you for Apple Wallet or Google Wallet.",
         "point_2_title": "Scan it at the counter",
         "point_2_body": "Our staff check that your pass is active before ringing you up.",
         "point_3_title": "Pay the pass price on every basket",
@@ -288,6 +288,47 @@
         "checkout_label": "Continue to secure checkout",
         "missing_url_message": "Online sign-up for this option isn't available yet. Please ask us at the counter."
       }
+    },
+    "memberships": {
+      "type": "ncdr-mem-memberships",
+      "blocks": {
+        "single": {
+          "type": "membership",
+          "settings": {
+            "name": "Single Membership",
+            "tagline": "A free basket every day.",
+            "price": 225,
+            "price_suffix": "/ month",
+            "commitment": "Plus tax, billed monthly. 3-month commitment.",
+            "benefits": "One free basket every day, any size\nEverything in the Basket Pass: pass-holder prices on extra baskets and coupon books\n10% off food and drinks, pro shop merchandise (clubs included) and simulators*\nA free basket in your birthday month\nDigital pass for Apple Wallet or Google Wallet",
+            "join_label": "Join Single Membership",
+            "join_url": "https://submatic.io/store/11982/subscribe/26754/confirm?frequency=1&fulfillment=0&cycles=1"
+          }
+        },
+        "couple": {
+          "type": "membership",
+          "settings": {
+            "name": "Couple Membership",
+            "tagline": "A free basket every day for each of you.",
+            "price": 325,
+            "price_suffix": "/ month for both",
+            "commitment": "Plus tax, billed monthly. 3-month commitment.",
+            "benefits": "One free basket every day for each member, any size\nEach member gets their own digital pass and QR code\nEverything in the Basket Pass for both of you\n10% off food and drinks, pro shop merchandise (clubs included) and simulators*\nA free basket in each member's birthday month\nNo need to share an address",
+            "join_label": "Join Couple Membership",
+            "join_url": "https://submatic.io/store/11982/subscribe/26756/confirm?frequency=1&fulfillment=0&cycles=1"
+          }
+        }
+      },
+      "block_order": [
+        "single",
+        "couple"
+      ],
+      "settings": {
+        "heading": "Want a basket every day?",
+        "subtext": "Memberships include a free basket every day plus every Basket Pass benefit.",
+        "counter_message": "Ask us at the counter to join.",
+        "note": "*Items already on sale are excluded. Daily baskets are for the member only and do not roll over. After your first 3 months, cancel anytime through the subscription portal. If you cancel, you can rejoin after 3 months."
+      }
     }
   },
   "order": [
@@ -295,6 +336,7 @@
     "plan",
     "pricing",
     "how",
+    "memberships",
     "faq",
     "cta",
     "signup"
