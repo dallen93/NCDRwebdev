@@ -35,11 +35,25 @@
             "collection_handle": "fairway-woods"
           }
         },
+        "filter_paqknr": {
+          "type": "filter",
+          "settings": {
+            "label": "Hybrids",
+            "collection_handle": "hybrids"
+          }
+        },
         "f3": {
           "type": "filter",
           "settings": {
             "label": "Irons",
             "collection_handle": "irons"
+          }
+        },
+        "f6": {
+          "type": "filter",
+          "settings": {
+            "label": "Wedges",
+            "collection_handle": "wedges"
           }
         },
         "f4": {
@@ -55,22 +69,16 @@
             "label": "Complete Sets",
             "collection_handle": "complete-sets"
           }
-        },
-        "f6": {
-          "type": "filter",
-          "settings": {
-            "label": "Wedges",
-            "collection_handle": "wedges"
-          }
         }
       },
       "block_order": [
         "f1",
         "f2",
+        "filter_paqknr",
         "f3",
+        "f6",
         "f4",
-        "f5",
-        "f6"
+        "f5"
       ],
       "settings": {}
     },
