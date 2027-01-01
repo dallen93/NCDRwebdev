@@ -175,12 +175,16 @@
     if (!instances.has(dialog)) instances.set(dialog, new SignUp(dialog));
     return instances.get(dialog);
   }
-  function findDialog() { return document.querySelector('[data-mem-signup]'); }
+  function findDialog(trigger) {
+    var id = trigger && trigger.getAttribute('data-mem-open');
+    if (id) { var named = document.getElementById(id); if (named) return named; }
+    return document.querySelector('[data-mem-signup]:not([data-mem-secondary])');
+  }
 
   document.addEventListener('click', function (event) {
     var trigger = event.target.closest('[data-mem-open]');
     if (!trigger) return;
-    var dialog = findDialog();
+    var dialog = findDialog(trigger);
     if (!dialog) return; // No pop-up on the page (e.g. Coming soon): let the link work normally.
     event.preventDefault();
     instanceFor(dialog).open(trigger);

@@ -3,6 +3,8 @@
   Each card is a "Membership" block. Benefits are one per line.
 {%- endcomment -%}
 {% render 'ncdr-mem-assets' %}
+{{ 'ncdr-mem-signup.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'ncdr-mem-signup.js' | asset_url }}" defer></script>
 
 <section class="mem mem-section mem-memberships" id="mem-memberships" aria-labelledby="mem-memberships-heading-{{ section.id }}">
   <div class="mem-wrap">
@@ -46,7 +48,7 @@
 
           <div class="mem-memberships__cta">
             {%- if block.settings.join_url != blank -%}
-              <a href="{{ block.settings.join_url }}" class="mem-btn mem-btn--green mem-btn--block">{{ block.settings.join_label | escape }}</a>
+              <a href="{{ block.settings.join_url }}" class="mem-btn mem-btn--green mem-btn--block" data-mem-open="mem-plan-signup-{{ block.id }}" aria-haspopup="dialog">{{ block.settings.join_label | escape }}</a>
             {%- else -%}
               <p class="mem-memberships__counter">{{ section.settings.counter_message | escape }}</p>
             {%- endif -%}
@@ -59,6 +61,118 @@
       <p class="mem-memberships__note">{{ section.settings.note | escape }}</p>
     {%- endif -%}
   </div>
+
+  {%- comment -%} One sign-up pop-up per membership, same steps and script as the Basket Pass pop-up. {%- endcomment -%}
+  {%- for block in section.blocks -%}
+    {%- if block.settings.join_url != blank -%}
+      {%- liquid
+        assign d_uid = 'mem-plan-signup-' | append: block.id
+        assign d_name = block.settings.name | escape
+        assign d_price = block.settings.price | times: 100 | money_without_trailing_zeros
+        assign d_suffix = block.settings.price_suffix | remove: '/' | strip
+      -%}
+      <dialog class="mem mem-signup" id="{{ d_uid }}" data-mem-signup data-mem-secondary aria-labelledby="{{ d_uid }}-title">
+        <form class="mem-signup__form" method="dialog" novalidate>
+          <header class="mem-signup__top">
+            <div>
+              <p class="mem-signup__title" id="{{ d_uid }}-title">{{ section.settings.dialog_title | escape | replace: '[PLAN NAME]', d_name }}</p>
+              <p class="mem-signup__progress" data-mem-progress aria-live="polite"></p>
+            </div>
+            <button type="button" class="mem-signup__close" data-mem-close aria-label="Close sign-up">
+              <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 22 22"><path d="M4 4l14 14M18 4L4 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            </button>
+          </header>
+
+          <input
+            type="radio"
+            name="{{ d_uid }}-option"
+            value="monthly"
+            checked
+            hidden
+            data-label="{{ section.settings.payment_label | escape }}"
+            data-price="{{ d_price }} {{ d_suffix | escape }}"
+            data-renewal="{{ block.settings.commitment | escape }}"
+            data-url="{{ block.settings.join_url }}"
+          >
+
+          <section class="mem-signup__step" data-mem-step="how" aria-labelledby="{{ d_uid }}-h-how" hidden>
+            <h2 class="mem-signup__heading" id="{{ d_uid }}-h-how" tabindex="-1">{{ section.settings.how_heading | escape }}</h2>
+            <ol class="mem-signup__points">
+              {%- assign n = 0 -%}
+              {%- for i in (1..3) -%}
+                {%- liquid
+                  if i == 3 and block.settings.point_3_title != blank
+                    assign p_title = block.settings.point_3_title
+                    assign p_body = block.settings.point_3_body
+                  else
+                    assign t_key = 'point_' | append: i | append: '_title'
+                    assign b_key = 'point_' | append: i | append: '_body'
+                    assign p_title = section.settings[t_key]
+                    assign p_body = section.settings[b_key]
+                  endif
+                -%}
+                {%- if p_title != blank -%}
+                  {%- assign n = n | plus: 1 -%}
+                  <li>
+                    <span class="mem-signup__point-num" aria-hidden="true">{{ n }}</span>
+                    <span>
+                      <strong>{{ p_title | escape }}</strong>
+                      {%- if p_body != blank -%}<br>{{ p_body | escape }}{%- endif -%}
+                    </span>
+                  </li>
+                {%- endif -%}
+              {%- endfor -%}
+            </ol>
+            <label class="mem-signup__check">
+              <input type="checkbox" data-mem-required>
+              <span>{{ section.settings.understand_label | escape }}</span>
+            </label>
+          </section>
+
+          <section class="mem-signup__step" data-mem-step="review" aria-labelledby="{{ d_uid }}-h-review" hidden>
+            <h2 class="mem-signup__heading" id="{{ d_uid }}-h-review" tabindex="-1">{{ section.settings.review_heading | escape }}</h2>
+            <dl class="mem-signup__summary">
+              <div><dt>Plan</dt><dd>{{ d_name }}</dd></div>
+              <div><dt>Payment option</dt><dd data-mem-summary="label"></dd></div>
+              <div><dt>Price</dt><dd><span data-mem-summary="price"></span><span class="mem-signup__summary-sub" data-mem-summary="renewal"></span></dd></div>
+            </dl>
+            <div class="mem-signup__terms" tabindex="0" role="region" aria-labelledby="{{ d_uid }}-terms-h">
+              <h3 class="mem-signup__terms-heading" id="{{ d_uid }}-terms-h">{{ section.settings.terms_heading | escape | replace: '[PLAN NAME]', d_name }}</h3>
+              {{ block.settings.terms }}
+            </div>
+            <label class="mem-signup__check">
+              <input type="checkbox" data-mem-required>
+              <span>{{ section.settings.agree_label | escape | replace: '[PLAN NAME]', d_name }}</span>
+            </label>
+            <p class="mem-signup__missing" data-mem-missing hidden>{{ section.settings.counter_message | escape }}</p>
+          </section>
+
+          <footer class="mem-signup__nav">
+            <p class="mem-signup__hint" id="{{ d_uid }}-hint" data-mem-hint></p>
+            <div class="mem-signup__buttons">
+              <button type="button" class="mem-signup__back" data-mem-back><span aria-hidden="true">←</span> Back</button>
+              <button type="button" class="mem-btn mem-btn--green" data-mem-next aria-describedby="{{ d_uid }}-hint">Continue</button>
+              <a class="mem-btn mem-btn--gold" data-mem-checkout aria-describedby="{{ d_uid }}-hint" hidden>{{ section.settings.checkout_label | escape }}</a>
+            </div>
+            {%- if settings.mem_billing_line != blank -%}
+              <p class="mem-signup__partner" data-mem-partner hidden>
+                <svg aria-hidden="true" focusable="false" width="14" height="16" viewBox="0 0 14 16"><path d="M3 7V5a4 4 0 118 0v2h1a1 1 0 011 1v7a1 1 0 01-1 1H2a1 1 0 01-1-1V8a1 1 0 011-1h1zm2 0h4V5a2 2 0 10-4 0v2z" fill="currentColor"/></svg>
+                {{ settings.mem_billing_line | escape | replace: '[BILLING PARTNER]', settings.mem_billing_partner }}
+              </p>
+            {%- endif -%}
+          </footer>
+
+          <script type="application/json" data-mem-text>
+            {
+              "progress": "Step [N] of [TOTAL]",
+              "hintHow": {{ section.settings.hint_how | json }},
+              "hintReview": {{ section.settings.hint_review | json }}
+            }
+          </script>
+        </form>
+      </dialog>
+    {%- endif -%}
+  {%- endfor -%}
 </section>
 
 {% style %}
@@ -100,28 +214,208 @@
   "tag": "div",
   "class": "ncdr-mem-memberships-section",
   "settings": [
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Want a basket every day?" },
-    { "type": "textarea", "id": "subtext", "label": "Subtext" },
-    { "type": "text", "id": "counter_message", "label": "Message when a card has no sign-up link", "default": "Ask us at the counter to join." },
-    { "type": "text", "id": "note", "label": "Note under the cards" }
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Want a basket every day?"
+    },
+    {
+      "type": "textarea",
+      "id": "subtext",
+      "label": "Subtext"
+    },
+    {
+      "type": "text",
+      "id": "counter_message",
+      "label": "Message when a card has no sign-up link",
+      "default": "Ask us at the counter to join."
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Note under the cards"
+    },
+    {
+      "type": "header",
+      "content": "Sign-up pop-up"
+    },
+    {
+      "type": "text",
+      "id": "dialog_title",
+      "label": "Pop-up title",
+      "default": "Join [PLAN NAME]"
+    },
+    {
+      "type": "text",
+      "id": "payment_label",
+      "label": "Payment option name",
+      "default": "Monthly"
+    },
+    {
+      "type": "text",
+      "id": "how_heading",
+      "label": "How it works heading",
+      "default": "How it works at Northcrest"
+    },
+    {
+      "type": "text",
+      "id": "point_1_title",
+      "label": "Point 1 title",
+      "default": "Add your digital pass to your phone"
+    },
+    {
+      "type": "text",
+      "id": "point_1_body",
+      "label": "Point 1 text",
+      "default": "Right after you sign up, you will receive it by email for Apple Wallet or Google Wallet."
+    },
+    {
+      "type": "text",
+      "id": "point_2_title",
+      "label": "Point 2 title",
+      "default": "Scan it at the counter"
+    },
+    {
+      "type": "text",
+      "id": "point_2_body",
+      "label": "Point 2 text",
+      "default": "Northcrest staff check that your membership is active before ringing you up."
+    },
+    {
+      "type": "text",
+      "id": "point_3_title",
+      "label": "Point 3 title",
+      "default": "Pick up your free basket"
+    },
+    {
+      "type": "text",
+      "id": "point_3_body",
+      "label": "Point 3 text",
+      "default": "One free basket every day, any size. Extra baskets are at pass-holder prices."
+    },
+    {
+      "type": "text",
+      "id": "understand_label",
+      "label": "Checkbox on How it works",
+      "default": "I understand. I will scan my digital pass at the counter for my daily basket and member prices."
+    },
+    {
+      "type": "text",
+      "id": "hint_how",
+      "label": "Hint on How it works",
+      "default": "Check the box above to continue."
+    },
+    {
+      "type": "text",
+      "id": "review_heading",
+      "label": "Review heading",
+      "default": "Review and agree"
+    },
+    {
+      "type": "text",
+      "id": "terms_heading",
+      "label": "Terms heading",
+      "default": "[PLAN NAME] terms"
+    },
+    {
+      "type": "text",
+      "id": "agree_label",
+      "label": "Agree checkbox",
+      "default": "I agree to the [PLAN NAME] terms."
+    },
+    {
+      "type": "text",
+      "id": "hint_review",
+      "label": "Hint on Review",
+      "default": "Check the box above to agree to the terms."
+    },
+    {
+      "type": "text",
+      "id": "checkout_label",
+      "label": "Checkout button",
+      "default": "Continue to secure checkout"
+    }
   ],
   "blocks": [
     {
       "type": "membership",
       "name": "Membership",
       "settings": [
-        { "type": "text", "id": "name", "label": "Name", "default": "Single Membership" },
-        { "type": "text", "id": "tagline", "label": "Tagline" },
-        { "type": "number", "id": "price", "label": "Monthly price", "default": 225 },
-        { "type": "text", "id": "price_suffix", "label": "Text after the price", "default": "/ month" },
-        { "type": "text", "id": "commitment", "label": "Commitment line" },
-        { "type": "textarea", "id": "benefits", "label": "Benefits", "info": "One benefit per line." },
-        { "type": "text", "id": "join_label", "label": "Join button label", "default": "Join now" },
-        { "type": "url", "id": "join_url", "label": "Sign-up link", "info": "Leave blank to show the counter message instead." }
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name",
+          "default": "Single Membership"
+        },
+        {
+          "type": "text",
+          "id": "tagline",
+          "label": "Tagline"
+        },
+        {
+          "type": "number",
+          "id": "price",
+          "label": "Monthly price",
+          "default": 225
+        },
+        {
+          "type": "text",
+          "id": "price_suffix",
+          "label": "Text after the price",
+          "default": "/ month"
+        },
+        {
+          "type": "text",
+          "id": "commitment",
+          "label": "Commitment line"
+        },
+        {
+          "type": "textarea",
+          "id": "benefits",
+          "label": "Benefits",
+          "info": "One benefit per line."
+        },
+        {
+          "type": "text",
+          "id": "join_label",
+          "label": "Join button label",
+          "default": "Join now"
+        },
+        {
+          "type": "url",
+          "id": "join_url",
+          "label": "Sign-up link",
+          "info": "Leave blank to show the counter message instead."
+        },
+        {
+          "type": "header",
+          "content": "Sign-up pop-up"
+        },
+        {
+          "type": "text",
+          "id": "point_3_title",
+          "label": "Point 3 title (overrides the section)",
+          "info": "Leave blank to use the section setting."
+        },
+        {
+          "type": "text",
+          "id": "point_3_body",
+          "label": "Point 3 text (overrides the section)"
+        },
+        {
+          "type": "richtext",
+          "id": "terms",
+          "label": "Terms shown before checkout"
+        }
       ]
     }
   ],
   "max_blocks": 4,
-  "presets": [{ "name": "Membership: Memberships" }]
+  "presets": [
+    {
+      "name": "Membership: Memberships"
+    }
+  ]
 }
 {% endschema %}
